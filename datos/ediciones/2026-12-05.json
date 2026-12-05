@@ -1,0 +1,981 @@
+{
+ "fecha": "2026-12-05",
+ "secciones": {
+  "destacado": [
+   {
+    "titulo": "EE.UU. perdió 6.000 empleos en noviembre, contra los 90.000 que esperaba el mercado",
+    "resumen": "Fue el primer dato negativo de nóminas en meses, aunque el desempleo bajó a 4%. Además, septiembre y octubre se corrigieron a la baja por un total de 78.000 puestos.",
+    "fuente": "Fox Business (EE.UU.)",
+    "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026",
+    "fecha": "4 dic",
+    "tema": "Economía de EE.UU."
+   },
+   {
+    "titulo": "Cae un F-16 de EE.UU. cerca de Ormuz: rescatan al piloto con un dron naval",
+    "resumen": "El piloto se eyectó y estuvo menos de una hora en el agua hasta que lo levantó un bote no tripulado. El Pentágono analiza si lo derribó un misil iraní, y Trump advirtió que los ataques contra Irán pueden reanudarse si no hay un acuerdo duradero.",
+    "fuente": "Radio Free Europe/Radio Liberty (Rep. Checa)",
+    "url": "https://www.rferl.org/a/us-f16-crash-hormuz-pilot-rescue-iran-trump/33913798.html",
+    "fecha": "5 dic",
+    "tema": "Irán/Ormuz"
+   },
+   {
+    "titulo": "El Kremlin amenaza a Polonia con \"medidas simétricas\" si derriba misiles rusos sobre Ucrania",
+    "resumen": "Peskov calificó de \"muy confrontativa\" la propuesta de Varsovia, que surgió después de que tres misiles Kh-101 cayeran en el este de Polonia. Rubio dijo que EE.UU. no se opone, y Sikorski no descarta expulsar al embajador ruso.",
+    "fuente": "United24 Media (Ucrania)",
+    "url": "https://united24media.com/world/kremlin-threatens-symmetrical-response-if-poland-shoots-down-russian-missiles-over-ukraine-24938",
+    "fecha": "3 dic",
+    "tema": "Ucrania–Rusia"
+   },
+   {
+    "titulo": "Eisenkot promete llevar un nuevo gobierno israelí a votación la semana próxima, sin Netanyahu",
+    "resumen": "Le quedan unas 48 horas de mandato y su bloque reúne 47 diputados, así que podría terminar en un gobierno de minoría apoyado por partidos árabes. También descartó la unidad nacional que le volvió a ofrecer Netanyahu.",
+    "fuente": "Ynetnews (Israel)",
+    "url": "https://www.ynetnews.com/article/hy1xqixe7g",
+    "fecha": "4 dic",
+    "tema": "Israel"
+   },
+   {
+    "titulo": "La OCDE sube al 3,2% su previsión de crecimiento mundial para 2026, pero advierte que se agotan los colchones",
+    "resumen": "Corrigió 0,3 puntos hacia arriba gracias a la inversión en IA y espera 3,3% para 2027. Advierte que los hogares están gastando sus ahorros, que bajaron las reservas de energía y que las finanzas públicas están al límite.",
+    "fuente": "Xinhua (China)",
+    "url": "https://english.news.cn/20261204/7e364d9d67a84bc2b0a34ff36fe1493a/c.html",
+    "fecha": "4 dic",
+    "tema": "Economía mundial"
+   },
+   {
+    "titulo": "Cumbre del Mercosur: Lula le advierte a Milei que \"se está cruzando una línea roja\"",
+    "resumen": "En Montevideo, el presidente brasileño anunció que Brasil negociará por su cuenta si la Argentina y Uruguay siguen cerrando acuerdos con terceros, y avisó que podrían cambiar el arancel externo común y los controles aduaneros. Milei asumió la presidencia del bloque y dijo que no aceptará vetos.",
+    "fuente": "BioBioChile (Chile)",
+    "url": "https://biobiochile.cl/noticias/internacional/america-latina/2026/12/04/se-esta-cruzando-una-linea-roja-lula-lanza-advertencia-a-milei-por-su-estrategia-en-el-mercosur.shtml",
+    "fecha": "4 dic",
+    "tema": "Mercosur"
+   }
+  ],
+  "argentina": [
+   {
+    "titulo": "La OCDE recorta al 0,8% el crecimiento argentino de 2026 y prevé 33% de inflación",
+    "resumen": "Es el tercer recorte seguido: en septiembre proyectaba 2,6%. Para 2027 espera 2,1% de crecimiento y 25,9% de inflación, muy por encima del 18% que supone el Presupuesto.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/economia/2026/12/04/la-ocde-recorto-la-proyeccion-de-crecimiento-para-la-argentina-la-mejora-seria-menor-al-1-en-2026/",
+    "fecha": "4 dic",
+    "tema": "Economía"
+   },
+   {
+    "titulo": "Presupuesto 2027: el Gobierno busca una cifra intermedia de unos $9 billones para las universidades",
+    "resumen": "Bullrich y Santilli negocian con rectores y aliados un monto entre los $7,3 y los $11 billones. Si el Senado cambia el texto, el proyecto vuelve a Diputados; el oficialismo apunta a votarlo en el recinto el 17 de diciembre.",
+    "fuente": "El Cronista (Argentina)",
+    "url": "https://www.cronista.com/economia-politica/presupuesto-2027-bullrich-busca-un-acuerdo-para-el-financiamiento-universitario-y-negocia-una-cifra-intermedia/",
+    "fecha": "3 dic",
+    "tema": "Congreso"
+   },
+   {
+    "titulo": "AtlasIntel: Milei recupera cuatro puntos de aprobación, pero sigue el rechazo a la economía",
+    "resumen": "La aprobación presidencial subió a 40,4% y la desaprobación bajó a 57,2%. Aun así, 67% califica mal la economía y 75% el mercado laboral; en imagen positiva, Milei queda detrás de Kicillof, Bullrich y Cristina Kirchner.",
+    "fuente": "La Política Online (Argentina)",
+    "url": "https://www.lapoliticaonline.com/politica/la-gente-mantiene-el-rechazo-a-la-economia-pero-milei-subio-cuatro-puntos/",
+    "fecha": "2 dic",
+    "tema": "Encuestas"
+   },
+   {
+    "titulo": "Neuquén lanza una segunda ronda para licitar diez áreas de gas seco en Vaca Muerta",
+    "resumen": "Las ofertas se reciben hasta el 7 de abril de 2027. En la primera ronda se comprometieron US$410,8 millones entre inversión y bonos, y Figueroa advirtió que revertirá las áreas si no se cumplen las inversiones.",
+    "fuente": "LM Neuquén (Argentina)",
+    "url": "https://mase.lmneuquen.com/politica/neuquen-abre-su-mapa-petrolero-como-son-las-licitaciones-buscar-nuevos-socios-vaca-muerta-n1263862",
+    "fecha": "4 dic",
+    "tema": "Neuquén"
+   },
+   {
+    "titulo": "Pullaro llama a extraordinarias para aprobar el Presupuesto 2027 de Santa Fe y el acueducto con Córdoba",
+    "resumen": "La agenda tiene nueve temas: el presupuesto, que ya pasó por el Senado; la ley tributaria; un crédito del fondo OPEP para el acueducto Santa Fe–Córdoba y el acuerdo de deuda con la Nación. También incluye nuevas áreas protegidas.",
+    "fuente": "La Capital (Argentina)",
+    "url": "https://www.lacapital.com.ar/politica/pullaro-convoco-sesiones-extraordinarias-que-temas-clave-hay-carpeta-la-legisaltura-n10295582.html",
+    "fecha": "3 dic",
+    "tema": "Santa Fe"
+   },
+   {
+    "titulo": "Bruschtein: \"La moral como mentira de Estado\"",
+    "resumen": "Con un título que juega con el del libro de Milei, el columnista de Página/12 sostiene que el Presidente y Macri desfinanciaron el libro y el cine argentinos y ahora los usan en el año electoral. También afirma que con Milei hay más pobres.",
+    "fuente": "Página/12 (Argentina)",
+    "url": "https://www.pagina12.com.ar/2026/12/04/la-moral-como-mentira-de-estado/",
+    "fecha": "4 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "locales": [
+   {
+    "titulo": "Rosario ya prohíbe los cuidacoches: qué hará la Policía ante un llamado al 911",
+    "resumen": "Desde el viernes rige en toda la ciudad la ordenanza que adhiere a la ley provincial 14.486: la Policía pedirá al cuidacoches que se retire y labrará un acta para que la Municipalidad aplique la multa. El primer test es el Central-Boca del domingo, con 514 efectivos, y la Provincia admite que será un proceso gradual.",
+    "fuente": "Rosario3 (Argentina)",
+    "url": "https://www.rosario3.com/informaciongeneral/cuidacoches-en-rosario-que-hara-la-policia-ante-un-llamado-al-911-y-como-sera-el-operativo-para-central-boca-20261204-0033.html",
+    "fecha": "4 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "La facturación de la economía rosarina cayó 19,7% desde noviembre de 2023 y la industria se desplomó 40%",
+    "resumen": "Un informe del CEPA con datos municipales del DReI muestra que la industria pasó del 24,7% al 18,1% de la facturación local entre 2023 y 2026, con caídas superiores al 50% en metalmecánica, vehículos y textiles; solo la construcción creció. El Gran Rosario tiene la desocupación más alta del país (11,5%).",
+    "fuente": "El Ciudadano (Argentina)",
+    "url": "https://elciudadanoweb.com/la-actividad-economica-de-rosario-cayo-197-desde-noviembre-de-2023-y-la-industria-perdio-peso-en-la-facturacion/",
+    "fecha": "4 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "Passerini quiere acortar de 90 a 60 días el plazo para convocar a las elecciones municipales de 2027",
+    "resumen": "El proyecto del oficialismo en el Concejo Deliberante de Córdoba también elimina la exención del voto obligatorio para jóvenes de 16 a 18 años, crea un registro de cuentas y consultoras de campaña digital y exige rotular contenidos hechos con IA. Podría votarse el 17 de diciembre; la oposición lo tildó de oportunista.",
+    "fuente": "Cadena 3 (Argentina)",
+    "url": "https://www.cadena3.com/noticia/el-dato-confiable/passerini-busca-reducir-de-90-a-60-dias-el-plazo-para-convocar-a-elecciones-en-cordoba_619405",
+    "fecha": "4 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "Llaryora anunció un boleto gratuito para el Servicio Penitenciario de Córdoba",
+    "resumen": "El gobernador lo presentó en el acto de jerarquización de 115 cadetes como una deuda histórica con una fuerza de casi 5.000 agentes; todavía no hay plazos, requisitos ni alcance definidos.",
+    "fuente": "El Doce (Argentina)",
+    "url": "https://eldoce.tv/actualidad/2026/12/04/anunciaron-el-boleto-penitenciario-en-cordoba-quienes-podran-acceder/",
+    "fecha": "4 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "La Legislatura porteña destinará viviendas sin herederos a personas con discapacidad",
+    "resumen": "Por unanimidad (57 votos), la Ciudad modificó la ley de herencias vacantes para que esos inmuebles se usen como viviendas adaptadas de entrenamiento para la vida independiente. En 15 años quedaron más de 600 propiedades sin herederos y el 95% se subastó.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/politica/2026/12/04/la-legislatura-portena-aprobo-una-ley-para-poner-viviendas-sin-herederos-al-servicio-de-personas-con-discapacidad/",
+    "fecha": "3 dic",
+    "tema": "CABA"
+   },
+   {
+    "titulo": "San Isidro presentó su propio régimen de incentivos a inversiones en la ronda de negocios del RIGI",
+    "resumen": "Ramón Lanús ofreció 100% de descuento en la tasa comercial el primer año y 50% los cinco siguientes a empresas que inviertan US$5 millones o creen 50 empleos, y beneficios para firmas de software, IA y drones en un nuevo Distrito de Innovación. El régimen incluye estabilidad fiscal y fue aprobado por el Concejo Deliberante.",
+    "fuente": "InfoBAN (Argentina)",
+    "url": "https://www.infoban.com.ar/02/12/2026/ramon-lanus-presento-el-regimen-de-inversiones-de-san-isidro-ante-empresarios-de-todo-el-pais/",
+    "fecha": "2 dic",
+    "tema": "Gran Buenos Aires"
+   }
+  ],
+  "climalocal": [
+   {
+    "titulo": "Rosario: fin de semana largo inestable, con 30 °C y tormentas",
+    "resumen": "El SMN prevé para el sábado una máxima de 30 °C con tormentas aisladas desde la tarde y un domingo similar, con chaparrones durante el día y tormentas a la noche (mínima 16 °C).",
+    "fuente": "La Capital (Argentina)",
+    "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-sabado-nubes-y-posibles-tormentas-n10295942.html",
+    "fecha": "4 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "Córdoba: calor en ascenso hasta más de 35 °C el lunes y alertas por tormentas",
+    "resumen": "La capital tendrá 30 °C el sábado, 32 °C el domingo y el pico de calor el lunes, con alertas amarillas del SMN en el sur y el oeste provincial; desde el martes llegarían lluvias con acumulados que pueden ser altos y luego un descenso de temperatura.",
+    "fuente": "El Doce (Argentina)",
+    "url": "https://eldoce.tv/actualidad/2026/12/04/calor-en-aumento-y-alerta-por-tormentas-en-cordoba-el-pronostico-del-finde-largo-dia-por-dia/",
+    "fecha": "4 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "AMBA: fin de semana largo nublado, con lluvias el domingo y hasta 29 °C",
+    "resumen": "El pronóstico extendido marca 28 °C el sábado, lluvias intensas el domingo (27 °C), lunes despejado con 29 °C y lluvias leves con 24 °C el martes 8.",
+    "fuente": "Cadena 3 (Argentina)",
+    "url": "https://www.cadena3.com/noticia/clima/clima-en-caba-como-estara-el-tiempo-este-viernes-4-de-diciembre_619268",
+    "fecha": "4 dic",
+    "tema": "CABA y Gran Buenos Aires"
+   },
+   {
+    "titulo": "Alertas del SMN: tormentas en el NEA y el centro, Zonda en Cuyo y calor en Santa Cruz",
+    "resumen": "El sábado rige alerta amarilla por tormentas en Misiones, Corrientes, Chaco, Formosa y Santa Fe, extendida a Córdoba, San Luis, Cuyo, La Pampa y la Norpatagonia; el lunes se acota a Córdoba, San Luis y La Rioja. Hay alerta por Zonda en Mendoza y San Juan y por altas temperaturas en el noroeste de Santa Cruz.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/sociedad/2026/12/05/hay-alerta-por-calor-extremo-en-santa-cruz-y-se-espera-un-fin-de-semana-largo-con-calor-en-el-amba/",
+    "fecha": "5 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "La OMM advierte que El Niño podría durar hasta mayo de 2027",
+    "resumen": "El fenómeno tendría su pico entre diciembre y enero, con el Pacífico ecuatorial hasta 3,8 °C por encima de lo normal y 80–90% de probabilidad de seguir activo en otoño; para el sudeste de Sudamérica, incluida Argentina, se esperan lluvias superiores a lo normal. La argentina Celeste Saulo dijo que el episodio está \"fuera de los gráficos\".",
+    "fuente": "El Doce (Argentina)",
+    "url": "https://eldoce.tv/actualidad/2026/12/04/la-onu-advirtio-que-el-nino-podria-durar-mas-de-lo-previsto-una-olla-a-presion-planetaria/",
+    "fecha": "4 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "El agujero de ozono llegó a la Patagonia: el SMN pide extremar la protección solar",
+    "resumen": "Tierra del Fuego, Santa Cruz, Chubut y Río Negro tuvieron más radiación UV entre el 3 y el 4 de diciembre. El agujero alcanzó este año 27 millones de km², el séptimo más grande desde 1979, y se desplazó tras un calentamiento de la estratósfera en noviembre.",
+    "fuente": "El Doce (Argentina)",
+    "url": "https://eldoce.tv/actualidad/2026/12/04/alerta-por-el-agujero-de-ozono-en-argentina-las-provincias-afectadas-y-los-riesgos-para-la-salud/",
+    "fecha": "4 dic",
+    "tema": "Argentina"
+   }
+  ],
+  "eeuu": [
+   {
+    "titulo": "Trump nombra a Mike Waltz, embajador ante la ONU, como nuevo vocero de la Casa Blanca",
+    "resumen": "Waltz, que dejó el cargo de asesor de Seguridad Nacional tras el escándalo del chat de Signal, asumirá el 1 de enero en lugar de Karoline Leavitt. Trump lo anunció en Truth Social, elogió los recortes que impulsó en el presupuesto de la ONU y dijo que su reemplazo en Naciones Unidas se conocerá más adelante.",
+    "fuente": "Fox News (EE.UU.)",
+    "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+    "fecha": "4 dic",
+    "tema": "Casa Blanca"
+   },
+   {
+    "titulo": "John Bolton, condenado a seis meses de prisión por guardar información clasificada",
+    "resumen": "El juez Theodore Chuang le dio seis meses al exasesor de Seguridad Nacional de Trump, que se había declarado culpable de un cargo. La fiscalía pedía cinco años y la defensa, libertad condicional. También deberá pagar una multa de US$2,25 millones; Trump celebró el fallo en Truth Social.",
+    "fuente": "Al Jazeera (Qatar)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+    "fecha": "4 dic",
+    "tema": "Justicia"
+   },
+   {
+    "titulo": "El acuerdo nuclear civil de Trump con Arabia Saudita llega a una votación ajustada en el Senado",
+    "resumen": "Los demócratas Merkley y Markey impulsan una resolución para frenar el pacto de 30 años, al que le falta el Protocolo Adicional de inspecciones del OIEA y que viene con dos cartas anexas clasificadas. Algunos republicanos tienen dudas, pero un veto de Trump probablemente se sostendría. El acuerdo entra en vigor después del 14 de diciembre.",
+    "fuente": "AP vía The Times of Israel (EE.UU./Israel)",
+    "url": "https://www.timesofisrael.com/trumps-saudi-civilian-nuclear-deal-faces-us-senate-vote-amid-republican-concerns/",
+    "fecha": "4 dic",
+    "tema": "Congreso"
+   },
+   {
+    "titulo": "Schumer retiene el liderazgo demócrata en el Senado, pero Israel divide a su bancada",
+    "resumen": "Schumer le ganó 38 a 12 al progresista Chris Van Hollen, en un voto secreto marcado por su rechazo a recortar la ayuda militar a Israel, que 40 demócratas respaldaron. Una encuesta lo muestra perdiendo 52% a 26% frente a Ocasio-Cortez en una eventual primaria de 2028.",
+    "fuente": "JTA vía The Times of Israel (EE.UU./Israel)",
+    "url": "https://www.timesofisrael.com/sen-chuck-schumer-survived-a-leadership-challenge-but-his-fight-has-only-just-begun/",
+    "fecha": "4 dic",
+    "tema": "Congreso"
+   },
+   {
+    "titulo": "Trump obliga a los contratistas federales a consultarle antes de responder al Congreso",
+    "resumen": "Una orden ejecutiva del 20 de noviembre les exige avisar a la Casa Blanca de cualquier pedido de información del Congreso y seguir sus instrucciones sobre el privilegio ejecutivo. Quien no cumpla arriesga la rescisión del contrato o la inhabilitación. La orden llega antes de que los demócratas, que ganaron ambas cámaras, abran investigaciones.",
+    "fuente": "Reason (EE.UU.)",
+    "url": "https://reason.com/2026/12/03/trump-says-contractors-should-check-with-him-before-answering-congressional-inquiries/",
+    "fecha": "3 dic",
+    "tema": "Casa Blanca"
+   },
+   {
+    "titulo": "Opinión: el populismo económico de Trump salió caro en las urnas",
+    "resumen": "Eric Boehm sostiene desde una mirada libertaria que los aranceles ayudaron a que los republicanos perdieran el Congreso. Cita la encuesta a boca de urna de NBC, donde más del 60% dijo que los aranceles hicieron daño, y un costo de unos US$1.000 por hogar al año, y pide volver al libre comercio.",
+    "fuente": "Reason (EE.UU.)",
+    "url": "https://reason.com/2026/12/03/economic-populism-very-unpopular/",
+    "fecha": "3 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "mundo": [
+   {
+    "titulo": "Trump dice que nuevos ataques israelíes contra Irán \"tendrían sentido\" cuando asuma el nuevo gobierno de Israel",
+    "resumen": "Teherán, mientras tanto, insiste en que Ormuz seguirá cerrado hasta que se cumplan sus siete condiciones. EE.UU. dice que su bloqueo ya desvió 163 buques, y en noviembre se registraron al menos 17 ataques contra barcos.",
+    "fuente": "CBS News (EE.UU.)",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+    "fecha": "4 dic",
+    "tema": "Irán–EE.UU."
+   },
+   {
+    "titulo": "Francia y el Reino Unido acusan a Rusia de \"maniobras dilatorias\" en las negociaciones por Ucrania",
+    "resumen": "Después de que Moscú citara a sus embajadores por una supuesta llamada entre Macron y Burnham, ambos gobiernos la calificaron de desinformación burda. Le pidieron al Kremlin que se sume a la próxima ronda con Ucrania, EE.UU. y Europa, y la UE advirtió que no habrá paz sin Europa en la mesa.",
+    "fuente": "The Kyiv Independent (Ucrania)",
+    "url": "https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/",
+    "fecha": "4 dic",
+    "tema": "Ucrania–Rusia"
+   },
+   {
+    "titulo": "El ataque ucraniano en Libia le da argumentos a los escépticos de Kiev en Italia",
+    "resumen": "Los drones navales ucranianos que hundieron una corbeta rusa en Bengasi irritaron a Meloni, que habló de una violación de la soberanía libia. Libia es el principal proveedor de petróleo de Italia y punto de partida de casi nueve de cada diez migrantes que llegan por mar. Según YouTrend, el 58% de los italianos quiere cortar la ayuda militar.",
+    "fuente": "The Kyiv Independent (Ucrania)",
+    "url": "https://kyivindependent.com/ukraines-libya-strike-tests-melonis-support-for-kyiv-ahead-of-elections/",
+    "fecha": "4 dic",
+    "tema": "Europa mediterránea"
+   },
+   {
+    "titulo": "Siria: Israel mata a cuatro hombres armados que entraron en la zona de amortiguación",
+    "resumen": "Seis hombres armados ingresaron en la franja que el ejército israelí controla en el sur de Siria. Derribaron un dron y le dieron con disparos a un helicóptero. Katz los llamó \"terroristas yihadistas\" y aseguró que Israel no se retirará de esas zonas.",
+    "fuente": "The Times of Israel (Israel)",
+    "url": "https://www.timesofisrael.com/idf-says-6-gunmen-entered-south-syria-buffer-zone-at-least-4-killed/",
+    "fecha": "4 dic",
+    "tema": "Medio Oriente"
+   },
+   {
+    "titulo": "Cuba denuncia aviones que tiraron volantes sobre La Habana pidiendo elecciones libres",
+    "resumen": "Díaz-Canel habló de una \"provocación contrarrevolucionaria\" después de que avionetas arrojaran una \"Declaración de Independencia del Pueblo Cubano\". EE.UU. niega haber participado, y Flightradar24 identificó un ultraliviano con matrícula canadiense. Ocurre en plena crisis por el bloqueo de combustible tras la captura de Maduro.",
+    "fuente": "Al Jazeera (Qatar)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned",
+    "fecha": "4 dic",
+    "tema": "América Latina"
+   },
+   {
+    "titulo": "Naufragio frente a Túnez: al menos 23 migrantes muertos, cuatro de ellos chicos",
+    "resumen": "La embarcación salió de la zona de Mahdia con destino a Europa y se rescató a 14 personas. Según la OIM, ya son más de 1.133 los muertos o desaparecidos en la ruta del Mediterráneo central en 2026.",
+    "fuente": "Al Jazeera (Qatar)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia",
+    "fecha": "4 dic",
+    "tema": "Mediterráneo/Migración"
+   }
+  ],
+  "finanzas": [
+   {
+    "titulo": "El riesgo país perfora los 1.000 puntos y cierra en 923; el Merval rebota 2,6%",
+    "resumen": "Los bonos subieron hasta 3,2% y el riesgo país cayó 6,2% en la semana previa al fin de semana largo; el MSCI Merval cerró en 83.106 puntos y el mayorista quedó en $1.621 (MEP $1.654, CCL $1.755). El BCRA compró US$99 millones en las primeras ruedas de diciembre.",
+    "fuente": "Perfil (Argentina)",
+    "url": "https://www.perfil.com/economia/el-riesgo-pais-baja-a-969-puntos-y-el-dolar-vuelve-a-1645-mientras-el-mercado-se-prepara-para-los-feriados-aeXHT8I7ljiE",
+    "fecha": "4 dic",
+    "tema": "Mercado argentino"
+   },
+   {
+    "titulo": "Wall Street cae fuerte: Nvidia y el dato de empleo borran la ganancia semanal",
+    "resumen": "El S&P 500 bajó 1,5% (7.297 puntos), el Nasdaq 2,4% y el Dow 0,8%, con Nvidia en -7,8% por dudas sobre los ingresos de OpenAI. La pérdida de 6.000 empleos en noviembre bajó el rendimiento del Treasury a 10 años a 5,01%.",
+    "fuente": "AP / WQDR (EE.UU.)",
+    "url": "https://www.947qdr.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+    "fecha": "4 dic",
+    "tema": "EE.UU."
+   },
+   {
+    "titulo": "El Ibovespa pierde 3,56% en la semana y el dólar supera los R$ 5,70",
+    "resumen": "La bolsa paulista cerró en 170.284 puntos (-0,25%), su cuarta baja seguida, mientras se enfría el entusiasmo por Luiz Carlos Trabuco en Hacienda y el mercado espera el paquete fiscal. El real acumula una caída cercana al 9% en el trimestre.",
+    "fuente": "Times Brasil (Brasil)",
+    "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-perde-356-na-semana-e-real-acumula-perda-de-9-no-trimestre-apos-efeito-trabuco-e-ajuste-fiscal-no-radar/",
+    "fecha": "4 dic",
+    "tema": "Brasil"
+   },
+   {
+    "titulo": "Corea: el Kospi se desploma 5% y corta una racha de siete subas",
+    "resumen": "El índice surcoreano cerró en 5.241 puntos tras abrir en alza, arrastrado por Samsung y SK hynix (más de -6% cada una) ante el informe de que OpenAI no alcanzó sus metas de ventas; Tokio y Shanghái también cayeron.",
+    "fuente": "The Korea Times (Corea del Sur)",
+    "url": "https://www.koreatimes.co.kr/economy/20261204/kospis-7-day-rally-derailed-by-openai-revenue-concerns",
+    "fecha": "4 dic",
+    "tema": "Asia"
+   },
+   {
+    "titulo": "El Ibex cae 0,63% y pierde los 19.500 puntos, pero salva la semana",
+    "resumen": "La bolsa española cerró en 19.466 puntos; el DAX subió 0,4% y el CAC 40 cedió 0,22%. Pesaron el Brent, la tensión en Ormuz y las dudas sobre el bitcoin; el bono español a 10 años bajó a 3,76% y el euro subió a 1,084 dólares.",
+    "fuente": "Capital (España)",
+    "url": "https://capital.es/economia/mercados-e-inversion/el-ibex-cae-un-0-63-y-pierde-los-19-500-puntos-aunque-cierra-la-semana-un-0-4-al-alza/240829",
+    "fecha": "4 dic",
+    "tema": "Europa"
+   },
+   {
+    "titulo": "El oro sube 1,6% y roza los US$ 3.800 tras el flojo dato de empleo",
+    "resumen": "El metal cerró cerca de US$ 3.793 la onza y la plata subió a US$ 46,2: la caída del empleo en EE.UU. bajó los rendimientos, debilitó al dólar y moderó las apuestas por más subas de tasas en 2027.",
+    "fuente": "Kitco (EE.UU./Canadá)",
+    "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+    "fecha": "4 dic",
+    "tema": "Commodities"
+   }
+  ],
+  "datos": [
+   {
+    "titulo": "REM del BCRA: el mercado espera 1,8% de inflación en noviembre y menos crecimiento",
+    "resumen": "Los analistas subieron una décima sus proyecciones de inflación para noviembre (1,8%) y diciembre (1,9%), estiman una caída de 1,8% trimestral de la actividad en el tercer trimestre y recortaron el crecimiento de 2026 a 0,6%.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/economia/2026/12/04/las-consultoras-que-releva-el-bcra-estiman-una-inflacion-de-18-para-noviembre-y-proyectaron-menor-crecimiento-para-este-ano/",
+    "fecha": "4 dic",
+    "tema": "Argentina – Expectativas"
+   },
+   {
+    "titulo": "La recaudación cayó 0,6% real en noviembre tras cuatro meses sin bajas",
+    "resumen": "ARCA recaudó $20,5 billones (+31,4% nominal). El IVA neto cayó 9,9% real y los derechos de exportación casi se triplicaron por base baja y mejores precios; sin ellos, la caída habría sido de 3,6%.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://www.lanacion.com.ar/economia/luego-de-cuatro-meses-sin-bajas-la-recaudacion-cayo-en-noviembre-06-nid01122026/",
+    "fecha": "1 dic",
+    "tema": "Argentina – Recaudación"
+   },
+   {
+    "titulo": "BCRA: los depósitos privados en dólares tocan un máximo de la era Milei",
+    "resumen": "Según el informe diario del Banco Central, llegaron a USD 43.988 millones el 26 de noviembre, tras sumar más de USD 1.000 millones en una semana. En diciembre de 2023 eran USD 14.155 millones.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/economia/2026/12/03/mas-dolares-en-los-bancos-los-depositos-en-moneda-extranjera-tocaron-un-nuevo-maximo-en-la-era-milei/",
+    "fecha": "3 dic",
+    "tema": "Argentina – BCRA"
+   },
+   {
+    "titulo": "China: el PMI de servicios sube a 51,4 en noviembre, pero cae el empleo",
+    "resumen": "El índice RatingDog superó lo esperado (50,6) y mejoró desde 50,8, aunque las empresas recortaron personal por primera vez desde abril y los pedidos de exportación crecieron más lento.",
+    "fuente": "PiQ Markets (internacional)",
+    "url": "https://piqmarkets.com/story/china-services-pmi-rises-to-51-4-in-november-employment-falls",
+    "fecha": "3 dic",
+    "tema": "China – Servicios"
+   },
+   {
+    "titulo": "Eurostat: las ventas minoristas de la eurozona suben 0,4% en octubre",
+    "resumen": "El volumen repuntó tras caer 0,7% en septiembre y quedó apenas 0,1% arriba de un año atrás; Alemania (-2,1%) y España (-1,0%) siguen en baja interanual.",
+    "fuente": "EconoTimes (internacional)",
+    "url": "https://econotimes.com/Euro-Area-Retail-Volume-Rises-0-4-In-October-After-September-Drop-1783289",
+    "fecha": "4 dic",
+    "tema": "Eurozona – Consumo"
+   },
+   {
+    "titulo": "IBGE: la pobreza en Brasil baja a 24,8%, mínimo de la serie",
+    "resumen": "Según la Síntesis de Indicadores Sociales, 3,4 millones de personas salieron de la pobreza en 2025 gracias al empleo; la extrema pobreza quedó en 4,6% y el Gini subió de 0,504 a 0,511.",
+    "fuente": "IstoÉ Dinheiro (Brasil)",
+    "url": "https://istoedinheiro.com.br/pobreza-brasil-2025-ibge-emprego-renda",
+    "fecha": "4 dic",
+    "tema": "Brasil – Social"
+   }
+  ],
+  "ideas": [
+   {
+    "titulo": "Libertad y Progreso: el megaproyecto de GNL de YPF muestra el valor del RIGI",
+    "resumen": "El editorial de la fundación respalda Argentina LNG (YPF, ENI y XRG): US$14.687 millones en dos años, 12 millones de toneladas anuales y unos US$6.000 millones de exportaciones por año; sostiene que sin la estabilidad del RIGI no se haría.",
+    "fuente": "Libertad y Progreso (Argentina)",
+    "url": "https://www.libertadyprogreso.org/index.php/es/actualidad/economia/el-megaproyecto-de-ypf-para-exportar-gas-de-vaca-muerta",
+    "fecha": "4 dic",
+    "tema": "Energía"
+   },
+   {
+    "titulo": "Milei promete una “Vaca Muerta de cobre” y defiende la expansión minera",
+    "resumen": "Ante la industria minera, el Presidente destacó 32 proyectos RIGI por más de US$131.000 millones (13 mineros, cerca de US$28.000 millones) y comparó los US$7.455 millones de exportaciones mineras argentinas con los más de US$65.000 millones de Chile.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/economia/2026/12/03/milei-reconocio-a-los-gobernadores-por-las-inversiones-en-las-provincias-y-proyecto-una-expansion-minera-en-el-pais/",
+    "fecha": "3 dic",
+    "tema": "Minería"
+   },
+   {
+    "titulo": "Cato: echar inmigrantes calificados no crea empleos para los estadounidenses",
+    "resumen": "Irina Manta sostiene que las trabas y el cargo de US$100.000 a las visas H-1B empujan a las empresas a contratar afuera (0,4 a 0,9 empleados en el exterior por visa rechazada) y pide ampliar el cupo.",
+    "fuente": "Cato Institute (EE.UU.)",
+    "url": "https://www.cato.org/blog/americans-wont-get-more-jobs-when-immigrants-are-pushed-out",
+    "fecha": "3 dic",
+    "tema": "Liberalismo"
+   },
+   {
+    "titulo": "Roubini: el boom de la IA no es una burbuja",
+    "resumen": "El economista admite riesgos como el financiamiento circular y la suba de tasas, pero afirma que los datos macro y las comparaciones históricas muestran que el peligro está exagerado, pese a la corrección del S&P 500 y el Nasdaq.",
+    "fuente": "Project Syndicate (internacional)",
+    "url": "https://www.project-syndicate.org/commentary/ai-not-a-bubble-given-macro-data-and-historical-comparisons-by-nouriel-roubini-2026-12",
+    "fecha": "2 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Krugman: los aranceles de Trump son un fracaso y nadie los copió",
+    "resumen": "En su newsletter, el Nobel keynesiano sostiene que el proteccionismo no desató una guerra comercial global porque casi ningún país lo siguió: los aranceles europeos casi no cambiaron, solo 8% de los trabajadores está en la industria y la Corte anuló la mayoría.",
+    "fuente": "AlterNet (EE.UU.)",
+    "url": "https://www.alternet.org/msn-uk/trump-tariff-victory-lap/",
+    "fecha": "3 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "“La macro ordenada, la economía real parada”: así llega Milei al año electoral",
+    "resumen": "Juan Manuel Morales sostiene que el éxito antiinflacionario dejó de pesar para el votante: salarios reales en baja, más de 133.000 empleos registrados perdidos y actividad sin minería, petróleo ni agro estancada en 0%.",
+    "fuente": "El Economista (Argentina)",
+    "url": "https://eleconomista.com.ar/politica/la-macro-ordenada-economia-real-parada-gobierno-victima-su-propio-exito-asi-llega-milei-ano-electoral-n100127",
+    "fecha": "2 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "ciudad": [
+   {
+    "titulo": "Fondos rotatorios de préstamo: la nueva moda para financiar vivienda en EE.UU.",
+    "resumen": "Desde el fondo pionero del condado de Montgomery (Maryland, 2021), Massachusetts, Michigan, Nueva York, Utah y Oregón crearon fondos públicos que cubren el 15–30% del financiamiento que los bancos no ponen. Los resultados son dispares: el Momentum Fund de Massachusetts recibió pedidos por US$400 millones con un capital inicial de 50, mientras el fondo de US$300 millones de Utah apenas prestó 13,8.",
+    "fuente": "Planetizen (EE.UU.)",
+    "url": "https://www.planetizen.com/node/138885",
+    "fecha": "17 nov",
+    "tema": "Vivienda y financiamiento"
+   },
+   {
+    "titulo": "Escrito en la ruta: la rotulación vernácula y la ciudad africana",
+    "resumen": "Ensayo sobre los carteles, murales y letras pintadas a mano que identifican comercios y vehículos en las ciudades africanas, y sobre cómo esa gráfica informal construye el paisaje y la economía urbana cotidiana.",
+    "fuente": "ArchDaily (EE.UU./Chile)",
+    "url": "https://www.archdaily.com/1189249/written-on-the-road-vernacular-lettering-and-the-african-city",
+    "fecha": "1 dic",
+    "tema": "Ciudad informal"
+   },
+   {
+    "titulo": "América Latina en foco: el mes en arquitectura, vida cívica y conservación del patrimonio",
+    "resumen": "Resumen mensual de ArchDaily con las principales novedades latinoamericanas en espacio público, equipamientos cívicos y recuperación de patrimonio urbano.",
+    "fuente": "ArchDaily (EE.UU./Chile)",
+    "url": "https://www.archdaily.com/1189321/latin-america-in-focus-this-month-in-architecture-civic-life-and-heritage-conservation",
+    "fecha": "27 nov",
+    "tema": "Metrópolis latinoamericanas"
+   },
+   {
+    "titulo": "Subte Línea F: los dos consorcios siguen en carrera y la adjudicación sería en diciembre",
+    "resumen": "La comisión evaluadora porteña recomendó mantener ambas ofertas para la obra de US$1.350 millones, 9,8 km y 12 estaciones entre Barracas y Palermo. La construcción podría arrancar a comienzos de 2027 y beneficiaría a más de 450.000 pasajeros diarios.",
+    "fuente": "Ámbito (Argentina)",
+    "url": "https://www.ambito.com/informacion-general/linea-f-del-subte-avanza-la-licitacion-una-obra-us1350-millones-que-conectara-seis-ramales-n6347494",
+    "fecha": "20 nov",
+    "tema": "Obra pública"
+   },
+   {
+    "titulo": "Nueva York tiene más de 16.000 locales comerciales vacíos",
+    "resumen": "Un tablero de la Contraloría muestra una vacancia de 11,32% a septiembre, por encima del 10,5% prepandemia, y más cierres que aperturas de pequeños comercios en lo que va de 2026. Brooklyn llega a 12,68% y Manhattan baja a 13,12%.",
+    "fuente": "amNY (EE.UU.)",
+    "url": "https://www.amny.com/news/16000-empty-storefronts-nyc-dashboard/",
+    "fecha": "25 nov",
+    "tema": "Economía urbana"
+   },
+   {
+    "titulo": "Strong Towns explica por qué no es un movimiento YIMBY, aunque comparta objetivos",
+    "resumen": "Charles Marohn y Andrew Burleson coinciden con los YIMBY en querer más vivienda y más barata, pero sostienen que no alcanza con sumar unidades o quitar trabas. Ponen el foco en los incentivos financieros que encarecen la vivienda, en recuperar la capacidad local de construir viviendas de entrada y en fortalecer, no saltear, a las instituciones locales.",
+    "fuente": "Strong Towns (EE.UU.)",
+    "url": "https://www.strongtowns.org/journal/2026-11-30-strong-towns-and-the-yimby-movement",
+    "fecha": "30 nov",
+    "tema": "Opinión"
+   }
+  ],
+  "clima": [
+   {
+    "titulo": "Noviembre de 2026, el primer mes de la historia 2 °C por encima de la era preindustrial",
+    "resumen": "Según datos provisorios de Copernicus (ERA5), noviembre promedió unos 2,04 °C sobre el nivel preindustrial y superó el récord mensual previo por 0,23 °C, con 13 días por encima de la marca de 2 °C. El súper El Niño es el motor inmediato; la meta de París se mide en promedios de décadas, no en un mes.",
+    "fuente": "Martin Cid Magazine (EE.UU.)",
+    "url": "https://www.martincid.com/science/november-2026-first-month-2c-above-pre-industrial-copernicus/",
+    "fecha": "1 dic",
+    "tema": "Récord global"
+   },
+   {
+    "titulo": "La AIE: el 'mayor shock energético de la historia' está acelerando la electrificación",
+    "resumen": "El World Energy Outlook 2026 atribuye a la crisis de Ormuz un salto en la electrificación: unos 80 países se sumaron voluntariamente a la meta de 35% al 2035 que la COP31 no adoptó, la demanda de carbón tocaría techo este año y las emisiones globales de CO2 podrían haber alcanzado su pico en 2025. Aun así, las trayectorias actuales llevan a 2,4–2,9 °C hacia 2100.",
+    "fuente": "Carbon Brief (Reino Unido)",
+    "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+    "fecha": "4 dic",
+    "tema": "Política climática y energía"
+   },
+   {
+    "titulo": "El Niño se acerca al récord histórico mientras la Tierra vive su noviembre más cálido",
+    "resumen": "El Pacífico ecuatorial promedió 2,15 °C sobre lo normal entre septiembre y noviembre, apenas detrás del ritmo de 1997-98; la NOAA da cerca de 60% de chances de que sea el evento más intenso desde 1950 y espera que dure hasta el otoño austral. Copernicus confirmó que noviembre superó por 0,3 °C el récord anterior.",
+    "fuente": "The Weather Channel (EE.UU.)",
+    "url": "https://weather.com/2026/12/04/news/weather/el-nino-record-warmest-november",
+    "fecha": "4 dic",
+    "tema": "El Niño"
+   },
+   {
+    "titulo": "Ola de calor en Sydney: más de 41 °C y récords de diciembre",
+    "resumen": "El viernes el puerto de Sydney llegó a 39,4 °C, su día de diciembre más caluroso desde 2005, el aeropuerto marcó 41,7 °C y Bellambi batió su récord de 2004. El servicio meteorológico mantiene alerta de calor severo a extremo hasta el lunes en el oeste de la ciudad.",
+    "fuente": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-04/nsw-how-people-are-coping-with-summer-heatwave/107451878",
+    "fecha": "4 dic",
+    "tema": "Ola de calor"
+   },
+   {
+    "titulo": "Clima espacial: la NOAA prevé tormenta geomagnética menor para el sábado 5",
+    "resumen": "Con el viento solar llegando a 606 km/s, el pronóstico de la NOAA da 30% de chances de tormenta menor en latitudes medias el 5 de diciembre y 65% de tormenta fuerte a severa en latitudes altas; la actividad de llamaradas sigue baja, con 20% diario de clase M y 5% de clase X.",
+    "fuente": "Newsroom America / NOAA (EE.UU.)",
+    "url": "https://newsroomamerica.com/a/45p0bZ6CgHaGfdZMG83bcMO8bN1/noaa_reports_low_solar_activity_with_five_sunspot_regions_and_a_slight_chance_of_m_class_flares_while_minor_geomagnetic_storming_is_forecast_for_5_december_especially_at_high_latitudes.html",
+    "fecha": "4 dic",
+    "tema": "Clima espacial"
+   },
+   {
+    "titulo": "Cuando las manchas solares chocan: una simulación reproduce las grandes explosiones del Sol",
+    "resumen": "Un modelo de NSF NCAR y Lockheed Martin, corrido en la supercomputadora Derecho, muestra que el cizallamiento entre manchas de polaridad opuesta acumula la energía que alimenta las llamaradas X y las eyecciones de masa coronal; la simulación generó una llamarada X que liberó la mitad de la energía libre de la corona. El objetivo es mejorar el pronóstico de clima espacial.",
+    "fuente": "NSF NCAR & UCAR News (EE.UU.)",
+    "url": "https://news.ucar.edu/133103/when-sunspots-collide-nsf-ncar-simulation-captures-massive-solar-explosions",
+    "fecha": "1 dic",
+    "tema": "Clima espacial"
+   }
+  ],
+  "desastres": [
+   {
+    "titulo": "Erupción explosiva del Shiveluch en Kamchatka: ceniza a 10 km y alerta roja para la aviación",
+    "resumen": "El volcán ruso lanzó ceniza a unos 10 km de altura (posiblemente 12) el 4 de diciembre y el código de aviación pasó de naranja a rojo, el máximo. No se informaron heridos ni daños en poblados.",
+    "fuente": "Nature World News (EE.UU.)",
+    "url": "https://www.natureworldnews.com/articles/74247/20261204/kamchatkas-shiveluch-volcano-erupts-sending-ash-about-10-kilometres-high-triggering-red.htm",
+    "fecha": "4 dic",
+    "tema": "Volcanes"
+   },
+   {
+    "titulo": "Indonesia: el Semeru vuelve a entrar en erupción con flujo piroclástico de 5 km",
+    "resumen": "El volcán más alto de Java tuvo una erupción de más de cinco minutos en la madrugada del sábado, con una columna de ceniza de 1.000 m y un flujo piroclástico hacia Besuk Kobokan. Sigue en nivel III de IV y rige exclusión de 5 km (13 km sobre el cauce).",
+    "fuente": "Malay Mail (Malasia)",
+    "url": "https://www.malaymail.com/news/world/2026/12/05/indonesias-mount-semeru-erupts-again-sends-ash-plume-1km-above-summit/246048",
+    "fecha": "5 dic",
+    "tema": "Volcanes"
+   },
+   {
+    "titulo": "Tasmania: nuevo incendio forestal en la costa este mientras sigue el de Flinders Island",
+    "resumen": "Un fuego en monte cerrado al norte de Triabunna obligó a pedir evacuación en Sandy Flats Hill y Green Hills y podría durar varios días. El incendio de Flinders Island, activo hace dos semanas, ya quemó más de 17.000 hectáreas.",
+    "fuente": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-04/bushfire-burning-near-triabunna-tasmania-east-coast/107463228",
+    "fecha": "4 dic",
+    "tema": "Incendios forestales"
+   },
+   {
+    "titulo": "Lluvias en Baja California: tres muertos en Tijuana y Rosarito",
+    "resumen": "El temporal que también golpeó el sur de California dejó tres víctimas (una arrastrada hasta territorio de EE.UU.), unas 80 viviendas afectadas, más de 200 rescates y 240 personas en albergues. El gobierno estatal descartó pedir declaratoria de emergencia.",
+    "fuente": "La Verdad (México)",
+    "url": "https://laverdad.com.mx/2026/12/lluvias-dejan-tres-muertos-en-baja-california/",
+    "fecha": "4 dic",
+    "tema": "Inundaciones"
+   },
+   {
+    "titulo": "Ecuador: las lluvias de El Niño ya suman 36 muertos y 151.000 afectados",
+    "resumen": "Desde la alerta roja de agosto hubo 2.492 eventos adversos, casi 39.000 viviendas dañadas y 57 puentes afectados; solo en las 24 horas previas al 4 de diciembre se registraron 31 nuevos eventos en 13 provincias, con Bolívar, Manabí y El Oro como las más golpeadas.",
+    "fuente": "Metro Ecuador (Ecuador)",
+    "url": "https://www.metroecuador.com.ec/noticias/2026/12/04/el-nino-en-ecuador-suma-36-fallecidos-en-medio-de-inundaciones-deslizamientos-y-danos-viales/",
+    "fecha": "4 dic",
+    "tema": "Inundaciones"
+   },
+   {
+    "titulo": "Sismo de magnitud 5,3 frente a Mackay, el mayor de la zona en una década",
+    "resumen": "El terremoto, a 5 km de profundidad y a 5 km de la costa de Queensland, hizo temblar edificios y agrietó al menos una casa; no hubo amenaza de tsunami y se esperan réplicas cerca de Bowen y Airlie Beach.",
+    "fuente": "ABC News (Australia)",
+    "url": "https://abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
+    "fecha": "3 dic",
+    "tema": "Terremotos"
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "Una jueza de EE.UU. reprende a un abogado que litigó casi enteramente leyendo respuestas de IA en la audiencia",
+    "resumen": "En un juicio federal en Illinois contra U.S. Steel, la jueza Nancy Rosenstengel vio al abogado consultar y leer en voz alta una IA en su celular, aun después de que ella objetara. No lo sancionó, pero falló contra su cliente y cambió sus reglas para prohibir la IA en los alegatos orales.",
+    "fuente": "TechCrunch (EE.UU.)",
+    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "fecha": "1 dic",
+    "tema": "IA y Justicia"
+   },
+   {
+    "titulo": "La IA colapsa los sistemas de acceso a la información pública en EE.UU.",
+    "resumen": "Startups con más de US$100 millones de inversión minan registros públicos de miles de organismos para vender datos, y la IA facilita pedidos ciudadanos más largos: las agencias federales recibieron 1,7 millones de solicitudes y las apelaciones en Pensilvania pasarían de 4.000 a 6.000. Indiana ya permite rechazar pedidos sospechosos de scraping y California declaró que una IA no es 'parte del público'.",
+    "fuente": "MIT Technology Review (EE.UU.)",
+    "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+    "fecha": "25 nov",
+    "tema": "IA y Estado"
+   },
+   {
+    "titulo": "La IA ayudó a resolver el mayor problema de la matemática. ¿Y ahora qué?",
+    "resumen": "Según la revista, el matemático de Anthropic Levent Alpöge usó Claude para atacar la hipótesis de Riemann. El medallista Fields Timothy Gowers se pregunta qué viene después, y la nota advierte que la medicina no es el paso natural porque sus resultados exigen ensayos reales y no verificaciones automáticas.",
+    "fuente": "MIT Technology Review (EE.UU.)",
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "fecha": "30 nov",
+    "tema": "Modelos de IA y ciencia"
+   },
+   {
+    "titulo": "Si Europa quiere ser 'soberana' como China, no necesita 50.000 millones: le alcanza con cerrarle la puerta a Google",
+    "resumen": "Análisis crítico de la política industrial digital europea: Baidu, WeChat o Alibaba crecieron tras los bloqueos a Facebook (2009) y Google (2010), mientras la UE arma un fondo que recién funcionaría en 2028 y sus gobiernos siguen comprándoles a Microsoft y Google. El autor propone usar las compras públicas, de más de dos billones de euros anuales, como palanca.",
+    "fuente": "Xataka (España)",
+    "url": "https://www.xataka.com/empresas-y-economia/europa-va-a-gastar-50-000-millones-tener-sus-propias-tecnologicas-china-consiguio-euro-cerrando-puerta-a-google",
+    "fecha": "30 nov",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Un atacante entró a 1Password a través de la cuenta de GitHub de un empleado",
+    "resumen": "El intruso llegó a servidores de la empresa y se llevó una lista de clientes, aunque las contraseñas quedaron protegidas por el diseño cifrado del servicio. Todavía no se sabe exactamente cómo comprometió la cuenta.",
+    "fuente": "Xataka (España)",
+    "url": "https://www.xataka.com/seguridad/dentro-1passworda-1password-le-entro-atacante-a-traves-cuenta-github-empleado",
+    "fecha": "27 nov",
+    "tema": "Privacidad y ciberseguridad"
+   },
+   {
+    "titulo": "Claude llega al Apple Watch con app propia y comandos de voz",
+    "resumen": "Anthropic lanzó una app independiente para el reloj, disponible en todos los planes incluido el gratuito; requiere watchOS 26 y un iPhone vinculado. Puede acceder a recordatorios, ubicación y calendario, permisos que el usuario puede restringir.",
+    "fuente": "TechCrunch (EE.UU.)",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "fecha": "1 dic",
+    "tema": "Empresas de IA"
+   }
+  ],
+  "ciencia": [
+   {
+    "titulo": "Un asentamiento de 8.500 años en el Desierto Occidental de Egipto muestra cómo se vivía en un Sahara verde",
+    "resumen": "Una misión egipcio-italiana identificó en el valle de Rajah (Farafra) un sitio con unos 200 rasgos arqueológicos, estructuras de piedra y áreas domésticas diferenciadas, junto a sedimentos de antiguos lagos. Por su escala sugiere una comunidad estable y no un campamento, en plena adaptación a la desertificación; la cronología todavía es preliminar.",
+    "fuente": "HeritageDaily (Reino Unido)",
+    "url": "https://www.heritagedaily.com/2026/11/8500-year-old-settlement-identified-in-egypts-western-desert/160203",
+    "fecha": "30 nov",
+    "tema": "Prehistoria"
+   },
+   {
+    "titulo": "Huesos de ciervo gigante podrían adelantar 1.000 años la llegada de humanos a Irlanda",
+    "resumen": "Dos huesos de ciervo gigante de la cueva de Ballynamintra (Waterford), datados hace unos 13.500 años en el cálido Allerød previo al Dryas Reciente, muestran posibles marcas de carnicería. Si se confirman, superarían la rótula de oso cortada de Clare (~12.800 años); los autores advierten que mordidas de lobo y la erosión complican la lectura.",
+    "fuente": "Archaeology News Online Magazine (EE.UU.)",
+    "url": "https://archaeologymag.com/2026/11/giant-deer-bones-with-butchery-marks-in-ireland/",
+    "fecha": "26 nov",
+    "tema": "Prehistoria"
+   },
+   {
+    "titulo": "El Homo erectus sobrevivió en selvas tropicales del sur de China hasta hace unos 184.000 años",
+    "resumen": "Dos estudios en Nature, con ocho dientes y miles de fósiles de las cuevas Baxian y Naxian (Guangxi) datados por cinco métodos, ubican al H. erectus en selva densa entre 324.000 y 184.000 años atrás. Es la evidencia fiable más reciente de la especie en China continental y sugiere que la región funcionó como refugio.",
+    "fuente": "ScienceDaily / Macquarie University (EE.UU./Australia)",
+    "url": "https://sciencedaily.com/releases/2026/12/261201200721.htm",
+    "fecha": "4 dic",
+    "tema": "Evolución"
+   },
+   {
+    "titulo": "La forma de cada respiración se refleja en las ondas cerebrales ligadas a la memoria",
+    "resumen": "Con registros intracraneales de 16 pacientes con epilepsia, un equipo de UC San Diego mostró que la forma de cada ciclo respiratorio (tiempo, volumen, perfil) se acopla a la forma de las oscilaciones neuronales en zonas de emoción y memoria, más allá de la frecuencia respiratoria. Publicado en The Journal of Neuroscience; falta replicarlo de forma no invasiva.",
+    "fuente": "ScienceDaily (EE.UU.)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+    "fecha": "4 dic",
+    "tema": "Neurociencia"
+   },
+   {
+    "titulo": "Moscas de la nieve: los insectos que 'deberían estar muertos' y siguen activos bajo cero",
+    "resumen": "El genoma de la mosca de la nieve reveló proteínas anticongelantes hasta 100 veces más potentes que las de peces antárticos y posibles genes para generar calor; moscas Drosophila con esos genes resistieron mejor el frío. Quanta repasa además larvas que sobreviven a -52 °C o se 'vitrifican' a -100 °C.",
+    "fuente": "Quanta Magazine (EE.UU.)",
+    "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+    "fecha": "4 dic",
+    "tema": "Biología"
+   },
+   {
+    "titulo": "25 años después, los stents no redujeron infartos ni muertes en enfermedad coronaria estable",
+    "resumen": "El seguimiento a largo plazo del ensayo COURAGE (959 pacientes, hasta 25 años) no halló diferencia significativa entre angioplastia con stent más medicación y medicación sola: 93,3% vs. 91% de infarto o muerte acumulados. Publicado en JAMA y presentado en la AHA.",
+    "fuente": "ScienceDaily / Univ. de Colorado (EE.UU.)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
+    "fecha": "2 dic",
+    "tema": "Medicina"
+   }
+  ],
+  "pensamiento": [
+   {
+    "titulo": "Hallan la verdadera cámara funeraria de la pirámide del faraón Sahura",
+    "resumen": "En Abusir, el Abusir Project mostró que la sala tenida por cámara funeraria desde 1837 era una antecámara: la real está al oeste, mide unos 8,85 × 3,65 m y sería la mayor documentada de las dinastías V y VI. Aparecieron fragmentos del sarcófago de basalto y rastros de saqueo.",
+    "fuente": "HeritageDaily (Reino Unido)",
+    "url": "https://www.heritagedaily.com/2026/12/archaeologists-identify-royal-burial-chamber-inside-pharaoh-sahuras-pyramid/160268",
+    "fecha": "4 dic",
+    "tema": "Historia y arquitectura"
+   },
+   {
+    "titulo": "Escaneos láser sugieren que una inscripción perdida del Coliseo honraba a Domiciano",
+    "resumen": "Investigadores de Warwick escanearon los orificios de las letras metálicas desaparecidas y proponen leer 'harenam' y 'Domitianus Augustus': la inscripción conmemoraría la remodelación de la arena por Domiciano, borrada tras su damnatio memoriae. Aclaran que la reconstrucción no es segura.",
+    "fuente": "HeritageDaily (Reino Unido)",
+    "url": "https://www.heritagedaily.com/2026/12/laser-scans-reveal-possible-lost-inscription-honouring-emperor-domitian-at-the-colosseum/160265",
+    "fecha": "4 dic",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "Ciudades en el bolsillo: monedas romanas que mostraban el paisaje urbano de cada ciudad",
+    "resumen": "Algunas monedas provinciales romanas reemplazaban dioses y mitos por vistas y monumentos de su propia ciudad, como Neápolis (Nablus) o Heliópolis (Baalbek), y al circular regionalmente difundían su esplendor: una forma temprana de 'marca ciudad'.",
+    "fuente": "Current World Archaeology / The Past (Reino Unido)",
+    "url": "https://the-past.com/world-archaeology/140/comment/depicting-the-city-coins-and-urban-centres-in-antiquity/",
+    "fecha": "18 nov",
+    "tema": "Urbanismo"
+   },
+   {
+    "titulo": "Charles Higham: ¿el cobre ya marcaba estatus familiar en la Edad del Cobre?",
+    "resumen": "Columna del arqueólogo Charles Higham que revisita el cementerio húngaro de Tiszapolgár-Basatanya y propone usar ADN antiguo para ver si los objetos de cobre, traídos de minas a 400 km, se concentraban en ciertas familias, es decir, en los orígenes de la desigualdad heredada.",
+    "fuente": "Current World Archaeology / The Past (Reino Unido)",
+    "url": "https://the-past.com/world-archaeology/140/comment/the-generations-game/",
+    "fecha": "18 nov",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Seis siglos de investigación sobre la felicidad, condensados en cinco lecciones",
+    "resumen": "Quince pioneros de la ciencia del bienestar, con unos 600 años de experiencia sumada, concluyen en el Journal of Happiness Studies que pesan más los vínculos, el propósito y los hábitos que el dinero una vez cubiertas las necesidades básicas, y que una vida feliz no exige estar feliz todo el tiempo.",
+    "fuente": "ScienceDaily / Simon Fraser University (EE.UU./Canadá)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+    "fecha": "30 nov",
+    "tema": "Filosofía"
+   },
+   {
+    "titulo": "Un contraejemplo demuestra que no siempre existe un reparto 'sin envidia' de bienes indivisibles",
+    "resumen": "Matemáticos del Max Planck y de UNSW probaron que las asignaciones EFX (la envidia desaparece al quitar un objeto) no siempre existen: hallaron un caso con 3 personas y 8 bienes, generalizable. Toca de lleno la vieja pregunta filosófica sobre qué es un reparto justo; el caso de valoraciones aditivas sigue abierto.",
+    "fuente": "Quanta Magazine (EE.UU.)",
+    "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+    "fecha": "2 dic",
+    "tema": "Filosofía"
+   }
+  ],
+  "x": [
+   {
+    "titulo": "Rezaei, en X: Ormuz seguirá cerrado \"sin excepciones ni descuentos\"",
+    "resumen": "El funcionario del Consejo Supremo de Seguridad Nacional de Irán escribió que el estrecho no se abrirá hasta que se cumplan las siete condiciones de Teherán. Dijo además que a Trump le falta \"coraje para admitir la derrota\".",
+    "fuente": "Inquisitr (EE.UU.)",
+    "url": "https://www.inquisitr.com/iran-strait-hormuz-closed-conditions-rezaei/",
+    "fecha": "4 dic",
+    "tema": "Mohsen Rezaei"
+   },
+   {
+    "titulo": "Bullrich cuestionó el video con IA que Milei compartió en redes: \"No tiene que pasar\"",
+    "resumen": "La jefa del bloque libertario en el Senado criticó el video en el que el Presidente aparece golpeando a periodistas. Dijo que, aunque Milei no lo haya hecho, al republicarlo \"también tiene un involucramiento\".",
+    "fuente": "Noticias Argentinas (Argentina)",
+    "url": "https://noticiasargentinas.com/politica/---javier-milei-en-vivo--anuncios-y-medidas-del-gobierno-minuto-a-minuto-del-4-de-diciembre-de-2026_a6b1288df32f95e28b43dc64f",
+    "fecha": "4 dic",
+    "tema": "Patricia Bullrich"
+   },
+   {
+    "titulo": "Pezeshkian, en X: Irán no se doblegará ante una \"guerra impuesta e injusta\"",
+    "resumen": "El presidente iraní publicó el mensaje mientras Teherán recibía a líderes de la cumbre de la ECO. Acusó a Israel de empujar a EE.UU. a atacar a Irán.",
+    "fuente": "HNGN (EE.UU.)",
+    "url": "https://www.hngn.com/articles/274042/20261204/iran-says-three-tankers-hit-mines-vows-hormuz-stays-shut.htm",
+    "fecha": "4 dic",
+    "tema": "Masoud Pezeshkian"
+   }
+  ],
+  "libros": [
+   {
+    "titulo": "'Offa: King of the Mercians': la primera biografía académica y accesible del gran rey anglosajón",
+    "resumen": "El historiador Naismith reconstruye el reinado de Offa (757–796), cumbre del poder de Mercia, con monedas, monumentos, cecas y nuevos estudios sobre el Dique de Offa y sus vínculos con los francos y Roma. Current Archaeology la presenta como una verdadera 'primera vez'.",
+    "fuente": "Current Archaeology / The Past (Reino Unido)",
+    "url": "https://the-past.com/current-archaeology/442/books/offa-king-of-the-mercians/",
+    "fecha": "29 nov",
+    "tema": "Biografía"
+   },
+   {
+    "titulo": "'The Sea-King and the Sorceress': Neil Price cuenta la era vikinga a través de 21 tumbas",
+    "resumen": "Del jefe de los barcos funerarios de Salme (Estonia) a las mujeres de Oseberg, Price combina arqueología, sagas y antropología para retratar la sociedad vikinga desde el siglo VIII hasta el XI, del Ártico a España y Ucrania. La reseña lo considera innovador aunque desparejo.",
+    "fuente": "Current World Archaeology / The Past (Reino Unido)",
+    "url": "https://the-past.com/world-archaeology/140/books/the-sea-king-and-the-sorceress-life-and-death-in-the-viking-age/",
+    "fecha": "19 nov",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "'Protest and Struggle': seis siglos de protesta en 50 sitios de Inglaterra y Gales",
+    "resumen": "James Dinn recorre los lugares físicos de la resistencia, de la revuelta campesina de 1381 a la batalla de Orgreave en la huelga minera de 1984. Una síntesis accesible, aunque cada caso recibe pocos párrafos.",
+    "fuente": "Current Archaeology / The Past (Reino Unido)",
+    "url": "https://the-past.com/current-archaeology/442/books/protest-and-struggle-50-historic-sites-in-england-and-wales/",
+    "fecha": "29 nov",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "'Empires of the Southern Ocean': las primeras civilizaciones del Sudeste Asiático",
+    "resumen": "O'Reilly actualiza y amplía su obra de 2007 sobre los primeros estados del Sudeste Asiático continental e insular, sumando la península malaya y Dai Viet; un manual claro pensado para estudiantes.",
+    "fuente": "Current World Archaeology / The Past (Reino Unido)",
+    "url": "https://the-past.com/world-archaeology/140/books/empires-of-the-southern-ocean-early-civilizations-of-mainland-and-insular-southeast-asia/",
+    "fecha": "19 nov",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "'Battle': Iain MacGregor explica qué decidió las batallas, de Bannockburn a Kiev",
+    "resumen": "En lugar de un orden cronológico, el libro agrupa batallas en cinco factores (moral, liderazgo, innovación, engaño y momento/números), del sitio de Constantinopla de 717 a la defensa de Kiev en 2022. La reseña destaca su prosa fluida y su amplitud de fuentes.",
+    "fuente": "Military History Matters / The Past (Reino Unido)",
+    "url": "https://the-past.com/military-history/155/books/battle-the-moments-that-transformed-warfare-from-ancient-greece-to-ukraine/",
+    "fecha": "8 nov",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "'The Celtic World: A History': John Waddell revisa qué significa ser 'celta'",
+    "resumen": "Waddell define al celta como quien habla una lengua celta y repasa cómo se construyó el estudio de la Edad del Hierro, de los textos irlandeses medievales al choque entre erudición y Romanticismo en el siglo XVIII. Un panorama muy ilustrado.",
+    "fuente": "Current Archaeology / The Past (Reino Unido)",
+    "url": "https://the-past.com/current-archaeology/441/books/the-celtic-world-a-history/",
+    "fecha": "1 nov",
+    "tema": "Historia"
+   }
+  ],
+  "cine": [
+   {
+    "titulo": "\"The Invite\", de Olivia Wilde, gana como mejor película en los Gotham Awards",
+    "resumen": "La comedia de A24 se llevó el premio mayor en una noche de empates: John Malkovich (\"Wild Horse Nine\") y Julianne Moore (\"The Debut\") compartieron actuación protagónica, y Andrey Zvyagintsev y Jane Schoenbrun, mejor dirección. Primer hito fuerte de la temporada de premios.",
+    "fuente": "Deadline (EE.UU.)",
+    "url": "https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/",
+    "fecha": "30 nov",
+    "tema": "Premios, Cine independiente"
+   },
+   {
+    "titulo": "Series de diciembre: un thriller político nuclear, el caso JonBenét Ramsey y la nueva \"Harry Potter\"",
+    "resumen": "Netflix estrena \"Trinity\", sobre un oficial de submarino atrapado en un programa secreto, y una miniserie sobre el asesinato de JonBenét Ramsey; HBO Max lanza el 25 la adaptación televisiva de la primera novela de Rowling.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://infobae.com/espana/cultura/2026/11/30/las-series-que-no-te-puedes-perder-en-diciembre-de-orgullo-y-prejuicio-al-regreso-de-harry-potter",
+    "fecha": "30 nov",
+    "tema": "Series, Plataformas"
+   },
+   {
+    "titulo": "\"November 1963\" y \"Elsinore\": el asesinato de Kennedy y un biopic de Ian Charleson llegan en diciembre",
+    "resumen": "Roland Joffé dirige a John Travolta y Mandy Patinkin en un drama que atribuye el crimen de JFK a la mafia de Chicago, y Andrew Scott encarna al actor Ian Charleson en sus últimos meses mientras prepara \"Hamlet\".",
+    "fuente": "Screen Rant (EE.UU.)",
+    "url": "https://screenrant.com/december-2026-movies-theaters-release-dates",
+    "fecha": "28 nov",
+    "tema": "Estrenos, Biopic, Historia"
+   },
+   {
+    "titulo": "Netflix contrata al equipo que impulsó 'Una batalla tras otra' para ir por los Oscar",
+    "resumen": "La plataforma suma a los responsables de la campaña de premios de la película de Paul Thomas Anderson para buscar las estatuillas mayores que todavía no ganó.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://www.lanacion.com.ar/espectaculos/cine/netflix-contrato-a-los-impulsores-de-una-batalla-tras-otra-para-ir-en-busca-de-los-premios-oscar-que-nid30112026/",
+    "fecha": "30 nov",
+    "tema": "Industria, carrera al Oscar"
+   },
+   {
+    "titulo": "Cinco mil figuras del cine británico piden una ley contra las réplicas hechas con IA",
+    "resumen": "Emma Thompson, Kate Winslet, Brian Cox, Kenneth Branagh y Cate Blanchett, entre otros, firmaron una carta del sindicato Equity que reclama al gobierno británico reconocer derechos de personalidad artística frente a las copias digitales no autorizadas.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/cultura/2026/11/30/5000-nombres-del-cine-piden-al-gobierno-britanico-leyes-que-les-protejan-de-imagenes-ia/",
+    "fecha": "30 nov",
+    "tema": "Industria, inteligencia artificial"
+   },
+   {
+    "titulo": "'Gordon': qué es ficción y qué es historia en la serie de Netflix sobre los años setenta",
+    "resumen": "La Nación repasa los personajes y hechos políticos de la serie argentina y separa lo inventado de lo documentado.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://www.lanacion.com.ar/espectaculos/politica-personajes-y-hechos-que-hay-de-ficcion-y-que-de-realidad-en-gordon-la-serie-de-netflix-nid27112026/",
+    "fecha": "27 nov",
+    "tema": "Series históricas y políticas"
+   }
+  ],
+  "arte": [
+   {
+    "titulo": "El sector Zero 10 de Art Basel lleva el arte digital 'de regreso al futuro'",
+    "resumen": "Crónica del nuevo sector dedicado al arte digital en la edición 2026 de Art Basel Miami Beach, que abre al público del 4 al 6 de diciembre con un recinto reconfigurado.",
+    "fuente": "The Art Newspaper (Reino Unido)",
+    "url": "https://www.theartnewspaper.com/2026/12/02/art-basels-zero-10-sector-takes-digital-art-back-to-the-future",
+    "fecha": "2 dic",
+    "tema": "Ferias / arte digital"
+   },
+   {
+    "titulo": "Luis Manuel Otero Alcántara celebra su libertad en Art Basel",
+    "resumen": "El artista cubano Luis Manuel Otero Alcántara aparece en Art Basel Miami Beach celebrando su reciente libertad; la nota sigue su paso por la feria.",
+    "fuente": "The Art Newspaper (Reino Unido)",
+    "url": "https://www.theartnewspaper.com/2026/12/02/luis-manuel-otero-alcantara-celebrates-his-newfound-freedom-at-art-basel",
+    "fecha": "2 dic",
+    "tema": "Arte y libertad"
+   },
+   {
+    "titulo": "Singapur llevará a la Bienal de Arquitectura de Venecia 2027 la idea del edificio como reserva de materiales",
+    "resumen": "Un equipo interdisciplinario (Type0 Architecture, The Press Room, Superstructure, Ramboll y Singapore Polytechnic), elegido entre 38 propuestas, presentará 'Build-to-Reserve: Stockpile as Architecture'. Se verá en las Sale d'Armi del 8 de mayo al 21 de noviembre de 2027.",
+    "fuente": "Artdaily (EE.UU.)",
+    "url": "https://artdaily.com/news/203723/Interdisciplinary-team-appointed-to-reimagine-buildings-as-material-reserves-at-Singapore-Pavilion",
+    "fecha": "2 dic",
+    "tema": "Bienales de arquitectura"
+   },
+   {
+    "titulo": "Una muestra en Bengaluru rastrea la historia colonial de la 'silla del plantador'",
+    "resumen": "PLANTED!, de The Registry: Centre for Design, lleva a formato físico un archivo digital dirigido por Rachel Lee y Sarita Sundar sobre este mueble de la época colonial, con afiches de artistas y postales. Va del 5 al 8 de diciembre en 'Prithvi', con entrada libre.",
+    "fuente": "Artdaily (EE.UU.)",
+    "url": "https://artdaily.com/news/203718/The-Registry--Centre-for-Design-in-Bengaluru-opens-an-exhibition-tracing-the-colonial-history-of-the-planter-s-chair",
+    "fecha": "2 dic",
+    "tema": "Mobiliario"
+   },
+   {
+    "titulo": "Un lugar de trabajo que se prolonga en el paisaje: la sede de Wikicampers",
+    "resumen": "ArchDaily presenta las oficinas centrales de Wikicampers, plataforma de alquiler de casas rodantes: un edificio pensado para abrirse y fundirse con el entorno natural que lo rodea.",
+    "fuente": "ArchDaily (EE.UU./Chile)",
+    "url": "https://www.archdaily.com/1188844/a-workplace-that-extends-into-the-landscape-the-wikicampers-headquarters",
+    "fecha": "2 dic",
+    "tema": "Arquitectura y paisaje"
+   },
+   {
+    "titulo": "Fuuga, el nuevo centro musical de PES-Architects en Turku, en fotos de Marc Goodwin",
+    "resumen": "Serie fotográfica de Marc Goodwin sobre el recién inaugurado centro de música Fuuga en Turku (Finlandia), proyectado por el estudio finlandés PES-Architects.",
+    "fuente": "ArchDaily (EE.UU./Chile)",
+    "url": "https://www.archdaily.com/1189385/pes-architects-recently-opened-music-centre-fuuga-in-turku-photographed-by-marc-goodwin",
+    "fecha": "30 nov",
+    "tema": "Fotografía de arquitectura"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "S3E11 An Enemy Within: The Merchant of Menace",
+    "resumen": "Kiriakou y Alan Katz reconstruyen la historia de Bofors, el fabricante sueco de armas, y sus negocios turbios. Se preguntan si los vínculos con Olof Palme y la traición de su jefe de operaciones, Martin Ardbo, pesaron en el asesinato del primer ministro en 1986.",
+    "fuente": "John Kiriakou's Dead Drop (EE.UU.)",
+    "url": "https://podcasts.apple.com/us/podcast/s3e11-an-enemy-within-the-merchant-of-menace/id1844905790?i=1000804819877",
+    "fecha": "30 nov",
+    "tema": "Inteligencia, Guerra Fría, tráfico de armas, caso Palme"
+   },
+   {
+    "titulo": "Hunter Biden: \"I Was Stupid and Greedy, Not Corrupt!\"",
+    "resumen": "En dos horas de entrevista, Hunter Biden repasa el caso de la laptop de 2020 y su censura en redes, y habla de sus negocios con Burisma y China: admite que fueron un error, pero niega haber recibido sobornos. También cuenta su adicción y su recuperación.",
+    "fuente": "Triggernometry (Reino Unido)",
+    "url": "https://podcasts.apple.com/us/podcast/hunter-biden-i-was-stupid-and-greedy-not-corrupt/id1375568988?i=1000805318684",
+    "fecha": "2 dic",
+    "tema": "Política de EE.UU., libertad de expresión, entrevistas"
+   },
+   {
+    "titulo": "Robert Pape: Iran Emerging as the World's 4th Great Power",
+    "resumen": "Robert Pape, politólogo de la Universidad de Chicago especializado en seguridad internacional, sostiene que Irán gana peso en el Golfo. Analiza los cambios en la gran estrategia de EE.UU., los vacíos de poder y una nueva arquitectura de seguridad regional, incluida la cuestión nuclear.",
+    "fuente": "Glenn Diesen – Greater Eurasia Podcast (Noruega)",
+    "url": "https://podcasts.apple.com/us/podcast/robert-pape-iran-emerging-as-the-worlds-4th-great-power/id1822142909?i=1000805534494",
+    "fecha": "3 dic",
+    "tema": "Geopolítica, Irán, Medio Oriente"
+   },
+   {
+    "titulo": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+    "resumen": "El historiador Dan Jones describe cómo era la vida cotidiana en un castillo medieval y repasa asedios famosos, la guerra de Troya y la leyenda del rey Arturo. También se pregunta cómo recordará la historia a nuestra época.",
+    "fuente": "Modern Wisdom – Chris Williamson (Reino Unido)",
+    "url": "https://podcasts.apple.com/us/podcast/the-terrifying-reality-of-life-in-a-medieval/id1347973549?i=1000805414980",
+    "fecha": "3 dic",
+    "tema": "Historia medieval, divulgación"
+   },
+   {
+    "titulo": "Inside the Machine: How the Establishment Protects Itself | Robert Jenrick",
+    "resumen": "Robert Jenrick, exministro del gabinete británico y hoy vocero económico de Reform UK, explica cómo las élites políticas e institucionales se protegen entre sí mientras los ciudadanos pagan el fracaso del Estado. La charla recorre la presión impositiva, el aumento de la deuda y la falta de rendición de cuentas.",
+    "fuente": "The Peter McCormack Show (Reino Unido)",
+    "url": "https://podcasts.apple.com/us/podcast/inside-the-machine-how-the-establishment-protects/id1317356120?i=1000805308191",
+    "fecha": "4 dic",
+    "tema": "Política británica, Estado, impuestos y deuda"
+   },
+   {
+    "titulo": "Gilbert Doctorow : What Does Trump Want In Ukraine?",
+    "resumen": "El juez Napolitano entrevista al analista Gilbert Doctorow sobre qué busca realmente Trump en Ucrania y cuáles son las perspectivas de negociación con Rusia. Es un episodio corto, de 26 minutos.",
+    "fuente": "Judging Freedom – Judge Napolitano (EE.UU.)",
+    "url": "https://podcasts.apple.com/us/podcast/gilbert-doctorow-what-does-trump-want-in-ukraine/id1591962689?i=1000805300461",
+    "fecha": "2 dic",
+    "tema": "Geopolítica, guerra en Ucrania, política exterior de EE.UU."
+   }
+  ]
+ }
+}
