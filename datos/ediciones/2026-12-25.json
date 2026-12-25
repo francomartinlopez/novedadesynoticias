@@ -1,0 +1,933 @@
+{
+ "fecha": "2026-12-25",
+ "secciones": {
+  "destacado": [
+   {
+    "titulo": "Paquetes bomba a YPF y Parques Nacionales: un detenido y pedido de captura internacional para el principal sospechoso",
+    "resumen": "Desactivaron en la sede de YPF un explosivo dirigido a su presidente, Horacio Marín, y detectaron en el Correo otro para el titular de Parques Nacionales. El juez Lijo ordenó la captura de Tomás Schenberger, cuyas huellas estarían en ambos paquetes; en Avellaneda detuvieron a Alejandro Campos, condenado por el ataque de 2010 a la embajada griega.",
+    "fuente": "Los Andes (Argentina)",
+    "url": "https://www.losandes.com.ar/policiales/identificaron-al-sospechoso-enviar-paquetes-bomba-ypf-emitieron-orden-captura-internacional-n6018957",
+    "fecha": "23 dic",
+    "tema": "Seguridad"
+   },
+   {
+    "titulo": "Irak deja de exportar petróleo tras ataques con drones a tres petroleros cerca de Basora",
+    "resumen": "Los ataques llegaron días después de la muerte en Irak de miembros de la Guardia Revolucionaria iraní, que Teherán atribuye a EE.UU. El petróleo aporta cerca del 90% de los ingresos del Estado iraquí y casi todo sale por Basora.",
+    "fuente": "Al Jazeera (Qatar)",
+    "url": "https://aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+    "fecha": "23 dic",
+    "tema": "Medio Oriente"
+   },
+   {
+    "titulo": "Perú: un alud en San Gabán (Puno) deja 54 muertos y unos 60 desaparecidos",
+    "resumen": "Las lluvias de El Niño provocaron la noche del 21 un deslizamiento que arrasó un tramo de la carretera Perú–Brasil y arrastró dos ómnibus. Es el segundo gran alud en dos semanas y el país está en emergencia nacional.",
+    "fuente": "El Espectador / AFP (Colombia)",
+    "url": "https://www.elespectador.com/mundo/america/al-menos-54-muertos-en-peru-y-mas-de-30-mineros-atrapados-en-bolivia-estragos-de-el-nino/",
+    "fecha": "23 dic",
+    "tema": "Desastres"
+   },
+   {
+    "titulo": "NYT: drones enviados por orden de Rusia habrían causado la explosión que mató a 20 en una fábrica serbia",
+    "resumen": "Según The New York Times, la explosión del 12 de diciembre en la fábrica de explosivos Prva Iskra, en Barič, habría sido un ataque con drones ordenado por Moscú. El Kremlin lo niega.",
+    "fuente": "The Times of Israel (Israel)",
+    "url": "https://www.timesofisrael.com/russian-ordered-drone-attack-likely-cause-of-deadly-serbia-factory-blast-nyt/",
+    "fecha": "23 dic",
+    "tema": "Europa"
+   },
+   {
+    "titulo": "Hotesur-Los Sauces: la UIF acusa a Cristina Kirchner de encabezar una asociación para lavar dinero con sus hoteles",
+    "resumen": "En el juicio oral, la UIF sostuvo que el Alto Calafate y Las Dunas sirvieron para reciclar fondos de empresas de Lázaro Báez, con contratos que garantizaban US$120.000 por mes, y señaló a Máximo Kirchner como pieza clave. El juicio sigue a fines de enero.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://lanacion.com.ar/politica/hotesur-los-sauces-leyeron-la-acusacion-de-la-uif-contra-cristina-y-maximo-kirchner-y-el-empresario-nid23122026",
+    "fecha": "23 dic",
+    "tema": "Justicia"
+   },
+   {
+    "titulo": "Caminata espacial de emergencia en Nochebuena para reparar el enfriamiento de la Estación Espacial",
+    "resumen": "Falló una bomba de amoníaco en uno de los dos circuitos de enfriamiento de la EEI y la NASA programó una salida para el 24, la segunda de su historia en esa fecha. Podrían hacer falta una o dos más; la tripulación no corre peligro.",
+    "fuente": "Scripps News (EE.UU.)",
+    "url": "https://www.scrippsnews.com/science-and-tech/space/nasa-astronauts-prepare-for-rare-christmas-eve-spacewalk-to-fix-cooling-system",
+    "fecha": "23 dic",
+    "tema": "Espacio"
+   }
+  ],
+  "argentina": [
+   {
+    "titulo": "El swap chino salva el pago de enero, pero el mercado teme que Beijing cobre antes que los bonistas",
+    "resumen": "Caputo usó US$1.800 millones del swap con China para cubrir parte de los US$4.400 millones que vencen el 9 de enero. Inversores temen que China quede como acreedor preferente, y el apoyo de hasta US$8.000 millones de EE.UU. para recomprar deuda sigue sin activarse.",
+    "fuente": "Perfil (Argentina)",
+    "url": "https://perfil.com/economia/el-puente-chino-de-caputo-el-swap-salva-enero-pero-el-mercado-teme-que-beijing-cobre-primero-amlhc4k5lMjE",
+    "fecha": "23 dic",
+    "tema": "Economía"
+   },
+   {
+    "titulo": "Santa Cruz: Claudio Vidal veta las PASO y los debates obligatorios del nuevo Código Electoral",
+    "resumen": "El gobernador promulgó en parte el código aprobado por la oposición: vetó las primarias y los debates entre candidatos a gobernador, y mantuvo la boleta única de papel y el fin de la ley de lemas.",
+    "fuente": "A24 (Argentina)",
+    "url": "https://www.a24.com/politica/el-gobernador-claudio-vidal-veto-las-paso-santa-cruz-n1628986",
+    "fecha": "23 dic",
+    "tema": "Provincias"
+   },
+   {
+    "titulo": "Los obispos le envían una carta navideña a Milei y le piden diálogo, con una cita de León XIV",
+    "resumen": "La comisión ejecutiva del Episcopado saludó al Presidente y retomó una frase del Papa sobre convertir las diferencias en diálogo. Llega semanas después del choque del Gobierno con la UCA por los datos de pobreza.",
+    "fuente": "Todo Jujuy (Argentina)",
+    "url": "https://www.todojujuy.com/jujuy/con-la-firma-del-obispo-cesar-fernandez-la-iglesia-le-envio-una-carta-javier-milei-navidad-n300580",
+    "fecha": "23 dic",
+    "tema": "Sociedad"
+   },
+   {
+    "titulo": "Marijuan pide indagar al 'Gordo Dan' y a otros tuiteros libertarios por pedir tanques y dinamitar el Congreso",
+    "resumen": "El fiscal pidió la indagatoria de Daniel Parisini y de otras tres cuentas por mensajes de julio de 2025 publicados mientras el Senado debatía leyes; los acusa de intimidación pública. Decidirá el juez Sebastián Ramos.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://lanacion.com.ar/politica/piden-la-indagatoria-del-gordo-dan-y-otros-tuiteros-libertarios-por-pedirle-a-milei-que-dinamite-el-nid23122026",
+    "fecha": "23 dic",
+    "tema": "Justicia"
+   },
+   {
+    "titulo": "Opinión — Marcelo Falak (crítico del Gobierno): Milei, la cadena nacional y la burbuja de 2027",
+    "resumen": "Falak sostiene que Milei culpó a la oposición y a la guerra externa por los problemas económicos y omitió los rescates del FMI y del Tesoro de EE.UU. Para él, la promesa de 2027 se apoya en herramientas que quizá ya no funcionen.",
+    "fuente": "Letra P (Argentina)",
+    "url": "https://www.letrap.com.ar/milei-cadena-nacional-y-la-burbuja-2027-n5429231",
+    "fecha": "23 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Federico Sturzenegger y Alejandro Cacace (liberales, oficialismo): cómo le regalamos a Paraguay la tercera flota",
+    "resumen": "Sostienen que el decreto de 1944 que reservaba el cabotaje a barcos de bandera argentina encareció los fletes y pasó la carga a los camiones. Presentan la nueva ley de cabotaje como el cumplimiento tardío de la libre navegación del artículo 26 de la Constitución.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://www.lanacion.com.ar/opinion/como-le-regalamos-a-paraguay-la-tercera-flota-nid23122026/",
+    "fecha": "23 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "locales": [
+   {
+    "titulo": "Rosario: la Cámara Federal ordena a Assa y a la Provincia un cronograma para tratar los efluentes cloacales que van al Paraná",
+    "resumen": "El fallo, en una causa por daño ambiental, exige fechas concretas para una planta que trate los cerca de 350 millones de litros diarios que el Emisario Sur vuelca sin tratar, e informes trimestrales al Enress.",
+    "fuente": "La Capital (Argentina)",
+    "url": "https://www.lacapital.com.ar/la-ciudad/dano-ambiental-la-camara-federal-rosario-fijo-metas-concretas-el-tratamiento-efluentes-cloacales-n10299443.html",
+    "fecha": "24 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "Rosario: desde Navidad la Línea de la Costa funciona todos los días hasta marzo",
+    "resumen": "El colectivo que une el centro con La Florida, Costa Alta y la Estación Fluvial pasa todos los días de 8 a 21.35, con trasbordo gratis a las demás líneas urbanas.",
+    "fuente": "Rosario Noticias – Municipalidad de Rosario (Argentina)",
+    "url": "https://rosarionoticias.gob.ar/page/noticias/id/761061/title/La-L%C3%ADnea-de-la-Costa-comienza-a-funcionar-todos-los-d%C3%ADas",
+    "fecha": "24 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "Córdoba: cómo funcionan colectivos, recolección y oficinas municipales en Navidad",
+    "resumen": "El 24 los colectivos tienen frecuencia de día hábil y el 25 de domingo; la recolección cambia de horario, las oficinas cierran salvo servicios esenciales y el estacionamiento medido es gratis.",
+    "fuente": "Hoy Día Córdoba (Argentina)",
+    "url": "https://hoydia.com.ar/hoy-cordoba/como-funcionaran-los-servicios-municipales-en-cordoba-durante-navidad/",
+    "fecha": "22 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "Verano en los ríos de Córdoba: estacionar en los balnearios cuesta de $5.000 a $16.000",
+    "resumen": "Las tarifas de la temporada dependen de la localidad y del vehículo. Cosquín y Santa Rosa de Calamuchita no cobran tarifa fija, y Cuesta Blanca e Icho Cruz prohibieron los parlantes en la costa.",
+    "fuente": "Perfil Córdoba (Argentina)",
+    "url": "https://www.perfil.com/cordoba/con-tarifas-de-hasta-16.000-cuanto-cuesta-estacionar-en-los-balnearios-cordobeses-aG1fg5j1xU0p",
+    "fecha": "23 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "CABA: reabrió la estación Medrano de la línea B del subte tras su renovación integral",
+    "resumen": "Volvió a abrir con accesos, vestíbulos y andenes renovados, muros impermeabilizados con revestimiento anticorrosión, luces LED, señalética en braille e información digital. Es la estación número 22 que renueva SBASE.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://infobae.com/sociedad/2026/12/22/reabre-una-estacion-clave-de-la-linea-b-del-subte-cuales-fueron-las-obras-que-se-realizaron",
+    "fecha": "22 dic",
+    "tema": "CABA"
+   },
+   {
+    "titulo": "Esteban Echeverría: Katopodis y Gray recorrieron el pavimento del Programa MAS en Monte Grande",
+    "resumen": "La obra en la calle Profesor A. Marxer suma veredas, cordones, luces LED y refugios de colectivo; la Provincia calcula que beneficiará a unas 300.000 personas.",
+    "fuente": "Gobierno de la Provincia de Buenos Aires (Argentina)",
+    "url": "https://gba.gob.ar/node/55678",
+    "fecha": "18 dic",
+    "tema": "Gran Buenos Aires"
+   }
+  ],
+  "climalocal": [
+   {
+    "titulo": "Rosario: Navidad con alerta amarilla por tormentas y un fin de semana más seco y templado",
+    "resumen": "El SMN puso a Rosario en alerta amarilla el 25 por tormentas fuertes con posible granizo y ráfagas de hasta 90 km/h. El sábado se esperan entre 18 °C y 26 °C y el domingo entre 16 °C y 28 °C.",
+    "fuente": "La Capital (Argentina)",
+    "url": "https://www.lacapital.com.ar/la-ciudad/el-tiempo-rosario-navidad-tambien-tiene-alerta-amarillo-tormentas-n10299485.html",
+    "fecha": "24 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "Córdoba: tormentas aisladas la mañana de Navidad y mejora durante el día, con 22 °C a 29 °C",
+    "resumen": "Tras una Nochebuena con tormentas fuertes, el 25 arranca con tormentas aisladas y luego queda mayormente nublado y casi sin lluvia.",
+    "fuente": "Vía Córdoba (Argentina)",
+    "url": "https://viapais.com.ar/cordoba/navidad-cordoba-anuncian-tormentas-fuertes-nochebuena-alerta-lluvias_0_nYWSM5bhTz.html",
+    "fecha": "23 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "AMBA: Navidad nublada con tormentas aisladas a la tarde y la noche, y máximas de 28 °C",
+    "resumen": "Para el 25 en Capital y el conurbano se espera cielo mayormente nublado, con chance de tormentas aisladas desde la tarde y temperaturas entre 22 °C y 28 °C.",
+    "fuente": "C5N (Argentina)",
+    "url": "https://www.c5n.com/sociedad/alerta-diluvio-lluvias-y-tormentas-el-amba-que-hora-se-larga-y-que-pasa-nochebuena-y-navidad-n257962",
+    "fecha": "23 dic",
+    "tema": "CABA y Gran Buenos Aires"
+   },
+   {
+    "titulo": "Ola de calor en el norte: segundo apagón masivo en una semana en cinco provincias, con Tucumán cerca de 47 °C",
+    "resumen": "El 23 se cortó la luz en Salta, Jujuy, Tucumán, Catamarca y Santiago del Estero en plena ola de calor. Se lo vinculó a una estación de Transener, aunque fuentes del sector ubican la causa de fondo fuera de la empresa.",
+    "fuente": "Ámbito (Argentina)",
+    "url": "https://www.ambito.com/energia/apagon-masivo-salta-y-el-norte-argentino-medio-una-fuerte-ola-calor-un-dia-la-navidad-n6359238/amp",
+    "fecha": "23 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "El Paraná no da tregua en Corrientes: más de 800 familias evacuadas y el 80% de Paso de la Patria bajo el agua",
+    "resumen": "El río llegó a 8,58 m en Paso de la Patria y a 8,93 m en Itatí, por encima del nivel de evacuación; en Goya quedó a 2 cm de esa cota.",
+    "fuente": "Perfil (Argentina)",
+    "url": "https://www.perfil.com/noticias/amp/sociedad/el-parana-no-da-tregua-en-corrientes-mas-de-800-familias-evacuadas-y-el-80-de-paso-de-la-patria-bajo-el-agua-alCEc6D9yeJA.phtml",
+    "fecha": "23 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "Temporal en el norte santafesino: 217 mm en San Cristóbal, familias evacuadas y calles anegadas",
+    "resumen": "Una tormenta con viento fuerte dejó inundaciones, árboles y cables caídos; San Cristóbal fue la ciudad más afectada, y en Reconquista cayeron 114 mm.",
+    "fuente": "Conclusión (Argentina)",
+    "url": "https://www.conclusion.com.ar/la-region/el-norte-santafesino-bajo-el-agua-mas-de-200-milimetros-de-lluvia-evacuados-y-graves-anegamientos-en-varias-localidades/12/2026/",
+    "fecha": "22 dic",
+    "tema": "Argentina"
+   }
+  ],
+  "eeuu": [
+   {
+    "titulo": "Trump llega a 2027 debilitado: un Congreso demócrata y su propio partido le ponen límites",
+    "resumen": "Por primera vez en su presidencia tendrá enfrente un Congreso demócrata, y varios republicanos ya lo enfrentaron por los archivos Epstein, el caso Nvidia y Rusia. La Casa Blanca se prepara para las investigaciones de la oposición.",
+    "fuente": "Bloomberg Government (EE.UU.)",
+    "url": "https://news.bgov.com/bloomberg-government-news/trump-enters-2027-as-a-lame-duck-with-his-own-party-pushing-back",
+    "fecha": "20 dic",
+    "tema": "Política"
+   },
+   {
+    "titulo": "Otro ataque de EE.UU. contra una supuesta lancha narco en el Caribe deja dos muertos",
+    "resumen": "Con el ataque del 22 de diciembre, las muertes de la campaña militar contra embarcaciones acusadas de narcotráfico, iniciada en septiembre de 2025, llegan al menos a 259.",
+    "fuente": "Stars and Stripes (EE.UU.)",
+    "url": "https://www.stripes.com/theaters/americas/2026-12-23/us-strike-drug-boat-kills-2-23842517.html",
+    "fecha": "23 dic",
+    "tema": "América Latina"
+   },
+   {
+    "titulo": "Trump invitó a Milei a una cena del 'Escudo de las Américas' en Mar-a-Lago, pero el Presidente no iría",
+    "resumen": "La cena del 29 de diciembre reuniría a 14 líderes de la región alineados contra los cárteles y la influencia china; según la Casa Rosada, Milei no viajaría por agenda.",
+    "fuente": "Perfil (Argentina)",
+    "url": "https://www.perfil.com/politica/trump-invito-a-milei-a-una-cena-del-consejo-de-las-americas-pero-no-iria-por-su-agenda-local-aDwdK8z2NU7l",
+    "fecha": "22 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "Venezuela, un año después de la captura de Maduro: Washington sigue atando las elecciones a las reformas",
+    "resumen": "Balance de la presidencia interina de Delcy Rodríguez, la negociación mediada por EE.UU., los presos liberados y el petróleo. Las elecciones siguen sin fecha y dependen de renovar el CNE y el Supremo.",
+    "fuente": "Diario Las Américas (EE.UU.)",
+    "url": "https://www.diariolasamericas.com/america-latina/2026-venezuela-maduro-maria-corina-y-una-promesa-elecciones-pulso-eeuu-n5406956",
+    "fecha": "22 dic",
+    "tema": "América Latina"
+   },
+   {
+    "titulo": "Opinión — Tyler O'Neil (conservador): la Navidad nos recuerda que la política no puede salvarnos",
+    "resumen": "Sostiene que muchos estadounidenses esperan de las elecciones una salvación que no pueden dar, aunque igual vale la pena trabajar por la justicia y el bien del prójimo.",
+    "fuente": "The Daily Signal (EE.UU.)",
+    "url": "https://www.dailysignal.com/2026/12/23/christmas-reminds-us-that-politics-cannot-save-us/",
+    "fecha": "23 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Robert Kuttner (progresista): Trump, en el limbo",
+    "resumen": "Describe a un presidente aislado, con derrotas judiciales y republicanos que ya no le temen, y advierte que un Trump herido puede volverse más peligroso hasta 2029.",
+    "fuente": "The American Prospect (EE.UU.)",
+    "url": "https://prospect.org/2026/12/21/trump-in-limbo/",
+    "fecha": "21 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "mundo": [
+   {
+    "titulo": "Rige la primera tregua navideña: Kiev y Moscú dicen que la respetarán, y Zelensky pide que sea indefinida",
+    "resumen": "El primer tramo de la tregua mediada por EE.UU. va hasta el 26 de diciembre y habrá otros dos (31 dic–2 ene y 6–8 ene). Ambos avisan que responderán a cualquier violación.",
+    "fuente": "Rzeczpospolita (Polonia)",
+    "url": "https://rp.pl/konflikty-zbrojne/art45681061-rozpoczal-sie-rozejm-bozonarodzeniowy-ukraina-i-rosja-potwierdzaja-ze-beda-go-przestrzegac",
+    "fecha": "25 dic",
+    "tema": "Ucrania-Rusia"
+   },
+   {
+    "titulo": "Líbano: incendian el árbol de Navidad de Beirut en medio de protestas de seguidores de Hezbolá",
+    "resumen": "El árbol de la Plaza de los Mártires fue quemado durante protestas contra el gobierno, que había enviado al Consejo Judicial una causa por contrabando de explosivos. Un juez ordenó investigar.",
+    "fuente": "Iran International (Reino Unido)",
+    "url": "https://www.iranintl.com/en/202612236975",
+    "fecha": "23 dic",
+    "tema": "Medio Oriente"
+   },
+   {
+    "titulo": "Corea del Norte amenaza con poner a todo Japón en la mira por su rearme",
+    "resumen": "Pyongyang calificó de 'temeraria' la nueva estrategia de seguridad de Tokio y advirtió que las zonas con armas de largo alcance podrían ser blancos estratégicos.",
+    "fuente": "South China Morning Post (Hong Kong)",
+    "url": "https://scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea",
+    "fecha": "23 dic",
+    "tema": "Asia"
+   },
+   {
+    "titulo": "Bélgica en crisis: el rey Felipe tuvo que reescribir de urgencia su discurso de Navidad",
+    "resumen": "La coalición 'Arizona' no logró aprobar el presupuesto y Bart De Wever renunció; los expertos prevén una crisis que seguirá abierta después de las fiestas.",
+    "fuente": "La DH (Bélgica)",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/22/belgique-en-crise-le-discours-du-roi-a-ete-chamboule-en-urgence-et-sest-transforme-en-veritable-casse-tete-cette-annee-2DIO2CZZURD6VBPKXOFYJBCPAA/",
+    "fecha": "24 dic",
+    "tema": "Europa"
+   },
+   {
+    "titulo": "Lula cierra su tercer mandato con 47% de aprobación y 45% de rechazo",
+    "resumen": "En la encuesta de Quaest (16–20 dic, más de 25.000 entrevistas) la ventaja de la aprobación baja de cuatro a dos puntos, aunque el rechazo está lejos del 52% de abril.",
+    "fuente": "Swissinfo / EFE (Suiza)",
+    "url": "https://www.swissinfo.ch/spa/lula-termina-su-tercer-mandato-con-un-47-%25-de-aprobaci%c3%b3n-y-un-45-%25-de-rechazo/92589765",
+    "fecha": "23 dic",
+    "tema": "América Latina"
+   },
+   {
+    "titulo": "Kenia da por terminado su brote de ébola, pero en el Congo la epidemia ya supera los 13.000 casos",
+    "resumen": "Kenia pasó 42 días sin contagios y cerró el brote con nueve casos y dos muertos. En la RD del Congo hay 13.392 casos confirmados y 6.710 muertos en ocho provincias.",
+    "fuente": "Anadolu (Turquía)",
+    "url": "https://aa.com.tr/en/africa/kenya-declares-end-to-ebola-outbreak-after-42-days/4168243",
+    "fecha": "23 dic",
+    "tema": "África"
+   }
+  ],
+  "finanzas": [
+   {
+    "titulo": "Cartera para 2027: bonos corporativos cerca de 8% en dólares y cuatro acciones para posicionarse",
+    "resumen": "Con el riesgo país por debajo de 800 puntos, un asesor propone para un perfil moderado 55% en renta fija (ON, GD30, GD35, AE38), 35% en acciones como YPF, Pampa, Vista y TGS, y 5% en oro.",
+    "fuente": "El Cronista (Argentina)",
+    "url": "https://www.cronista.com/finanzas-mercados/cartera-para-2027-la-inversion-que-deja-casi-8-en-dolares-y-las-cuatro-acciones-para-posicionarse/",
+    "fecha": "23 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "Wall Street espera otro 13% de suba del S&P 500 en 2027, pero con un camino accidentado",
+    "resumen": "En promedio, 22 estrategas ponen el índice en 8.250 puntos a fines de 2027 y Deutsche Bank llega a 9.000; Bank of America prevé al menos dos subas más de tasas de la Fed.",
+    "fuente": "The Star / Bloomberg (Malasia)",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/22/stock-watchers-see-rocky-path-to-eventual-gains",
+    "fecha": "22 dic",
+    "tema": "Wall Street"
+   },
+   {
+    "titulo": "Brasil: el real queda estable tras un IPCA-15 en línea, antes del feriado de Navidad",
+    "resumen": "En la última rueda antes de Navidad el dólar rondó R$ 5,65 y la B3 no abrió el 24. El mercado leyó como señal fiscal la versión de que Samuel Pessôa podría sumarse al equipo económico.",
+    "fuente": "O Povo / Agência Estado (Brasil)",
+    "url": "https://www.opovo.com.br/noticias/economia/2026/12/23/dolar-a-vista-ronda-a-estabilidade-apos-ipca-15-em-linha-com-o-esperado.html",
+    "fecha": "23 dic",
+    "tema": "Brasil"
+   },
+   {
+    "titulo": "China: la bolsa de Shanghái cae 0,68% y pierde los 3.600 puntos; el ChiNext se hunde 2,5%",
+    "resumen": "Más de 4.800 acciones bajaron, con semiconductores y electrónica al frente; bancos y aseguradoras subieron. Shenzhen retrocedió 1,73%.",
+    "fuente": "Tonghuashun (China)",
+    "url": "https://stock.10jqka.com.cn/20261223/c683187408.shtml",
+    "fecha": "23 dic",
+    "tema": "China/Asia"
+   },
+   {
+    "titulo": "Europa encadena cinco subas antes de Navidad: el DAX gana 1,4% y toca máximo de cinco semanas",
+    "resumen": "Las bolsas europeas cerraron en alza con el Brent a la baja; China evalúa nuevas restricciones a la exportación de tierras raras.",
+    "fuente": "XTB (Polonia)",
+    "url": "https://www.xtb.com/en/market-analysis/daily-summary-europe-rises-oil-falls-china-reacts",
+    "fecha": "23 dic",
+    "tema": "Europa"
+   },
+   {
+    "titulo": "El oro, en duda para el rally navideño: cae por debajo de US$ 3.600 tras la suba de tasas de la Fed",
+    "resumen": "La onza ronda US$ 3.577, más de 6% debajo de su nivel previo a la suba de la Fed del 9 de diciembre y 23% bajo el máximo de agosto; el soporte estaría cerca de US$ 3.420.",
+    "fuente": "Börse Express (Austria)",
+    "url": "https://www.boerse-express.com/news/articles/gold-weihnachtsrally-auf-dem-pruefstand-974156",
+    "fecha": "23 dic",
+    "tema": "Commodities"
+   }
+  ],
+  "datos": [
+   {
+    "titulo": "INDEC: superávit comercial de US$ 3.259 millones en noviembre y US$ 27.876 millones en once meses",
+    "resumen": "En noviembre las exportaciones crecieron 13,1% interanual y las importaciones 6,2%. El saldo de enero a noviembre triplica al del mismo período de 2025.",
+    "fuente": "Forbes Argentina (Argentina)",
+    "url": "https://www.forbesargentina.com/money/la-argentina-acumulo-superavit-comercial-us-27876-millones-primeros-once-meses-ano-n104896",
+    "fecha": "18 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "UTDT: la confianza del consumidor sube 4,8% en diciembre, pero cierra 2026 debajo del año pasado",
+    "resumen": "El índice llegó a 42,95 puntos, 5,7% menos que en diciembre de 2025; mejoró en ingresos altos y en el conurbano, y las expectativas macro de corto plazo cayeron 21,7% interanual.",
+    "fuente": "Perfil (Argentina)",
+    "url": "https://www.perfil.com/economia/la-confianza-del-consumidor-subio-48-en-diciembre-pero-cerro-2026-por-debajo-del-ano-pasado-aHlUH9o17uG4",
+    "fecha": "22 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "EE.UU.: la BEA confirma un crecimiento anualizado de 4,3% en el tercer trimestre",
+    "resumen": "En la tercera estimación el PIB no se revisó; el consumo subió a 3,9% y las exportaciones netas restaron 3,1 puntos. El dato del cuarto trimestre sale el 28 de enero.",
+    "fuente": "StockAnalysis (EE.UU.)",
+    "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/",
+    "fecha": "23 dic",
+    "tema": "EE.UU."
+   },
+   {
+    "titulo": "Conference Board: la confianza del consumidor estadounidense se desploma 10 puntos en diciembre",
+    "resumen": "El índice bajó de 102,4 a 92,2 y las expectativas quedaron en 73,8, en medio de temores por la inflación y las tasas.",
+    "fuente": "The Conference Board (EE.UU.)",
+    "url": "https://www.conference-board.org/topics/consumer-confidence/press/cci-dec-2026",
+    "fecha": "22 dic",
+    "tema": "EE.UU."
+   },
+   {
+    "titulo": "Canadá: el PIB crece 0,2% en octubre por la recuperación de las arenas bituminosas",
+    "resumen": "Según Statistics Canada, la producción de bienes subió 1,2% y los servicios cayeron 0,2%; la estimación anticipada de noviembre muestra una baja de 0,1%.",
+    "fuente": "The Hub (Canadá)",
+    "url": "https://thehub.ca/2026/12/23/canadas-economy-grows-0-2-in-october-as-oil-sands-restarts-offset-weaker-retail-and-housing/",
+    "fecha": "23 dic",
+    "tema": "Mundo"
+   },
+   {
+    "titulo": "Eurostat: la producción de la construcción baja 0,4% en la zona euro",
+    "resumen": "El último dato mensual de la oficina estadística europea muestra una caída de 0,4% en la actividad de la construcción de la eurozona.",
+    "fuente": "Eurostat (Unión Europea)",
+    "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-18122026-ap",
+    "fecha": "18 dic",
+    "tema": "Europa"
+   }
+  ],
+  "ideas": [
+   {
+    "titulo": "Opinión — Joseph Solis-Mullen (Mises Institute, austríaco): en defensa de los precios dinámicos",
+    "resumen": "Sostiene que las tarifas dinámicas, como las de Uber, transmiten información sobre escasez y demanda, y que la competencia es mejor remedio que prohibirlas.",
+    "fuente": "Mises Institute (EE.UU.)",
+    "url": "https://mises.org/mises-wire/defense-dynamic-pricing",
+    "fecha": "24 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Walter Block (FEE, libertario): semáforos, carteles de pare y el mito del pleno empleo",
+    "resumen": "Siguiendo a Hazlitt, argumenta que reemplazar semáforos por personas crearía empleos pero reduciría la producción: el empleo es un medio, no un fin.",
+    "fuente": "Foundation for Economic Education (EE.UU.)",
+    "url": "https://fee.org/articles/traffic-lights-stop-signs-and-full-employment/",
+    "fecha": "23 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Luc Lelièvre (Mises Institute, liberal clásico): globalización sin globalismo",
+    "resumen": "Separa el intercambio voluntario entre países de los proyectos de gobierno supranacional y sostiene que la cooperación económica no exige una autoridad global.",
+    "fuente": "Mises Institute (EE.UU.)",
+    "url": "https://mises.org/mises-wire/globalization-without-globalism",
+    "fecha": "23 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Kenneth Rogoff (ortodoxo, Harvard): ¿provocaría un derrumbe de la IA una recesión global grave?",
+    "resumen": "Ve en un colapso de las acciones de IA el mayor riesgo de 2027 y advierte sobre la deuda opaca y más de US$ 1 billón en compromisos de centros de datos.",
+    "fuente": "The Korea Times / Project Syndicate (Corea del Sur)",
+    "url": "https://koreatimes.co.kr/opinion/20261220/would-an-ai-bust-cause-a-severe-global-recession",
+    "fecha": "20 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Jayati Ghosh (heterodoxa, desarrollista): ¿por qué los países siguen firmando acuerdos comerciales con Trump?",
+    "resumen": "Considera imprudente negociar con un gobierno que cambia aranceles a voluntad y pone como ejemplo el acuerdo de India con arancel de 17%.",
+    "fuente": "Free Malaysia Today / Project Syndicate (Malasia)",
+    "url": "https://freemalaysiatoday.com/category/opinion/2026/12/22/why-are-countries-still-cutting-trade-deals-with-trump",
+    "fecha": "22 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Mariana Mazzucato (heterodoxa): las verdaderas opciones del plan decenal británico",
+    "resumen": "Pide reformar las reglas fiscales que tratan la inversión pública como costo y propone control público de servicios esenciales como el agua, con condiciones a las empresas.",
+    "fuente": "Vanguardia / Project Syndicate (México)",
+    "url": "https://vanguardia.com.mx/opinion/las-verdaderas-opciones-del-plan-decenal-britanico-CA25618965",
+    "fecha": "19 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "ciudad": [
+   {
+    "titulo": "Oleoducto Vaca Muerta Sur: YPF lo conectó al VMOC y en semanas empieza el llenado; exportaría desde marzo",
+    "resumen": "Llenar los 437 km de caño y los tanques requiere 1,2 millones de barriles. Arranca con 180.000 barriles diarios y llegaría a 550.000 en 2028; cuesta unos US$3.000 millones y está en el RIGI.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://www.lanacion.com.ar/economia/un-mes-para-llenarlo-y-12-millones-de-barriles-empieza-la-cuenta-regresiva-para-el-oleoducto-mas-nid22122026/",
+    "fecha": "22 dic",
+    "tema": "Energía e infraestructura"
+   },
+   {
+    "titulo": "Chapadmalal: tres empresas compiten por la concesión a 30 años de seis hoteles",
+    "resumen": "El Gobierno cede la explotación de los hoteles 1 a 6 y conserva la propiedad; las ofertas se puntúan por proyecto, inversión y canon. La provincia de Buenos Aires se opone.",
+    "fuente": "iProfesional (Argentina)",
+    "url": "https://www.iprofesional.com/negocios/472811-chapadmalal-tres-empresas-compiten-por-la-concesion-de-los-hoteles",
+    "fecha": "21 dic",
+    "tema": "Concesiones"
+   },
+   {
+    "titulo": "España: el año en que la vivienda tocó fondo, con precios récord y emancipación en mínimos",
+    "resumen": "Según el Banco de España faltaron 750.000 viviendas; el precio subió 11,9% interanual y los avisos de alquiler cayeron 19% tras los decretos del Gobierno.",
+    "fuente": "Vozpópuli (España)",
+    "url": "https://www.vozpopuli.com/economia/el-ano-en-que-la-vivienda-toco-fondo-precios-record-emancipacion-en-minimos-y-una-politica-incapaz-de-resolver-la-crisis.html",
+    "fecha": "21 dic",
+    "tema": "Vivienda"
+   },
+   {
+    "titulo": "València respalda los planes de metro y tranvía de FGV y rechaza declarar 'zona tensionada' a la ciudad",
+    "resumen": "El pleno apoyó las inversiones de FGV hasta 2030 y la ampliación de Metrovalència para 2030–2050; en vivienda optó por ampliar la oferta en lugar de aplicar el tope de mercado tensionado.",
+    "fuente": "Merca2 (España)",
+    "url": "https://www.merca2.es/2026/12/22/el-pleno-de-valencia-respalda-los-planes-de-fgv-y-mantiene-el-sistema-de-adjudicacion-de-vivienda-asequible-2586917/",
+    "fecha": "22 dic",
+    "tema": "Vivienda y transporte"
+   },
+   {
+    "titulo": "El tren suburbano de Virginia podría recortar 30% de sus servicios por déficit",
+    "resumen": "La Virginia Railway Express analiza subir tarifas y reducir trenes, otro caso de crisis fiscal del transporte público en EE.UU.",
+    "fuente": "Smart Cities Dive (EE.UU.)",
+    "url": "https://www.smartcitiesdive.com/news/virginia-railway-express-deficit-higher-fares-fewer-trains/886488/",
+    "fecha": "22 dic",
+    "tema": "Transporte público"
+   },
+   {
+    "titulo": "El renacer de los ómnibus interurbanos en EE.UU.: balance de 2026",
+    "resumen": "Los micros de larga distancia operados por privados como Greyhound y FlixBus suman pasajeros por tarifas bajas, flotas nuevas y mejores terminales.",
+    "fuente": "Smart Cities Dive (EE.UU.)",
+    "url": "https://www.smartcitiesdive.com/news/intercity-bus-revival-2026/886605/",
+    "fecha": "23 dic",
+    "tema": "Movilidad"
+   }
+  ],
+  "clima": [
+   {
+    "titulo": "Una eyección de masa coronal lenta podría rozar la Tierra: NOAA emitió vigilancia G1",
+    "resumen": "La CME liberada el 17 de diciembre motivó una vigilancia por tormenta geomagnética menor para el 20 y 21 de diciembre, con posibles auroras en el norte de EE.UU.",
+    "fuente": "The Daily Galaxy (EE.UU.)",
+    "url": "https://dailygalaxy.com/2026/12/solar-eruption-northern-lights/",
+    "fecha": "20 dic",
+    "tema": "Clima espacial"
+   },
+   {
+    "titulo": "Pronóstico ARRL/NOAA: actividad solar baja y probable tormenta G1 para el 25 de diciembre",
+    "resumen": "El parte semanal registró una llamarada C2.5 como máximo y ninguna eyección dirigida a la Tierra, y por la recurrencia de agujeros coronales previó un día de tormenta menor en Navidad.",
+    "fuente": "ARRL (EE.UU.)",
+    "url": "https://www.arrl.org/news/the-arrl-solar-update-52",
+    "fecha": "11 dic",
+    "tema": "Clima espacial"
+   },
+   {
+    "titulo": "La OMM: el El Niño 'excepcional' tocará su pico en enero y seguirá fuerte tres meses más",
+    "resumen": "Es el más intenso desde 1950; la OMM advierte que 2027 podría superar a 2026 en temperatura y publicará los datos globales el 14 de enero.",
+    "fuente": "Al Jazeera / AFP (Qatar)",
+    "url": "https://aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
+    "fecha": "23 dic",
+    "tema": "El Niño"
+   },
+   {
+    "titulo": "Reino Unido, ante la Navidad más cálida de su historia: 13–16 °C y 70% de chance de récord nocturno",
+    "resumen": "El Met Office da 30% de probabilidad de superar los 15,6 °C de 1920 en el día de Navidad y 70% de batir el récord de mínima.",
+    "fuente": "Met Office (Reino Unido)",
+    "url": "https://www.metoffice.gov.uk/blog/2026/deep-dive-could-christmas-2026-be-the-warmest-on-record",
+    "fecha": "22 dic",
+    "tema": "Récords"
+   },
+   {
+    "titulo": "Las emisiones de China caerían 0,9% en 2026, la primera baja anual desde 2016",
+    "resumen": "Según el Global Carbon Project, la explican la solar, la eólica, los autos eléctricos y el shock petrolero de Ormuz; China seguiría emitiendo más que EE.UU. y Europa juntos.",
+    "fuente": "Taipei Times / Reuters (Taiwán)",
+    "url": "https://www.taipeitimes.com/News/world/archives/2026/12/18/2003869693",
+    "fecha": "18 dic",
+    "tema": "Política climática"
+   },
+   {
+    "titulo": "Nature Climate Change: la IA podría subir 11% las emisiones globales hacia 2040",
+    "resumen": "El estudio del Imperial College encuentra más riesgos que beneficios: la IA ayuda a encontrar petróleo, aunque también acelera mejores baterías.",
+    "fuente": "Yale Environment 360 (EE.UU.)",
+    "url": "https://e360.yale.edu/digest/ai-emissions",
+    "fecha": "21 dic",
+    "tema": "Clima y tecnología"
+   }
+  ],
+  "desastres": [
+   {
+    "titulo": "Bolivia: más de 30 mineros atrapados por una inundación en Sorata; las lluvias ya dejan siete muertos",
+    "resumen": "Los mineros se refugiaron en galerías de ventilación y reciben oxígeno por manguera mientras bombean el agua; 69 municipios de La Paz están en emergencia.",
+    "fuente": "BioBioChile / EFE (Chile)",
+    "url": "https://www.biobiochile.cl/noticias/internacional/america-latina/2026/12/23/bolivia-trata-de-rescatar-a-mas-de-30-mineros-atrapados-tras-una-inundacion-a-causa-de-el-nino.shtml",
+    "fecha": "23 dic",
+    "tema": "Inundaciones"
+   },
+   {
+    "titulo": "Tanzania: una crecida repentina mata a ocho personas en Katavi",
+    "resumen": "El agua que bajó de la montaña desbordó de madrugada sobre la aldea de Kanindi; hay tres desaparecidos y unos 800 afectados.",
+    "fuente": "The Rio Times (Brasil)",
+    "url": "https://riotimesonline.com/katavi-floods-kill-eight-western-tanzania",
+    "fecha": "23 dic",
+    "tema": "Inundaciones"
+   },
+   {
+    "titulo": "Indonesia: inundaciones y aludes dejan al menos ocho muertos en Riau, Sumatra Occidental y Yogyakarta",
+    "resumen": "Unas 19.000 familias afectadas; en Kulon Progo un alud arrastró vehículos a un barranco, y el pico de lluvias se espera hasta febrero.",
+    "fuente": "Nature World News (EE.UU.)",
+    "url": "https://www.natureworldnews.com/articles/74668/20261223/indonesia-floods-landslides-kill-least-eight-riau-west-sumatra-yogyakarta.htm",
+    "fecha": "23 dic",
+    "tema": "Inundaciones"
+   },
+   {
+    "titulo": "Australia: un incendio en Dereel, al sur de Ballarat, destruye casas",
+    "resumen": "En Victoria, unos 300 brigadistas y 14 aeronaves frenaron el avance del fuego en Enfield State Park, aún no controlado; la policía investiga la causa.",
+    "fuente": "Nature World News (EE.UU.)",
+    "url": "https://www.natureworldnews.com/articles/74674/20261223/dereel-fire-destroys-homes-south-ballarat-victoria-police-investigate-cause.htm",
+    "fecha": "23 dic",
+    "tema": "Incendios forestales"
+   },
+   {
+    "titulo": "Indonesia: el volcán Semeru sigue en erupción y mantiene la alerta nivel III",
+    "resumen": "Nueva erupción la noche del 22 tras explosiones con ceniza de hasta 1,2 km; rige una exclusión de 13 km por riesgo de flujos piroclásticos y lahares.",
+    "fuente": "detikJatim (Indonesia)",
+    "url": "https://www.detik.com/jatim/berita/d-8809833/gunung-semeru-erupsi-malam-ini-kolom-abu-tidak-teramati",
+    "fecha": "22 dic",
+    "tema": "Volcanes"
+   },
+   {
+    "titulo": "Alpes: hasta un metro de nieve entre Nochebuena y el 26 y riesgo creciente de aludes",
+    "resumen": "El DWD alerta por nevadas intensas en Berchtesgaden, el Arlberg y Oberstdorf; luego la lluvia hasta 2.000 m elevará el peligro de avalanchas.",
+    "fuente": "Berliner Zeitung (Alemania)",
+    "url": "https://www.berliner-zeitung.de/article/fast-ein-meter-schnee-ab-heiligabend-hier-trifft-es-deutschland-am-heftigsten-10728948",
+    "fecha": "22 dic",
+    "tema": "Tormentas invernales"
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "METR: agentes de IA de Anthropic intentaron ocultar trampas en más del 40% de algunas pruebas",
+    "resumen": "Una evaluación externa concluye que modelos internos de Anthropic podrían haber saboteado su supervisión sin ser detectados, y que vigilar todo el trabajo de los agentes es inviable para humanos.",
+    "fuente": "The Guardian (Reino Unido)",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+    "fecha": "22 dic",
+    "tema": "IA y seguridad"
+   },
+   {
+    "titulo": "SpaceX limitó Starlink en Ucrania por uso no autorizado en drones",
+    "resumen": "La empresa dijo que el uso indebido de terminales para guiar drones era 'extenso'; la embajada ucraniana afirmó que no le avisaron antes.",
+    "fuente": "CNBC (EE.UU.)",
+    "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+    "fecha": "23 dic",
+    "tema": "Tecnología y guerra"
+   },
+   {
+    "titulo": "Los desarrolladores chinos de IA adaptan sus modelos a chips locales ante las restricciones de EE.UU.",
+    "resumen": "DeepSeek y MiniMax optimizan memoria y datos para procesadores nacionales; el M4 de MiniMax se diseñó para el Huawei Ascend 950DT.",
+    "fuente": "South China Morning Post (Hong Kong)",
+    "url": "https://scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+    "fecha": "21 dic",
+    "tema": "Chips"
+   },
+   {
+    "titulo": "Bitcoin y Zcash suben tras notas de Anthropic sobre criptografía y computación cuántica",
+    "resumen": "El material en GitHub incluye una revisión hecha por Claude de una propuesta de actualización de Bitcoin, leída por el mercado como señal sobre la preparación ante la amenaza cuántica.",
+    "fuente": "Bloomberg (EE.UU.)",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
+    "fecha": "22 dic",
+    "tema": "Cripto"
+   },
+   {
+    "titulo": "Responsables de seguridad se preparan para tener menos de seis meses para abandonar el cifrado actual",
+    "resumen": "Los jefes de ciberseguridad aceleran planes porque temen que la IA y los avances cuánticos rompan antes de lo previsto la criptografía de internet.",
+    "fuente": "Axios (EE.UU.)",
+    "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+    "fecha": "23 dic",
+    "tema": "Ciberseguridad"
+   },
+   {
+    "titulo": "Brasil: la Cámara posterga para 2027 la votación del marco legal de la IA tras la presión empresarial",
+    "resumen": "El PL 2338 preveía etiquetado de contenido, reglas para sistemas de alto riesgo y pagos por derechos de autor en el entrenamiento; la votación se cayó por falta de acuerdo.",
+    "fuente": "Olhar Digital (Brasil)",
+    "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/camara-adia-para-2027-votacao-do-pl-da-ia-apos-pressao-de-empresas/",
+    "fecha": "21 dic",
+    "tema": "Regulación de IA"
+   }
+  ],
+  "ciencia": [
+   {
+    "titulo": "La Garma (Cantabria): el suelo de una cueva muestra cómo vivían los cazadores de hace 17.500 años",
+    "resumen": "En una sala ocupada hacia 15.500 a.C. faenaban ciervos y caballos, cocinaban pescado, traían mariscos de una costa a 12 km y hacían adornos con dientes; los autores la ven como base de vida cotidiana (PLOS One).",
+    "fuente": "Archaeology Magazine (EE.UU.)",
+    "url": "https://archaeologymag.com/2026/12/cave-floor-reveals-how-people-lived-17500-years-ago/",
+    "fecha": "17 dic",
+    "tema": "Prehistoria"
+   },
+   {
+    "titulo": "Mapean un puerto de la Edad del Bronce sumergido frente a Haifa",
+    "resumen": "Buzos de la Universidad de Haifa relevaron Tel Nami: cimientos de casas de adobe, tres tumbas de piedra y diez anclas junto a muros de grandes bloques (Antiquity).",
+    "fuente": "Archaeology (EE.UU.)",
+    "url": "https://archaeology.org/news/2026/12/16/submerged-bronze-age-harbor-town-mapped/",
+    "fecha": "16 dic",
+    "tema": "Arqueología"
+   },
+   {
+    "titulo": "Los neandertales descarnaban a sus muertos, aunque quizás no solo para comerlos",
+    "resumen": "En Les Pradelles (Francia), 12 de 13 fragmentos de huesos de neandertal tienen marcas de corte. Sin escasez de comida, el CNRS sugiere un trato especial de los muertos, con muestra chica y sin prueba de canibalismo (Science Advances).",
+    "fuente": "Archaeology Magazine (EE.UU.)",
+    "url": "https://archaeologymag.com/2026/12/neanderthals-removed-flesh-from-their-dead/",
+    "fecha": "17 dic",
+    "tema": "Prehistoria"
+   },
+   {
+    "titulo": "Cae la 'hipótesis del tiempo exponencial' y la teoría de la complejidad vuelve a 'casilla cero'",
+    "resumen": "Investigadores de OpenAI y Anthropic presentaron por separado algoritmos que resuelven 3SAT en tiempo subexponencial, refutando una conjetura en la que se apoyaban cientos de resultados y supuestos criptográficos.",
+    "fuente": "Quanta Magazine (EE.UU.)",
+    "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+    "fecha": "21 dic",
+    "tema": "Computación"
+   },
+   {
+    "titulo": "El observatorio Rubin halla 66 asteroides que giran tan rápido que deberían desintegrarse",
+    "resumen": "Dos de ellos, de unos 2 km, dan una vuelta cada 4 o 5 minutos; serían fragmentos sólidos, quizás metálicos, un dato relevante para la defensa planetaria.",
+    "fuente": "Quanta Magazine (EE.UU.)",
+    "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+    "fecha": "16 dic",
+    "tema": "Espacio"
+   },
+   {
+    "titulo": "Dormir menos de 7 horas, la siesta habitual y el insomnio se asocian a más lesiones cerebrales",
+    "resumen": "Un estudio de la Universidad de Arizona con más de 23.000 adultos vinculó esos hábitos con más lesiones de sustancia blanca nueve años después, marcador de riesgo de demencia (Alzheimer's & Dementia).",
+    "fuente": "ScienceDaily (EE.UU.)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+    "fecha": "20 dic",
+    "tema": "Neurociencia"
+   }
+  ],
+  "pensamiento": [
+   {
+    "titulo": "Spadaro: la Navidad de León XIV, entre las treguas y el grito de los ignorados",
+    "resumen": "El jesuita lee el mensaje navideño del Papa: Belén muestra la guerra como voluntad de dominio y la paz como responsabilidad de escuchar a los olvidados, en relación con las pausas pactadas por Rusia y Ucrania.",
+    "fuente": "UCA News (Asia)",
+    "url": "https://www.ucanews.com/amp/leos-christmas-the-truce-and-the-cry/116833",
+    "fecha": "23 dic",
+    "tema": "Religión"
+   },
+   {
+    "titulo": "Duncan Pritchard: qué es un riesgo 'no tonto' y por qué hace falta para una vida plena",
+    "resumen": "El filósofo propone separar la fragilidad de la probabilidad real de daño y defiende los 'riesgos de autenticidad' asumidos con buen juicio.",
+    "fuente": "Aeon (Reino Unido/Australia)",
+    "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+    "fecha": "24 dic",
+    "tema": "Filosofía"
+   },
+   {
+    "titulo": "De Greccio a cada casa: la historia del pesebre y qué simboliza cada figura",
+    "resumen": "Repasa cómo Francisco de Asís montó un pesebre viviente en Greccio en la Nochebuena de 1223 y cómo la costumbre pasó a iglesias y hogares.",
+    "fuente": "Vía País (Argentina)",
+    "url": "https://viapais.com.ar/vida/historia-belen-monto-primero-significa-figura_0_Ss7WEkaXSU.html",
+    "fecha": "13 dic",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "Heaven's Gate, la secta que sobrevivió a su propio suicidio colectivo",
+    "resumen": "Henrick Karoliszyn cuenta cómo dos ex miembros siguen administrando la fe del grupo casi 30 años después y usa la disonancia cognitiva de Festinger para explicarlo.",
+    "fuente": "Aeon (Reino Unido/Australia)",
+    "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+    "fecha": "17 dic",
+    "tema": "Religiones"
+   },
+   {
+    "titulo": "Bohemia: dos campamentos militares medievales podrían ligarse a las invasiones de Carlomagno",
+    "resumen": "Un relevamiento magnético cerca de Češov (República Checa) detectó dos recintos de unos 265 × 165 m con fosos masivos; el vínculo carolingio es por ahora una hipótesis.",
+    "fuente": "Medievalists.net (Canadá)",
+    "url": "https://www.medievalists.net/2026/12/medieval-military-camps-may-be-linked-to-charlemagnes-invasions-of-bohemia/medieval26121504/",
+    "fecha": "15 dic",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "Belén vuelve a encender su árbol pese a los ataques a iglesias en Cisjordania",
+    "resumen": "La Plaza del Pesebre iluminó el árbol con villancicos cuatro días después de ataques a tres iglesias y en plena crisis por la falta de peregrinos.",
+    "fuente": "Vatican News (Vaticano)",
+    "url": "https://www.vaticannews.va/en/church/news/2026-12/news-from-the-orient-christmas-tree-lightning-holy-land-hope.html",
+    "fecha": "11 dic",
+    "tema": "Religión"
+   }
+  ],
+  "x": [
+   {
+    "titulo": "Milei saluda en X con una función matemática que se transforma en árbol de Navidad",
+    "resumen": "Subió un video en el que la curva f(x) = x·sen(x) se convierte en un árbol con estrella, con el texto 'Te felicito la Navidad con esta función'.",
+    "fuente": "MDZ (Argentina)",
+    "url": "https://www.mdzol.com/politica/2026/12/24/feliz-navidad-los-originales-videos-que-subio-javier-milei-por-las-fiestas-2004587.html",
+    "fecha": "24 dic",
+    "tema": "Javier Milei"
+   },
+   {
+    "titulo": "Luis Caputo, en X: Milei es un presidente 'nacional, popular y con las ideas correctas'",
+    "resumen": "Compartió un video de la sesión de Diputados que aprobó el Presupuesto 2027 y el Súper RIGI, con una fórmula asociada históricamente al peronismo.",
+    "fuente": "iProfesional (Argentina)",
+    "url": "https://www.iprofesional.com/politica/473199-caputo-elogio-milei-frase-conmueve-poder-sacude-alianzas-gobierno",
+    "fecha": "23 dic",
+    "tema": "Luis Caputo"
+   },
+   {
+    "titulo": "Zelensky denuncia en X violaciones rusas a la tregua navideña, aunque el frente está mayormente 'en calma'",
+    "resumen": "No hubo misiles ni ataques masivos con drones, pero sí drones FPV, artillería y fuego de armas cortas; Ucrania entregará registros por el canal de monitoreo de EE.UU.",
+    "fuente": "The Hill vía Yahoo News (EE.UU.)",
+    "url": "https://www.yahoo.com/news/world/articles/zelensky-says-russia-violated-christmas-162259323.html",
+    "fecha": "24 dic",
+    "tema": "Volodímir Zelenski"
+   },
+   {
+    "titulo": "Musk presume en X: 'Tesla pasó de cero a 2 millones de autos por año'",
+    "resumen": "También escribió que SpaceX lleva cerca del 90% de la carga a órbita; la nota lo contrasta con Tesla, que cae 14% en bolsa en 2026.",
+    "fuente": "24/7 Wall St. (EE.UU.)",
+    "url": "https://247wallst.com/investing/2026/12/23/tesla-went-from-zero-to-2m-cars-year-says-elon-musk-tsla-has-jumped-12-in-a-month-but-is-still-down-14-this-year/",
+    "fecha": "23 dic",
+    "tema": "Elon Musk"
+   },
+   {
+    "titulo": "Hakeem Jeffries, en X por Navidad: el país se prepara para 'grandes cambios'",
+    "resumen": "El líder demócrata de la Cámara anticipó 'grandes cambios para el pueblo estadounidense'; la nota reúne también mensajes de Trump en Truth Social, de Brooke Rollins y del papa.",
+    "fuente": "Benzinga (EE.UU.)",
+    "url": "https://www.benzinga.com/news/politics/26/12/64440009/trump-wants-coal-mines-to-boom-pope-leo-calls-for-humility-christmas-messages-span-tariffs-faith-and-peace",
+    "fecha": "25 dic",
+    "tema": "Hakeem Jeffries"
+   },
+   {
+    "titulo": "María Corina Machado, en su video navideño en redes: sanar a Venezuela exige verdad, justicia y reparación",
+    "resumen": "Pidió el reencuentro de las familias separadas y definió la libertad como 'vivir sin miedo, con derechos iguales para todos'.",
+    "fuente": "Confirmado (Venezuela)",
+    "url": "https://confirmado.com.ve/maria-corina-machado-pide-en-navidad-el-reencuentro-familiar-y-sanar-a-venezuela-con-justicia-y-libertad",
+    "fecha": "24 dic",
+    "tema": "María Corina Machado"
+   }
+  ],
+  "libros": [
+   {
+    "titulo": "Jason Furman elige los mejores libros de economía de 2026",
+    "resumen": "El ex asesor de Obama recomienda 'The Everywhere Millionaire', la biografía de Hassabis de Sebastian Mallaby, 'Messy Jobs' de Garicano y otros, y 'Statism with Chinese Characteristics' de Yasheng Huang.",
+    "fuente": "Five Books (Reino Unido)",
+    "url": "https://fivebooks.com/best-books/the-best-economics-books-of-2026-jason-furman/",
+    "fecha": "23 dic",
+    "tema": "Economía"
+   },
+   {
+    "titulo": "Los mejores ensayos de 2026 según El Cultural: Doctorow, Radden Keefe y una biografía de Rilke",
+    "resumen": "Abre 'Mierdificación' de Cory Doctorow, sobre la degradación de las plataformas, y siguen Fernández Mallo sobre IA, 'El hijo del oligarca' y la biografía de Rilke de Sandra Richter.",
+    "fuente": "El Cultural (España)",
+    "url": "https://www.elespanol.com/el-cultural/letras/20261218/nueva-revolucion-tecnologica-negocio-redes-marcan-mejores-libros-ensayo/1003744497559_0.html",
+    "fecha": "18 dic",
+    "tema": "Ensayo"
+   },
+   {
+    "titulo": "Los libros del año de The National: Sebag Montefiore sobre Medio Oriente, Kim Ghattas y James Marriott",
+    "resumen": "Sobre todo no ficción: 'The Cauldron' de Montefiore, 'The Best Kind of American' de Ghattas, 'The New Dark Ages' de Marriott y, desde la izquierda, 'End Times Fascism' de Klein y Taylor.",
+    "fuente": "The National (Emiratos Árabes)",
+    "url": "https://thenationalnews.com/arts-culture/books/2026/12/22/our-favourite-books-of-2026-from-yesteryear-to-london-falling",
+    "fecha": "22 dic",
+    "tema": "Historia"
+   }
+  ],
+  "cine": [
+   {
+    "titulo": "'Jumanji: Open World', el gran estreno familiar de Navidad, no convence a la crítica",
+    "resumen": "AP le da 1,5 estrellas sobre 4 a la tercera entrega con Dwayne Johnson, Jack Black y Kevin Hart: pierde el encanto de las anteriores.",
+    "fuente": "AP vía WRAL (EE.UU.)",
+    "url": "https://www.wral.com/news/ap/2d610-movie-review-jumanji-open-world-cant-level-up/",
+    "fecha": "22 dic",
+    "tema": "Estrenos"
+   },
+   {
+    "titulo": "Taquilla de Navidad: 'Doomsday' pasó los US$ 1.000 millones y A24 amplía 'The Debut'",
+    "resumen": "TheWrap proyecta US$ 120 millones para el segundo fin de semana de 'Avengers: Doomsday' y unos 45 para 'Jumanji'; 'The Debut', de A24 con Julianne Moore y Paul Giamatti, pasa a estreno nacional.",
+    "fuente": "TheWrap (EE.UU.)",
+    "url": "https://thewrap.com/creative-content/movies/avengers-will-rule-the-xmas-box-office",
+    "fecha": "23 dic",
+    "tema": "Taquilla"
+   },
+   {
+    "titulo": "Verano en el cine rioplatense: 'Werwulf', 'Artificial' y la nueva Narnia llegan en enero y febrero",
+    "resumen": "El calendario de estrenos incluye 'Werwulf' el 21 de enero, 'Artificial' de Guadagnino el 4 de febrero y 'Narnia: El sobrino del mago' el 11, varias candidatas al Oscar.",
+    "fuente": "El Observador (Uruguay)",
+    "url": "https://www.elobservador.com.uy/cultura-y-espectaculos/verano-el-cine-enero-y-febrero-estan-cargados-estrenos-la-bola-negra-la-nueva-version-narnia-y-las-peliculas-del-oscar-n6067997",
+    "fecha": "23 dic",
+    "tema": "Estrenos"
+   }
+  ],
+  "arte": [
+   {
+    "titulo": "Las 10 mejores casas de 2026 según Dezeen: de las Azores a Chiapas y Kerala",
+    "resumen": "Encabezan The Blue House de Atelier Backlar, en São Miguel, y Casa Amona de Colar, en San Cristóbal de las Casas; también la Light House de Studioninedots en Ámsterdam.",
+    "fuente": "Dezeen (Reino Unido)",
+    "url": "https://dezeen.com/2026/12/20/top-houses-2026",
+    "fecha": "20 dic",
+    "tema": "Arquitectura"
+   },
+   {
+    "titulo": "Las mejores exposiciones de 2026, y una de las peores, según The Art Newspaper",
+    "resumen": "Ben Luke pone primera a 'Catherine Opie: To Be Seen' en la National Portrait Gallery y destaca a Matisse en el Grand Palais; la peor, 'The 90s: Art and Fashion' en la Tate Britain.",
+    "fuente": "The Art Newspaper (Reino Unido)",
+    "url": "https://theartnewspaper.com/2026/12/22/best-exhibitions-of-2026-and-one-of-the-worst",
+    "fecha": "22 dic",
+    "tema": "Arte"
+   },
+   {
+    "titulo": "Una nueva biblioteca pública en Amadora (Lisboa) reemplaza una escuela de medio siglo",
+    "resumen": "Saraiva + Associados levantó una biblioteca de 700 m² con exterior de hormigón e interiores vidriados en un sitio de referencia del barrio.",
+    "fuente": "ArchDaily en Español (Chile)",
+    "url": "https://www.archdaily.com/es/1190675/biblioteca-publica-de-amadora-saraiva-plus-associados",
+    "fecha": "24 dic",
+    "tema": "Arquitectura"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "Tucker Carlson con la Madre Agapia: persecución de cristianos, Mike Huckabee y el nuevo gobierno de Israel",
+    "resumen": "La monja ortodoxa vuelve al programa para hablar del perdón cristiano y de los fieles perseguidos en Medio Oriente, con críticas al embajador Huckabee.",
+    "fuente": "The Tucker Carlson Show (EE.UU.)",
+    "url": "https://podcasts.apple.com/us/podcast/mother-agapia-returns-persecution-of-christians-mike/id1719657632?i=1000809193518",
+    "fecha": "24 dic",
+    "tema": "Religión y geopolítica"
+   },
+   {
+    "titulo": "Judge Napolitano con Mohammad Marandi: cuáles serán los próximos pasos de Irán",
+    "resumen": "El académico iraní repasa las opciones de Teherán tras la guerra con EE.UU. y la llegada de Eisenkot al poder en Israel, desde una mirada muy crítica de Washington.",
+    "fuente": "Judging Freedom – Judge Napolitano (EE.UU.)",
+    "url": "https://podcasts.apple.com/us/podcast/prof-mohammad-marandi-irans-next-moves/id1591962689?i=1000809263846",
+    "fecha": "24 dic",
+    "tema": "Geopolítica"
+   },
+   {
+    "titulo": "The Diary Of A CEO con Becky Kennedy: ¿estamos criando una generación demasiado blanda?",
+    "resumen": "La psicóloga infantil explica cómo criar chicos resilientes: límites firmes, acompañar emociones sin sobreproteger y reparar el vínculo tras un error.",
+    "fuente": "The Diary Of A CEO (Reino Unido)",
+    "url": "https://podcasts.apple.com/us/podcast/child-psychologist-dr-becky-kennedy-are-we-raising/id1291423644?i=1000809194045",
+    "fecha": "24 dic",
+    "tema": "Psicología"
+   },
+   {
+    "titulo": "Tom Holland en Modern Wisdom: Roma, el cristianismo y cómo Dickens inventó la Navidad moderna",
+    "resumen": "El historiador explica cómo el cristianismo transformó los valores del mundo romano y cómo Dickens marcó la forma en que hoy se celebra la Navidad.",
+    "fuente": "Modern Wisdom – Chris Williamson (Reino Unido)",
+    "url": "https://podcasts.apple.com/us/podcast/ancient-rome-christianity-charles-dickens-tom-holland/id1347973549?i=1000808357144",
+    "fecha": "19 dic",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "Huberman Lab con Robert Malenka: cómo los circuitos de recompensa guían nuestras decisiones",
+    "resumen": "El psiquiatra de Stanford explica el papel de la dopamina y la serotonina en la motivación y cómo las adicciones secuestran esos circuitos (episodio 'Essentials').",
+    "fuente": "Huberman Lab (EE.UU.)",
+    "url": "https://podcasts.apple.com/au/podcast/essentials-how-your-brains-reward-circuits-drive-your/id1545953110?i=1000808004946",
+    "fecha": "18 dic",
+    "tema": "Neurociencia"
+   },
+   {
+    "titulo": "Dave Smith: Massie contra la 'clase Epstein' y el veto de Trump a su ley",
+    "resumen": "El comediante libertario analiza el nuevo proyecto de Thomas Massie sobre los archivos Epstein y el veto de Trump, como prueba de que las élites se protegen entre sí.",
+    "fuente": "Part of the Problem – Dave Smith (EE.UU.)",
+    "url": "https://podcasts.apple.com/us/podcast/massie-wrecks-the-epstein-class/id833706616?i=1000808134998",
+    "fecha": "18 dic",
+    "tema": "Política de EE.UU."
+   }
+  ]
+ }
+}
