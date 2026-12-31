@@ -1,0 +1,1005 @@
+{
+ "fecha": "2026-12-31",
+ "secciones": {
+  "destacado": [
+   {
+    "titulo": "Cuba: el Consejo de Seguridad de la ONU critica el ataque de EE.UU., pero no adopta ninguna medida",
+    "resumen": "En la reunión de urgencia que pidieron Rusia y China, Cuba habló de un 'acto criminal' y Guterres reclamó que cese la acción militar. El embajador Mike Waltz defendió los bombardeos y solo Colombia y la Argentina respaldaron a Washington.",
+    "fuente": "AFP, vía Free Malaysia Today (Malasia)",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/us-criticised-by-un-security-council-over-strikes-on-cuba",
+    "fecha": "30 dic",
+    "tema": "EE.UU.-Cuba"
+   },
+   {
+    "titulo": "Argentina: en Mar-a-Lago, Milei apoya 'todas las acciones' de Trump contra Cuba, en una cena con la mitad de las sillas vacías",
+    "resumen": "En la cena del 'Escudo de las Américas', Milei respaldó los bombardeos a La Habana y Trump le respondió 'bien hecho'. Faltaron 7 de los 14 líderes invitados, entre ellos los de Colombia, Chile, Perú y Paraguay. En la ONU, el embajador argentino calificó de 'inaceptable' la capacidad militar ofensiva de Cuba.",
+    "fuente": "El Cronista (Argentina)",
+    "url": "https://www.cronista.com/economia-politica/sillas-vacias-en-mar-a-lago-y-la-promesa-de-milei-a-trump-en-el-escudo-de-las-americas/",
+    "fecha": "30 dic",
+    "tema": "Argentina-EE.UU."
+   },
+   {
+    "titulo": "Ucrania: Rusia lanza misiles balísticos sobre Kiev pocas horas antes de que empiece la tregua de Año Nuevo",
+    "resumen": "Pasada la medianoche del miércoles hubo al menos cuatro explosiones en la orilla oriental del Dniéper. Zelenski había advertido que Moscú tenía 70 misiles listos. La tregua de 48 horas, la segunda de las tres que negoció EE.UU., empezaba a las 21:01 GMT del 30.",
+    "fuente": "AFP, vía Arab News Pakistan (Pakistán)",
+    "url": "https://www.arabnews.pk/world/russia-fires-missiles-on-kyiv-hours-before-new-year-truce-3011446",
+    "fecha": "30 dic",
+    "tema": "Ucrania-Rusia"
+   },
+   {
+    "titulo": "Ormuz: la Guardia Revolucionaria dice que tres petroleros chocaron con minas, y un dron mata a un marino indio",
+    "resumen": "Según la marina de la Guardia Revolucionaria, los buques se incendiaron por usar 'rutas no autorizadas'. Un ataque con drones contra el Ocean Freedom mató a un tripulante indio. Además, Irán incautó dos barcos con 60.000 litros de gasoil y Trump afirmó que la inflación iraní llega al 301%.",
+    "fuente": "Reuters, vía The Express Tribune (Pakistán)",
+    "url": "https://tribune.com.pk/story/2647957/irans-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-in-strait-of-hormuz",
+    "fecha": "29 dic",
+    "tema": "Irán-Ormuz"
+   },
+   {
+    "titulo": "EE.UU.: una tormenta del nordeste deja al menos 6 muertos y cientos de miles de hogares sin luz, y California espera inundaciones",
+    "resumen": "Hubo ráfagas de hasta 120 km/h en la costa y de 187 km/h en el monte Washington, y más de 60 cm de nieve en Virginia y Virginia Occidental. Llegaron a quedar 570.000 clientes sin luz. En el sur de California se teme un riesgo de inundación de nivel 4 de 4 para Año Nuevo.",
+    "fuente": "ABC7 / ABC News (EE.UU.)",
+    "url": "https://abc7.com/story/5-dead-more-570000-power-northeast-california-braces-flooding-heavy-snow/20205113/",
+    "fecha": "30 dic",
+    "tema": "Clima extremo"
+   },
+   {
+    "titulo": "Taiwán responde a Trump: 'Taiwán es Taiwán', después de que el presidente de EE.UU. insinuara dos veces que la isla es parte de China",
+    "resumen": "Trump escribió que 'casi todos los chips se fabrican en China (¡Taiwán!)'. Lai Ching-te le contestó durante una reunión con la congresista Young Kim y la cancillería taiwanesa calificó los dichos de 'erróneos'. Washington sostiene que su política hacia Taiwán no cambió.",
+    "fuente": "Asia Economy / AsiaE (Corea del Sur)",
+    "url": "https://view.asiae.co.kr/en/article/2026123006014294836",
+    "fecha": "30 dic",
+    "tema": "China-Taiwán"
+   }
+  ],
+  "argentina": [
+   {
+    "titulo": "Adorni: la Justicia le inhibió los bienes y le prohibió salir del país en la causa por evasión",
+    "resumen": "El juez en lo penal económico Javier López Biscayart dispuso la inhibición general de bienes del exjefe de Gabinete y de su esposa, Bettina Angeletti, y les prohibió salir del país sin permiso; la fiscal Gabriela Ruiz Morales pidió su indagatoria por casi US$600.000 que habrían ocultado al fisco. El juzgado habilitó la feria de enero y pidió a ARCA que calcule el tributo evadido.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://infobae.com/judiciales/2026/12/29/pidieron-la-indagatoria-y-le-prohibieron-salir-del-pais-a-manuel-adorni-en-la-causa-por-evasion-tributaria",
+    "fecha": "29 dic",
+    "tema": "Justicia"
+   },
+   {
+    "titulo": "Chubut: un diputado libertario denuncia presiones para bajar su candidatura y abrirle paso al pacto con Torres",
+    "resumen": "César Treffinger, jefe de La Libertad Avanza en Chubut, difundió la carta \"Roma sí paga traidores\" tras denunciar que la cúpula nacional le pidió resignar su postulación a gobernador a cambio de una banca en el Senado. El acuerdo, negociado por Karina Milei, Santilli y los Menem, prevé que LLA apoye la reelección de Ignacio Torres el 21 de marzo y que Torres respalde a Milei en octubre, como ya ocurrió en Neuquén.",
+    "fuente": "Ámbito (Argentina)",
+    "url": "https://www.ambito.com/ambito-nacional/un-diputado-la-libertad-avanza-denuncio-presiones-bajar-su-candidatura-chubut-se-cruzo-un-limite-n6360526",
+    "fecha": "29 dic",
+    "tema": "Elecciones 2027"
+   },
+   {
+    "titulo": "Minería: dos récords en 2026 y una advertencia que llega desde Chile",
+    "resumen": "Entre enero y noviembre la minería dejó un superávit comercial de US$6.557 millones (+57%), con exportaciones por US$8.089 millones —el litio creció 156%— y el RIGI aprobó 10 proyectos por US$21.916 millones; el empleo directo llegó a 40.500 puestos. La nota usa el derrame ácido de Los Bronces, que obligó a cerrar seis plantas potabilizadoras en Santiago, para reclamar controles provinciales más fuertes.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://www.lanacion.com.ar/economia/se-alinearon-los-patitos-los-dos-records-de-la-mineria-en-2026-y-la-advertencia-que-llega-desde-nid29122026/",
+    "fecha": "29 dic",
+    "tema": "Economía"
+   },
+   {
+    "titulo": "Los ingresos no se recuperaron en 2026: qué margen queda para el año electoral",
+    "resumen": "Según datos oficiales y de consultoras, el salario registrado cayó 0,4% real en octubre, las jubilaciones con bono siguen 10,5% debajo de noviembre de 2023 y el empleo público nacional bajó 35%; solo la AUH mejoró con fuerza. Fundar contabiliza 32.862 empresas menos desde fines de 2023 y la consultora CP advierte que sostener la desinflación con ancla salarial llevaría a paritarias de 1% mensual en 2027.",
+    "fuente": "El Cronista (Argentina)",
+    "url": "https://www.cronista.com/economia-politica/los-ingresos-tambalearon-en-2026-que-margen-de-mejora-queda-para-el-ano-electoral/",
+    "fecha": "29 dic",
+    "tema": "Sociedad"
+   },
+   {
+    "titulo": "Opinión — Martín Rossi (Infobae, afín al Gobierno): la desregulación tiene que volverse política permanente",
+    "resumen": "El exsecretario de Desregulación y profesor de San Andrés destaca el programa de Sturzenegger por invertir la carga de la prueba y crear una estructura dedicada a eliminar normas, con ejemplos como el reconocimiento de certificaciones sanitarias internacionales. Sostiene que las regulaciones benefician a grupos concentrados y que el desafío es institucionalizar revisiones periódicas sin ignorar las fallas de mercado.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://infobae.com/opinion/2026/12/27/desregulacion-en-la-argentina-mas-alla-de-las-reformas-individuales",
+    "fecha": "27 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Martín Iparraguirre (Hoy Día Córdoba, crítico del Gobierno): las inundaciones exponen obras hídricas paralizadas",
+    "resumen": "El analista sostiene que la emergencia por El Niño en el Litoral —más de 27.900 afectados y 16.500 evacuados— desnuda la subejecución nacional: solo se repartió 17,7% de los ATN recaudados y hay 15 obras hídricas frenadas con casi $340.000 millones sin ejecutar. También cuestiona el decreto que eliminó 9 de las 11 áreas del Instituto Nacional del Agua en plena crisis.",
+    "fuente": "Hoy Día Córdoba (Argentina)",
+    "url": "https://hoydia.com.ar/opinion/las-inundaciones-complican-al-gobierno-denuncian-que-hay-15-obras-hidricas-paralizadas-y-millones-sin-ejecutar/",
+    "fecha": "27 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "locales": [
+   {
+    "titulo": "Rosario elegirá en 2027 a los 28 convencionales que redactarán su primera Carta Orgánica",
+    "resumen": "Por la autonomía municipal, Rosario, San Lorenzo y Pérez votarán estatuyentes junto con las provinciales (primarias el 18 de abril, generales el 13 de junio); en Rosario hará falta el 4% del padrón, unos 32.700 votos, para entrar. La Convención tendrá 40 días para sancionar el texto, que podría incluir órganos de control, régimen tributario y juicios por jurados vecinales.",
+    "fuente": "La Capital (Rosario)",
+    "url": "https://www.lacapital.com.ar/politica/rosario-2027-como-se-elegiran-los-estatuyentes-que-redactaran-la-carta-organica-la-ciudad-n10300119.html",
+    "fecha": "29 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "Rosario: Javkin definirá a fines de enero si va por un tercer mandato",
+    "resumen": "El intendente dijo que hablará de su futuro después de inaugurar el parque Sur y presentar las obras del arroyo Saladillo el 23 de enero, y que ahora prioriza la crecida del Paraná; las listas para las PASO santafesinas se presentan el 12 de febrero.",
+    "fuente": "La Capital (Rosario)",
+    "url": "https://www.lacapital.com.ar/politica/elecciones-2027-pablo-javkin-puso-fecha-definir-si-competira-un-tercer-mandato-n10300081/amp",
+    "fecha": "29 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "Córdoba: Siciliano vuelve a la Municipalidad con un plan centrado en basura, poda, luminarias y cloacas",
+    "resumen": "Miguel Siciliano asumió como secretario general de Coordinación y Gestión Operativa con línea directa con Passerini y aplicará el método de seguimiento con plazos que usó con Llaryora entre 2019 y 2023; la higiene urbana aparece como el frente más urgente. Además se reparten áreas: Transporte y Tránsito pasan a Ambiente.",
+    "fuente": "Perfil Córdoba (Argentina)",
+    "url": "https://www.perfil.com/noticias/amp/cordoba/siciliano-vuelve-a-la-muni-la-diaria-del-vecino-y-expectativa-para-2027-los-ejes-del-nuevo-plan-para-salvar-la-capital-a9P4r9J9EWOL.phtml",
+    "fecha": "29 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "Córdoba: Villa Carlos Paz espera 80% de ocupación en el verano y apunta a la informalidad",
+    "resumen": "La ciudad ofrece más de 60.000 plazas y las reservas se reactivaron en las últimas dos semanas, según el secretario de Turismo Sebastián Boldrini, quien estima que entre 20% y 25% de los alojamientos opera fuera del registro; la cartelera teatral supera las 70 obras con entradas desde $25.000.",
+    "fuente": "Perfil Córdoba (Argentina)",
+    "url": "https://www.perfil.com/noticias/amp/cordoba/las-reservas-se-han-despegado-con-respecto-al-ano-pasado-carlos-paz-apunta-a-un-80-de-ocupacion-en-verano-aeZbJ4A6qHjP.phtml",
+    "fecha": "23 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "CABA: un consorcio con capitales chinos quedó preseleccionado para construir la Línea F del subte",
+    "resumen": "Supercemento, Panedile, Eleprint y las chinas CITIC y Ranken ofertaron unos US$1.590 millones, 14% menos que Roggio-Ghella, para los 9,8 km y 12 estaciones entre Barracas y Palermo; la oferta supera en US$240 millones el endeudamiento autorizado y la Ciudad aspira a empezar la obra a comienzos de 2027.",
+    "fuente": "iProfesional (Argentina)",
+    "url": "https://www.iprofesional.com/negocios/473161-la-ciudad-prepara-el-terreno-para-iniciar-las-obras-de-la-linea-f-del-subte",
+    "fecha": "23 dic",
+    "tema": "CABA"
+   },
+   {
+    "titulo": "La Matanza: Mercado Libre pagará 0,5% de su facturación en Ingresos Brutos para seguir operando su centro logístico",
+    "resumen": "Tras dos años de clausuras y cautelares, el Concejo Deliberante aprobó convenios por los que Mercado Libre aportará mensualmente hasta $180 millones (200 millones en 2028) más $60 millones en gastos, y Plaza Logística pagará $524 millones por derechos de construcción; la disputa judicial sobre la jurisdicción del Mercado Central sigue abierta.",
+    "fuente": "Mundo Empresarial (Argentina)",
+    "url": "https://mundoempresarial.ar/galperin-acuerda-pago-millonario-para-operar-en-la-matanza/",
+    "fecha": "29 dic",
+    "tema": "Gran Buenos Aires"
+   }
+  ],
+  "climalocal": [
+   {
+    "titulo": "Rosario: Nochevieja despejada, de 15 a 26 °C y sin lluvia, y un 1 de enero que trepa a 30 °C",
+    "resumen": "Según el SMN, el jueves 31 llega con cielo totalmente despejado, 0 % de probabilidad de lluvia y viento de 13 a 22 km/h, ideal para la mesa afuera. El viernes 1 de enero arranca con 17 °C y la máxima sube a 30 °C.",
+    "fuente": "La Capital (Argentina)",
+    "url": "https://www.lacapital.com.ar/la-ciudad/mesa-adentro-o-afuera-como-estara-el-tiempo-rosario-recibir-el-2027-n10300187/amp",
+    "fecha": "29 dic",
+    "tema": "Rosario"
+   },
+   {
+    "titulo": "Córdoba: una supercelda explica el temporal de granizo, que dejó casi 600 reclamos y 49,5 mm en la Capital",
+    "resumen": "El Observatorio midió unos 43 mm y el suroeste de la ciudad 49,5 mm. La Municipalidad recibió casi 600 reclamos, entre ellos 85 postes y 68 árboles con riesgo de caída, y el Suquía tuvo una crecida repentina. La nota explica que el granizo grande vino de una supercelda, una tormenta con corriente ascendente rotatoria.",
+    "fuente": "Vía País (Argentina)",
+    "url": "https://viapais.com.ar/cordoba/supercelda-fenomeno-provoco-fuerte-temporal-lluvia-granizo-cordoba_0_R0xgijTguk.html",
+    "fecha": "30 dic",
+    "tema": "Córdoba"
+   },
+   {
+    "titulo": "AMBA: brindis bajo las estrellas, con unos 20 °C a la medianoche y altas presiones que alejan la lluvia",
+    "resumen": "El 31 amanece con 14 °C, 4,5 °C por debajo de la media de diciembre en CABA, y llega a una máxima de 25 °C con aire seco. Para la hora del brindis el modelo europeo da unos 20 °C sin lluvia.",
+    "fuente": "Meteored (Argentina)",
+    "url": "https://www.meteored.com.ar/noticias/prediccion/todo-apunta-a-brindar-bajo-las-estrellas-en-el-amba-este-ano-nuevo-pero-la-atmosfera-pondra-algunas-condiciones.html",
+    "fecha": "27 dic",
+    "tema": "CABA y Gran Buenos Aires"
+   },
+   {
+    "titulo": "Alertas del SMN para el 31: tormentas en Formosa, Jujuy y Salta y viento de más de 90 km/h en Santa Cruz y Tierra del Fuego",
+    "resumen": "Tras el frente frío del miércoles, el jueves sigue la alerta amarilla por tormentas en todo Formosa y Jujuy y en zonas de Salta (Capital, Valle de Lerma y Cafayate). En la costa de Santa Cruz y en Tierra del Fuego se esperan vientos del sudoeste de 40 a 60 km/h, con ráfagas de más de 90 km/h.",
+    "fuente": "Perfil (Argentina)",
+    "url": "https://www.perfil.com/clima/alerta-amarilla-por-vientos-en-ano-nuevo-cuales-seran-las-provincias-afectadas-a50-jsm-awmcp2x9skEg",
+    "fecha": "29 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "Año Nuevo en los destinos turísticos: sol en la costa, 32 °C en Mendoza y una noche despejada en Bariloche",
+    "resumen": "El 31 la costa atlántica tendrá entre 25 y 27 °C de máxima y unos 18 °C a la medianoche en Mar del Plata. Carlos Paz llegará a 24 °C, Maipú y Luján de Cuyo a 32 °C y Bariloche a 26 °C. Hay alerta por índice UV extremo al mediodía en las sierras, Mendoza y Bariloche.",
+    "fuente": "Meteored (Argentina)",
+    "url": "https://www.meteored.com.ar/noticias/prediccion/llega-el-ano-nuevo-sin-lluvias-y-con-calor-te-contamos-que-tiempo-hara-en-la-costa-sierras-la-ruta-del-vino-y-en-bariloche.html",
+    "fecha": "29 dic",
+    "tema": "Argentina"
+   },
+   {
+    "titulo": "Súper Niño: para la Bolsa de Cereales ya llegó a su pico, pero el campo deberá estar alerta hasta mayo",
+    "resumen": "Eduardo Sierra (BCBA) estima una anomalía de 2,6 °C en el Pacífico central: es el segundo episodio más intenso desde los años 80, detrás del de 1982/83, aunque lejos de los pronósticos más alarmistas. Prevé un verano más lluvioso y cálido de lo normal en el NEA y el centro agrícola, con efectos acumulados que llegarían al máximo en el otoño de 2027.",
+    "fuente": "Bichos de Campo (Argentina)",
+    "url": "https://bichosdecampo.com/el-super-nino-ya-alcanzo-su-pico-de-intensidad-pero-el-campo-no-podra-bajar-la-guardia-hasta-mayo-que-se-espera-para-el-verano-y-el-otono/",
+    "fecha": "29 dic",
+    "tema": "Argentina"
+   }
+  ],
+  "eeuu": [
+   {
+    "titulo": "Minutas de la Fed: casi todos los funcionarios ven más subas de tasas en 2027 y un par se anima a 50 puntos",
+    "resumen": "Las minutas de la reunión del 8 y 9 de diciembre muestran que una amplia mayoría de la Fed espera nuevas subas tras llevar la tasa a 4,00–4,25%. 'Un par' de miembros estaba dispuesto a subir más de un cuarto de punto si la inflación núcleo (3,4% anual) no cede, y el mercado espera la próxima suba el 26 y 27 de enero.",
+    "fuente": "Reuters, vía WHBL (EE.UU.)",
+    "url": "https://whbl.com/2026/12/30/fed-minutes-to-detail-debate-over-inflation-longer-term-economic-changes/",
+    "fecha": "30 dic",
+    "tema": "Fed"
+   },
+   {
+    "titulo": "El 1 de enero empiezan los requisitos de trabajo en Medicaid: 18,5 millones deberán demostrar empleo",
+    "resumen": "Los adultos alcanzados deberán acreditar 80 horas mensuales de trabajo o actividad comunitaria, o ingresos de US$ 580 por mes. Doce estados aplican la regla desde el viernes y otros 30, más Washington D.C., la postergan hasta julio. La CBO calcula 5,3 millones de personas más sin seguro de salud hacia 2034.",
+    "fuente": "Yahoo News (EE.UU.)",
+    "url": "https://www.yahoo.com/news/politics/article/medicaid-work-requirements-are-coming-on-friday-heres-what-you-need-to-know-to-get-ready-162610173.html",
+    "fecha": "30 dic",
+    "tema": "Salud y Congreso"
+   },
+   {
+    "titulo": "Un juez federal dice que Trump probablemente viola la Constitución al venderle a Wall Street acceso anticipado a sus posteos",
+    "resumen": "El juez J. Paul Oetken rechazó desestimar la demanda de The Intercept y la Freedom of the Press Foundation contra el servicio Truth API, que cobra hasta US$ 100.000 por mes por ver antes los mensajes del presidente. No ordenó ninguna medida todavía: hay más argumentos el 15 de enero y la Casa Blanca anunció que apelará.",
+    "fuente": "CBS News, con AP (EE.UU.)",
+    "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+    "fecha": "29 dic",
+    "tema": "Justicia"
+   },
+   {
+    "titulo": "El nuevo Congreso demócrata cita a Musk, Altman, Zuckerberg, Amodei y Pichai a declarar sobre seguridad de la IA",
+    "resumen": "Frank Pallone, que asumirá la presidencia del Comité de Energía y Comercio, anunció una audiencia el 9 de febrero con los cinco jefes de las grandes empresas de IA, que aceptaron ir sin necesidad de citación. Es una señal de que los demócratas buscan regular la IA con más dureza que el gobierno de Trump.",
+    "fuente": "Bloomberg, vía The Spokesman-Review (EE.UU.)",
+    "url": "https://www.spokesman.com/stories/2026/dec/29/musk-altman-zuckerberg-amodei-to-testify-at-house-/",
+    "fecha": "29 dic",
+    "tema": "Congreso"
+   },
+   {
+    "titulo": "Opinión — David Hogberg (National Review, conservador): los recortes de Trump a Medicare Advantage rompen su promesa a los jubilados",
+    "resumen": "Hogberg recuerda que Trump criticó a Biden en 2024 por recortar Medicare Advantage, un programa que pasó de cubrir el 16% de los afiliados de Medicare en 2006 al 55% actual. Sostiene que reducir sus bonificaciones debilita los incentivos para evitar internaciones y que el recorte es 'ahorrar centavos y perder pesos'.",
+    "fuente": "National Review (EE.UU.)",
+    "url": "https://www.nationalreview.com/article/trump-cuts-to-medicare-advantage-violate-campaign-promise-to-seniors",
+    "fecha": "30 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Paul Krugman (Substack, vía AlterNet; progresista): los mercados ya no le creen a Trump, pero sus ataques a la Fed siguen siendo peligrosos",
+    "resumen": "El Nobel señala que los mercados dejaron de reaccionar cuando Trump ataca a la Reserva Federal y lo ven como un 'payaso impotente'. Aun así, advierte que esos ataques rompen la norma de no presionar al banco central y que, con una inflación de 3,7% que se instala en las expectativas, lo más probable es que la Fed suba las tasas en vez de bajarlas.",
+    "fuente": "AlterNet (EE.UU.)",
+    "url": "https://www.alternet.org/trump-federal-reserve-2678881017/",
+    "fecha": "29 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "mundo": [
+   {
+    "titulo": "Turquía: ya salieron del país todos los S-400 rusos, y Ankara aspira a volver al programa del F-35",
+    "resumen": "El ministro de Defensa turco se lo comunicó por carta al jefe del Pentágono. No se sabe adónde fueron los sistemas, porque Indonesia negó que sea el destino. Para levantar las sanciones hace falta el Congreso de EE.UU., que desde el 3 de enero controlarán los demócratas.",
+    "fuente": "Euronews (Francia/UE)",
+    "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
+    "fecha": "30 dic",
+    "tema": "Turquía-EE.UU."
+   },
+   {
+    "titulo": "España: el Congreso fija para el 12 y 13 de enero la investidura de Feijóo, con el apoyo de Vox",
+    "resumen": "En la primera votación necesita la mayoría absoluta de 176 diputados. En la segunda le alcanza con tener más votos a favor que en contra. Abascal confirmó el apoyo de Vox, pero todavía no está claro si el partido entrará al gobierno.",
+    "fuente": "Qué! (España)",
+    "url": "https://www.que.es/2026/12/29/investidura-feijoo-vox-gobierno-2/",
+    "fecha": "29 dic",
+    "tema": "España"
+   },
+   {
+    "titulo": "México: Sheinbaum defiende su derecho a discrepar sobre Cuba después de que Trump le dijera que 'se ocupe de sus asuntos'",
+    "resumen": "Trump sostuvo que México está 'totalmente controlado por los cárteles'. Sheinbaum le recordó que este año México envió a EE.UU. a más de 90 capos, pidió que se levante el embargo petrolero a Cuba y ofreció sus buenos oficios a Díaz-Canel y a Guterres.",
+    "fuente": "EFE, vía Swissinfo (Suiza)",
+    "url": "https://www.swissinfo.ch/spa/sheinbaum-responde-a-trump-y-defiende-el-derecho-de-m%c3%a9xico-a-discrepar-sobre-cuba/92611087",
+    "fecha": "29 dic",
+    "tema": "México-EE.UU."
+   },
+   {
+    "titulo": "Yemen: los hutíes elevan a 37 los muertos por un ataque aéreo saudí en el puerto de Moca",
+    "resumen": "El ministerio de Salud hutí informó además de 12 heridos y dijo que el ataque alcanzó a trabajadores y después a los rescatistas. El gobierno respaldado por Riad asegura que apuntaba a grupos armados en una zona militar cerrada. Los combates se reanudaron en julio, cuando terminó la tregua de la ONU.",
+    "fuente": "Reuters, vía bdnews24 (Bangladés)",
+    "url": "https://bdnews24.com/world/middle-east/3eyy5nqohk",
+    "fecha": "30 dic",
+    "tema": "Yemen-Arabia Saudita"
+   },
+   {
+    "titulo": "Brasil: Lula empieza el 5 de enero su cuarto y último mandato, con la economía en caída y sin reconocimiento de EE.UU.",
+    "resumen": "El PIB cayó 0,4% en el tercer trimestre y la deuda pública supera el 80% del PIB. Lula le ganó a Flávio Bolsonaro con casi 52% en el balotaje. Washington todavía no reconoce su triunfo y desde febrero la derecha tendrá una mayoría más amplia en el Congreso.",
+    "fuente": "AFP, vía O Povo (Brasil)",
+    "url": "https://www.opovo.com.br/noticias/mundo/2026/12/29/amp/lula-inicia-ultimo-mandato-em-meio-a-desafios-economicos-e-tensoes-com-trump.html",
+    "fecha": "29 dic",
+    "tema": "Brasil"
+   },
+   {
+    "titulo": "Níger: decenas de miles de árabes mahamid huyen a Nigeria y Chad antes de que venza el plazo de expulsión del 31 de diciembre",
+    "resumen": "La junta acusa a esta comunidad de dar armas y apoyo logístico a los yihadistas. Según los testimonios, deben irse hasta los nacidos en Níger. Las organizaciones de derechos humanos advierten que muchos pueden quedar apátridas.",
+    "fuente": "AFP, vía Africanews (Congo/UE)",
+    "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+    "fecha": "29 dic",
+    "tema": "Níger"
+   }
+  ],
+  "finanzas": [
+   {
+    "titulo": "Argentina: el riesgo país cierra 2026 en 801 puntos, 40% más que hace un año, y el Merval pierde 24% en dólares",
+    "resumen": "En la última rueda del año, el riesgo país terminó en 801 puntos (su mínimo de 2026 fue 402 en julio y su máximo, 1.094 en noviembre). El Merval cayó 12,3% en pesos en el año y los ADR que más subieron fueron Tenaris (+62%) y Ternium (+38,5%). El dólar oficial cerró en $1.655, el mayorista en $1.630 y el blue en $1.715.",
+    "fuente": "Canal 26 (Argentina)",
+    "url": "https://www.canal26.com/economia/2026/12/31/el-riesgo-pais-cerro-2026-por-encima-de-los-800-puntos-y-el-merval-cayo-24-como-cerro-el-dolar-oficial/",
+    "fecha": "31 dic",
+    "tema": "Mercado argentino"
+   },
+   {
+    "titulo": "Argentina: el Tesoro le compra US$ 340 millones al BCRA para llegar al vencimiento del 9 de enero",
+    "resumen": "Con la compra, ligada a lo que se recaudó por la venta del 90% de AySA, los depósitos del Tesoro en dólares en el Central llegan a US$ 2.301 millones. El vencimiento de bonos del 9 de enero es de unos US$ 4.370 millones, y para conseguir los pesos de esas compras el Tesoro podría necesitar renovar más del 100% de su deuda en pesos.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/economia/2026/12/31/el-tesoro-le-compro-usd-340-millones-al-banco-central-y-sigue-sumando-divisas-para-pagar-el-abultado-vencimiento-de-enero/",
+    "fecha": "31 dic",
+    "tema": "Deuda"
+   },
+   {
+    "titulo": "Wall Street cae por tercer día seguido tras las minutas de la Fed: el S&P 500 pierde 0,8%",
+    "resumen": "El S&P 500 cerró en 7.331 puntos, el Dow Jones cayó 1% (a 49.962) y el Nasdaq 0,8%. A un día del cierre del año, el S&P acumula una suba de 7,1% en 2026, el Nasdaq de 6,4% y el Dow de 4%.",
+    "fuente": "AP, vía Yahoo Finance (EE.UU.)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+    "fecha": "30 dic",
+    "tema": "Wall Street"
+   },
+   {
+    "titulo": "Brasil: el Ibovespa cierra 2026 con una suba de 4,33% y el dólar sube a R$ 5,727",
+    "resumen": "En el último día hábil del año, la bolsa de San Pablo bajó 0,07%, a 168.097 puntos. Ganó 4,33% en el año, lejos del 33,7% de 2025, mientras que el dólar subió 0,89% en el día y 4,37% en el año.",
+    "fuente": "Folhapress, vía O Tempo (Brasil)",
+    "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727",
+    "fecha": "30 dic",
+    "tema": "Brasil"
+   },
+   {
+    "titulo": "China y Hong Kong, la excepción mundial: sus bolsas terminan 2026 en baja",
+    "resumen": "El Hang Seng subió 0,2% en la última rueda pero perdió 11,4% en el año. El CSI300 avanzó en el día por más apoyo oficial, aunque va a cerrar con una caída de 14%, y el Shanghai Composite con una baja de alrededor de 10%.",
+    "fuente": "Reuters, vía Business Recorder (Pakistán)",
+    "url": "https://www.brecorder.com/news/40456146/china-hong-kong-stocks-log-losses-for-2026-becoming-global-outliers",
+    "fecha": "31 dic",
+    "tema": "Asia"
+   },
+   {
+    "titulo": "El petróleo salta más de 4% en el último día del año por versiones de nuevos ataques de EE.UU. a Irán",
+    "resumen": "El Brent subía a US$ 87,96 y el WTI a US$ 79,86 después de que el New York Times informara que Trump evalúa nuevos ataques contra Irán. Con subas de alrededor de 45% y 39% en el año, el crudo va hacia su mayor ganancia anual desde 2021, empujado por la guerra que empezó el 28 de febrero y los ataques en Ormuz y el mar Rojo.",
+    "fuente": "Euronews (Francia/UE)",
+    "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years",
+    "fecha": "31 dic",
+    "tema": "Commodities"
+   }
+  ],
+  "datos": [
+   {
+    "titulo": "El empleo público nacional cae 7,2% interanual en noviembre: 20.170 puestos menos",
+    "resumen": "Según el INDEC, la administración nacional y las empresas del Estado sumaban 261.420 trabajadores en noviembre, 0,7% menos que en octubre. El INDEC estimó 21.274 puestos (8,1% del total) porque 18 organismos no informaron sus datos, y ATE anticipa un 2027 con mucha conflictividad.",
+    "fuente": "Perfil (Argentina)",
+    "url": "https://www.perfil.com/economia/el-empleo-publico-cayo-72-interanual-y-ate-anticipa-un-2027-de-alta-conflictividad-aIsFk7B7BT8F",
+    "fecha": "30 dic",
+    "tema": "Argentina — INDEC"
+   },
+   {
+    "titulo": "El déficit comercial de bienes de EE.UU. llega a un récord de US$ 162.700 millones por las importaciones para IA",
+    "resumen": "En noviembre, las importaciones alcanzaron un máximo de US$ 373.600 millones, con bienes de capital para inteligencia artificial que subieron 5,2%, mientras las exportaciones cayeron 3%. El GDPNow de la Fed de Atlanta estima un crecimiento de apenas 0,8% para el cuarto trimestre.",
+    "fuente": "Reuters, vía CP24 (Canadá)",
+    "url": "https://www.cp24.com/news/money/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/",
+    "fecha": "28 dic",
+    "tema": "EE.UU. — Census"
+   },
+   {
+    "titulo": "Las viviendas en EE.UU. suben 1,9% anual y ya llevan 17 meses perdiendo contra la inflación",
+    "resumen": "El índice nacional Case-Shiller subió 1,9% en octubre, menos que la inflación de 3,7%. Chicago (+6,5%) y Nueva York (+5,3%) encabezan las subas y Seattle cae 2,8%, mientras la hipoteca a 30 años ronda el 7,2%.",
+    "fuente": "S&P Dow Jones Indices (EE.UU.)",
+    "url": "https://press.spglobal.com/2026-12-29-S-P-Cotality-Case-Shiller-Index-Reports-Annual-Gain-in-October-2026",
+    "fecha": "29 dic",
+    "tema": "EE.UU. — S&P Cotality Case-Shiller"
+   },
+   {
+    "titulo": "China: el PMI manufacturero oficial sube a 49,5 en diciembre pero suma su tercer mes de contracción",
+    "resumen": "El índice de la Oficina Nacional de Estadísticas pasó de 49,4 a 49,5, en línea con lo que esperaba el mercado y todavía debajo del umbral de 50. El PMI no manufacturero mejoró desde el 49,7 de noviembre.",
+    "fuente": "FXStreet (internacional)",
+    "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132",
+    "fecha": "31 dic",
+    "tema": "China — NBS"
+   },
+   {
+    "titulo": "Brasil: el desempleo baja a 5% en el trimestre a noviembre, el más bajo desde que empezó la serie en 2012",
+    "resumen": "La tasa cayó 0,3 puntos frente al trimestre terminado en agosto y quedan unos 5,5 millones de desocupados. El ingreso real habitual promedio llegó a un récord de R$ 3.843, mientras la informalidad se mantuvo estable.",
+    "fuente": "Agência Brasil (Brasil)",
+    "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/taxa-de-desemprego-caiu-5-no-trimestre-encerrado-em-novembro",
+    "fecha": "29 dic",
+    "tema": "Brasil — IBGE"
+   },
+   {
+    "titulo": "España: la inflación baja a 3,5% en diciembre por el abaratamiento de los combustibles",
+    "resumen": "El dato adelantado del INE muestra una baja de medio punto frente al 4% de noviembre y precios que cayeron 0,2% en el mes. La inflación núcleo se mantuvo en 2,6% y el índice armonizado europeo bajó a 3,4%.",
+    "fuente": "Estrella Digital (España)",
+    "url": "https://www.estrelladigital.es/economia/espana-cerraria-2026-inflacion-35-abaratamiento-carburantes/20261230121630456029.html",
+    "fecha": "30 dic",
+    "tema": "España — INE"
+   }
+  ],
+  "ideas": [
+   {
+    "titulo": "Opinión — Samuel Gregg (AIER, en National Review; liberal clásico): el intercambio de mercado civiliza a las personas",
+    "resumen": "A partir de Adam Smith, Gregg sostiene que la división del trabajo nos hace depender de millones de desconocidos y que, para cerrar un trato, cada parte tiene que entender qué quiere la otra. Así, el comercio lleva a resolver los conflictos por la ley y no por la fuerza. Como las instituciones que lo hacen posible no las diseñó nadie, concluye que los planificadores deberían ser humildes.",
+    "fuente": "National Review (EE.UU.)",
+    "url": "https://www.nationalreview.com/article/market-exchange-helps-to-civilize-the-individual",
+    "fecha": "29 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Mohammed Ahmed (Mises Institute, escuela austríaca): la Fed sube las tasas sobre un auge que ella misma alimentó",
+    "resumen": "Según Ahmed, la suba del 9 de diciembre no causa pérdidas sino que deja a la vista capital mal asignado durante los años de crédito barato, como parte del boom de inversión en IA. Advierte que, si la Fed da marcha atrás por el enfriamiento del empleo, convertirá la corrección en un estancamiento largo.",
+    "fuente": "Mises Institute (EE.UU.)",
+    "url": "https://mises.org/power-market/fed-raised-rates-boom-it-fed",
+    "fecha": "23 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Doug Bandow (Cato Institute, libertario): la guerra comercial de Trump contra todos",
+    "resumen": "Bandow sostiene que los aranceles son impuestos que pagan sobre todo los propios estadounidenses: cita un estudio del Instituto Kiel según el cual el 96% del costo se traslada a ellos. Agrega que hasta el 45% de las importaciones son insumos que encarecen la industria local y que la política es incoherente, porque la recaudación se devuelve en subsidios y rebajas de impuestos.",
+    "fuente": "Cato Institute (EE.UU.)",
+    "url": "https://www.cato.org/commentary/what-make-president-trumps-trade-war-against-all",
+    "fecha": "28 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Allison Schrager (Manhattan Institute, en Bloomberg; liberal de mercado): un salario mínimo federal de US$ 25 haría más daño que bien",
+    "resumen": "Schrager critica el proyecto demócrata de triplicar el mínimo de US$ 7,25: con salarios promedio que van de US$ 44 por hora en Massachusetts a 29 en Mississippi, un piso único distorsionaría las economías de menores salarios. Recuerda que el 43% de quienes cobran el mínimo tiene menos de 25 años y propone ampliar el crédito fiscal por ingreso del trabajo (EITC).",
+    "fuente": "Bloomberg Opinion, vía CPA Practice Advisor (EE.UU.)",
+    "url": "https://www.cpapracticeadvisor.com/2026/12/24/column-a-25-federal-minimum-wage-would-do-more-harm-than-good/196718/",
+    "fecha": "24 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Alfredo Zaiat (El Destape, heterodoxo y crítico del Gobierno): 2026 fue malo, ¿2027 será peor?",
+    "resumen": "Zaiat sostiene que el 'ajuste permanente' de Milei mantiene estancada la economía: el REM bajó su previsión de crecimiento para 2026 de 3,5% a 0,6% y subió la de inflación de 20,1% a 31,1%. Señala además que el desempleo llegó a 8,3% en el tercer trimestre y que la prioridad oficial es sostener el dólar hasta las elecciones de 2027.",
+    "fuente": "El Destape (Argentina)",
+    "url": "https://www.eldestapeweb.com/economia/economia-milei-2026-fue-malo-2027-sera-peor-20261230000516",
+    "fecha": "30 dic",
+    "tema": "Opinión"
+   },
+   {
+    "titulo": "Opinión — Nicholas Beuret (Jacobin, socialista): el derrumbe de la Europa industrial",
+    "resumen": "Beuret afirma que la mitad de las empresas industriales europeas tiene problemas financieros y que 3,7 millones de empleos sindicalizados están en riesgo. Desde 2024 cerraron casi 100 grandes firmas y se perdieron unos 400.000 puestos, y Europa perdió la mitad de su producción de aluminio primario mientras desperdiciaba su ventaja en tecnología verde.",
+    "fuente": "Jacobin (EE.UU.)",
+    "url": "https://jacobin.com/2026/12/europe-china-manufacturing-auto-tech",
+    "fecha": "26 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "ciudad": [
+   {
+    "titulo": "Buenos Aires: el colectivo sube 4,28% en la Provincia y 3,5% en la Ciudad desde enero; las líneas nacionales siguen congeladas",
+    "resumen": "Desde el 4 de enero el boleto mínimo bonaerense pasa de $1.348,71 a $1.406,47 (105% más que hace un año) y el porteño de $996,60 a $1.031,48, mientras las líneas nacionales siguen en $742,81 desde julio. La diferencia entre jurisdicciones ya supera los $660 por viaje.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://infobae.com/economia/2026/12/29/aumenta-el-colectivo-en-la-provincia-de-buenos-aires-y-en-caba-a-cuanto-llegara-el-boleto-minimo-desde-enero",
+    "fecha": "29 dic",
+    "tema": "Transporte"
+   },
+   {
+    "titulo": "Belgrano Cargas: cuatro grupos compiten por la concesión a 50 años de 7.594 km de vías en 16 provincias",
+    "resumen": "Se abrieron cinco ofertas técnicas por las líneas Belgrano, San Martín y Urquiza; entre los oferentes figuran un consorcio con capital uruguayo (grupo RAS), Ceosa y un grupo ligado a Vila-Manzano. El concesionario cobrará peaje a operadores con acceso abierto y deberá hacer obras en los primeros cinco años; las locomotoras y vagones se subastan aparte en febrero.",
+    "fuente": "EFE, vía Swissinfo (Suiza)",
+    "url": "https://www.swissinfo.ch/spa/consorcio-con-capital-uruguayo-y-tres-grupos-locales-pujan-por-tren-de-cargas-en-argentina/92579353",
+    "fecha": "21 dic",
+    "tema": "Infraestructura"
+   },
+   {
+    "titulo": "Estambul inaugura la M12, su cuarta línea de metro en el lado asiático: 13 km automáticos y 44.000 pasajeros por hora",
+    "resumen": "La línea va de la costa (60 Yıl Parkı) a Ümraniye en 21 minutos, abrió con 9 de sus 11 estaciones y es gratuita hasta el 2 de enero. La obra se frenó en 2017 por problemas financieros y se reanudó en 2019 con créditos del BERD por €150 millones.",
+    "fuente": "Railway Gazette (Reino Unido)",
+    "url": "https://www.railwaygazette.com/turkey/2026/12/22/istanbul-opens-fourth-metro-line-on-asian-side-of-the-bosporus/",
+    "fecha": "22 dic",
+    "tema": "Metro"
+   },
+   {
+    "titulo": "EE.UU.: solo ocho grandes proyectos de transporte público abrieron en 2026, contra 14 el año anterior",
+    "resumen": "Con la ley de infraestructura de 2021 por expirar y una administración Trump reacia a firmar nuevos convenios, la FTA propone apenas US$ 1.200 millones en subsidios de capital para 2027, lo justo para los contratos vigentes. Yonah Freemark (Urban Institute) no espera mejoras por varios años.",
+    "fuente": "Planetizen, sobre Smart Cities Dive (EE.UU.)",
+    "url": "https://www.planetizen.com/node/139105",
+    "fecha": "22 dic",
+    "tema": "Transporte"
+   },
+   {
+    "titulo": "España: los pisos turísticos cierran 2026 con IVA del 10%, recargos de IBI y la mitad de los registros en duda",
+    "resumen": "Desde el 1 de diciembre los alquileres de 30 noches o menos pagan 10% de IVA y los municipios con mercado tensionado pueden subir el IBI hasta 150%; el Supremo anuló en mayo el registro estatal, que había destapado 111.000 anuncios ilegales. Barcelona aplicará recargos desde 2027 y eliminará las licencias en 2028.",
+    "fuente": "EFE, vía Valencia Plaza (España)",
+    "url": "https://valenciaplaza.com/valenciaplaza/nacional/los-pisos-turisticos-cierran-ano-con-nuevas-reglas-iva-al-10-y-con-incognitas-para-2027",
+    "fecha": "25 dic",
+    "tema": "Vivienda"
+   },
+   {
+    "titulo": "Opinión — Sheinya Joseph (Strong Towns, urbanismo incremental y desregulador): todos aman la 'calle principal de Hallmark', pero las normas impiden construirla",
+    "resumen": "Sostiene que la zonificación que separa comercios de viviendas, los mínimos de estacionamiento y los costos previos de permisos bloquean el 'eslabón comercial perdido' de edificios chicos de uso mixto. Cita el caso de un vecino que tuvo que financiarse al 12% y reformas parciales en Seattle, Washington D.C. y Dallas.",
+    "fuente": "Strong Towns (EE.UU.)",
+    "url": "https://www.strongtowns.org/journal/2026-12-23-everyone-loves-a-hallmark-main-street-so-why-are-they-so-hard-to-build",
+    "fecha": "23 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "clima": [
+   {
+    "titulo": "Corea del Sur: nieve el 31 y un Año Nuevo helado, con sensación térmica de -20 °C en Seúl",
+    "resumen": "La KMA pronostica de 1 a 5 cm de nieve en Seúl y de 2 a 7 cm en Gangwon para el jueves. El 1 de enero la temperatura caerá más de 10 °C: -11 °C de mínima en la capital, con sensación de -19 a -22 °C, y heladas bajo -10 °C hasta el domingo 3.",
+    "fuente": "Korea JoongAng Daily (Corea del Sur)",
+    "url": "https://www.koreajoongangdaily.com/korea/rain-snow-to-hit-korea-on-thursday-before-extreme-cold-on-new-years-day/13044962",
+    "fecha": "29 dic",
+    "tema": "Ola de frío"
+   },
+   {
+    "titulo": "Japón: la agencia meteorológica avisa de nevadas como las que se ven una vez por década desde el 3 de enero",
+    "resumen": "La JMA emitió un aviso temprano por nevadas muy intensas que abarca desde Hokkaido hasta San'in y zonas montañosas del interior; Tokio queda afuera. Se espera aire muy frío al menos hasta el 4 de enero y una borrasca podría traer temporal el día de Año Nuevo.",
+    "fuente": "Nature World News (EE.UU.)",
+    "url": "https://www.natureworldnews.com/articles/74759/20261229/japan-heavy-snow-notice-warns-possible-once-decade-totals-around-january-3.htm",
+    "fecha": "29 dic",
+    "tema": "Nieve"
+   },
+   {
+    "titulo": "El Niño marcó 2026: anomalías de 6,5 °C frente a Sudamérica y la temporada de huracanes más activa del Pacífico noreste",
+    "resumen": "A principios de diciembre la región Niño 3.4 estaba 3,5 °C por encima de lo normal, y frente a la costa sudamericana la anomalía pasó los 6,5 °C, la mayor desde 1973 según Copernicus. El Pacífico noreste tuvo su temporada de huracanes más activa y el Atlántico una de las más tranquilas. Fiyi tuvo su primer noviembre sin lluvia en un siglo.",
+    "fuente": "The Weather Network (Canadá)",
+    "url": "https://www.theweathernetwork.com/en/news/weather/severe/el-nino-dominated-2026-with-historic-heat-hurricanes-and-fires",
+    "fecha": "28 dic",
+    "tema": "El Niño"
+   },
+   {
+    "titulo": "Filipinas: la sequía de El Niño lleva a Quirino al estado de calamidad, con pérdidas agrícolas de 308 millones de pesos",
+    "resumen": "Hay 8.721 agricultores y pescadores afectados, casi un tercio de los de la provincia, y 9.022 hectáreas dañadas en seis municipios. Cada damnificado recibirá 5.000 pesos. El servicio meteorológico PAGASA prevé que El Niño, muy fuerte, siga hasta el primer trimestre de 2027.",
+    "fuente": "Manila Bulletin (Filipinas)",
+    "url": "https://mb.com.ph/2026/12/27/quirino-under-state-of-calamity-as-el-nino-agri-damage-tops-p308-m",
+    "fecha": "27 dic",
+    "tema": "El Niño"
+   },
+   {
+    "titulo": "Las buenas noticias climáticas de 2026: bajaron las emisiones fósiles, hubo récord de energía limpia y Brasil tuvo la menor deforestación",
+    "resumen": "Según el Global Carbon Budget, las emisiones de CO₂ fósil caerían 0,4 % en 2026, hasta 38.200 millones de toneladas, porque el petróleo bajó 1,9 %. EE.UU. instalaría un récord de 89 GW de energía limpia, se vendieron cerca de 20 millones de autos eléctricos y la UE aprobó un recorte vinculante del 90 % para 2040. Brasil registró la menor deforestación en cuatro décadas.",
+    "fuente": "Bloomberg, vía The Star (Malasia)",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/the-good-climate-news-that-happened-in-2026",
+    "fecha": "27 dic",
+    "tema": "Balance 2026"
+   },
+   {
+    "titulo": "Clima espacial: una CME por la erupción de un filamento podría rozar la Tierra el 1 de enero, con chance de tormenta G1",
+    "resumen": "Una eyección de masa coronal rápida, detectada el 29 de diciembre, podría llegar el día de Año Nuevo y provocar una tormenta geomagnética menor (G1), con auroras en latitudes altas. El Sol sigue tranquilo: la mayor fulguración fue una C3.7 de la región AR4600 y el Kp llegó a 4. La probabilidad de una fulguración M es del 5 %.",
+    "fuente": "EarthSky (EE.UU.)",
+    "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/?mc_cid=6188b1b8a6",
+    "fecha": "30 dic",
+    "tema": "Clima espacial"
+   }
+  ],
+  "desastres": [
+   {
+    "titulo": "Argentina: sismo de magnitud 6,0 a 187 km de profundidad en la Puna salteña, sin daños",
+    "resumen": "El terremoto ocurrió el 30 de diciembre a las 10:08, 50 km al oeste-noroeste de San Antonio de los Cobres, y se sintió en Salta, Jujuy, Tucumán y La Rioja. El INPRES lo midió en 5,6. Por la gran profundidad, la intensidad máxima fue IV en Tolar Grande y la alerta PAGER del USGS quedó en verde.",
+    "fuente": "Watchers (EE.UU.)",
+    "url": "https://watchers.news/2026/12/30/strong-m6-0-earthquake-northwestern-argentina/",
+    "fecha": "30 dic",
+    "tema": "Terremoto"
+   },
+   {
+    "titulo": "EE.UU.: el río atmosférico inunda la Bahía de San Francisco y el sur de California enfrenta riesgo alto de crecidas en Año Nuevo",
+    "resumen": "Hubo evacuaciones en Fairfax, San Anselmo y Ross (Marin) y en ocho zonas de Santa Cruz, y 29.000 clientes quedaron sin luz. Para el 1 y 2 de enero se prevén de 51 a 102 mm en la costa y hasta 305 mm en las montañas de Los Ángeles y Ventura. Ya hay avisos de evacuación en las cicatrices de los incendios Palisades y Eaton.",
+    "fuente": "Watchers (EE.UU.)",
+    "url": "https://watchers.news/2026/12/30/california-atmospheric-river-flooding/",
+    "fecha": "30 dic",
+    "tema": "Inundaciones"
+   },
+   {
+    "titulo": "Honduras: lluvias por un frente frío afectan a más de 13.000 personas y dejan 26 comunidades incomunicadas",
+    "resumen": "COPECO informó 2.685 familias afectadas y seis personas rescatadas tras el desborde del río Perla, en Atlántida, sin víctimas fatales. El mismo informe de la OPS reporta 28 muertos en Paraguay y 19 en Bolivia por los efectos de El Niño.",
+    "fuente": "OPS/PAHO (Internacional)",
+    "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-28-december-2026",
+    "fecha": "28 dic",
+    "tema": "Inundaciones"
+   },
+   {
+    "titulo": "Hawái: el Kīlauea bate su récord de caudal de lava en el episodio 59, con fuentes de 200 m",
+    "resumen": "En dos horas de actividad el volcán llegó a 1.580 m³ por segundo, la tasa más alta de la erupción, y superó en 660 m³/s el récord del episodio 38. Emitió unos 6,2 millones de m³ de lava, que cubrieron del 60 al 70 % del cráter, y la columna de ceniza subió a 7.000 m.",
+    "fuente": "Gizmodo (EE.UU.)",
+    "url": "https://gizmodo.com/watch-hawaiis-kilauea-volcano-blast-lava-into-the-sky-at-a-record-rate-2000858146",
+    "fecha": "29 dic",
+    "tema": "Volcán"
+   },
+   {
+    "titulo": "Australia: incendios con alertas de emergencia en Victoria y Australia Meridional en un día de peligro 'catastrófico'",
+    "resumen": "Con más de 40 °C se activaron cuatro alertas de emergencia en el suroeste de Victoria y en Wimmera, y se pidió a los vecinos refugiarse. En Swan Reach, 125 km al noreste de Adelaida, decenas de bomberos combatieron un incendio de pastizal. Un cambio de viento bajó la temperatura a menos de 20 °C en pocas horas y trajo alivio.",
+    "fuente": "The Nightly (Australia)",
+    "url": "https://thenightly.com.au/australia/australia-weather-bushfires-cause-sleepless-night-as-wind-change-extends-danger-in-victoria-south-australia-c-23351054",
+    "fecha": "30 dic",
+    "tema": "Incendios"
+   },
+   {
+    "titulo": "Brasil: los temporales en Rio Grande do Sul ya dejan tres muertos y más de 34.000 afectados",
+    "resumen": "Según Defesa Civil, desde el 20 de diciembre hay 3 muertos, unos 900 desplazados y 243 personas sin hogar. Casi 2.000 casas se inundaron y 535 resultaron dañadas. Los municipios más golpeados son Manoel Viana y Rosário do Sul, en la frontera oeste.",
+    "fuente": "The Rio Times (Brasil)",
+    "url": "https://www.riotimesonline.com/rio-grande-do-sul-storms-kill-three-2026/",
+    "fecha": "28 dic",
+    "tema": "Inundaciones"
+   }
+  ],
+  "tecnologia": [
+   {
+    "titulo": "Anthropic retira un escáner oculto de Claude Desktop que revisaba VPN, antivirus y equipos corporativos",
+    "resumen": "El módulo 'Umber Finch', descubierto por desarrolladores externos, funcionó entre el 15 y el 27 de diciembre en menos del 10% de las cuentas para detectar reventa masiva de cuentas falsas. La empresa admitió que el código iba más allá de lo necesario, lo desactivó y está borrando los datos recogidos.",
+    "fuente": "Digital Trends (EE.UU.)",
+    "url": "https://digitaltrends.com/computing/anthropic-pulls-the-plug-on-claudes-system-checks",
+    "fecha": "29 dic",
+    "tema": "Privacidad"
+   },
+   {
+    "titulo": "Argentina: hackearon los correos del ministro de Defensa y de altos mandos del Ejército; se habrían extraído unos 20 GB",
+    "resumen": "Los atacantes usaron siete cuentas del Ejército con credenciales válidas, conectándose desde Francia entre el 16 y el 24 de diciembre; afectó al ministro Carlos Presti y al jefe del Ejército, entre otros. Se sospecha del grupo que atacó al Ministerio del Interior francés, y una fuente admitió atrasos en la actualización del software de ciberdefensa.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/politica/2026/12/28/hackearon-los-mails-del-ministro-de-defensa-y-de-dos-generales-del-ejercito-la-sospecha-del-gobierno/",
+    "fecha": "28 dic",
+    "tema": "Ciberseguridad"
+   },
+   {
+    "titulo": "China: los tres mayores bancos estatales subirán 10–15% su gasto en ciberseguridad en 2027 por el temor a los hackeos con IA",
+    "resumen": "ICBC, Agricultural Bank y China Construction Bank reforzarán defensas tras el ataque con IA a más de 50 empresas de pagos y empezarán a migrar a criptografía poscuántica. Al personal se le ordenó no usar modelos de IA extranjeros y correr modelos chinos en servidores propios.",
+    "fuente": "Reuters, vía Khaleej Times (Emiratos Árabes Unidos)",
+    "url": "https://www.khaleejtimes.com/business/chinese-banks-to-raise-cybersecurity-spending-in-2027-as-ai-hacking-fears-mount-sources-say",
+    "fecha": "28 dic",
+    "tema": "Ciberseguridad"
+   },
+   {
+    "titulo": "DeepSeek, Moonshot y MiniMax se pasan a los chips Ascend de Huawei para depender menos de Nvidia",
+    "resumen": "Según Nikkei Asia, DeepSeek V4.1-Flash ya corre en GPU Nvidia y en Ascend 950DT, Kimi K3.2 Flash hace inferencia en chips chinos y MiniMax desarrolla su modelo M4 con Huawei. Huawei habría superado el millón de chips Ascend despachados este año y apunta a 2 millones.",
+    "fuente": "Huawei Central, sobre Nikkei Asia (Japón)",
+    "url": "https://www.huaweicentral.com/deepseek-moonshot-and-more-choosing-huawei-ai-chips-to-rival-nvidia/",
+    "fecha": "29 dic",
+    "tema": "IA"
+   },
+   {
+    "titulo": "El CEO de Otter anticipa una IA que grabe todo en el trabajo mientras enfrenta una demanda por grabar sin permiso",
+    "resumen": "Sam Liang dijo a Fortune que los asistentes escucharán todo el tiempo y que la propia IA filtrará lo que no deba registrarse. Siete usuarios acusan a Otter (40 millones de usuarios) de grabar reuniones sin consentimiento para entrenar su IA; un juez federal dejó avanzar los reclamos centrales.",
+    "fuente": "The Next Web (Países Bajos)",
+    "url": "https://thenextweb.com/news/otter-ceo-sam-liang-always-on-ai-work-recording-privacy-lawsuit",
+    "fecha": "28 dic",
+    "tema": "Vigilancia"
+   },
+   {
+    "titulo": "Opinión — Javier Arroyo Gallardo (The Conversation, académico escéptico): en 2027 no habrá superinteligencia, pero sí riesgo de burbuja",
+    "resumen": "El profesor de la Universidad de Alcalá describe una IA 'irregular' que supera a expertos pero falla en tareas básicas y avanza más por andamiaje (memoria, herramientas) que por saltos de fondo. Ve el mayor riesgo en el financiamiento 'circular' de centros de datos, sobre el que ya alertaron el FMI y el BCE.",
+    "fuente": "The Conversation (España)",
+    "url": "https://theconversation.com/la-ia-en-2027-pincha-la-burbuja-o-habra-superinteligencia-287095",
+    "fecha": "28 dic",
+    "tema": "Opinión"
+   }
+  ],
+  "ciencia": [
+   {
+    "titulo": "Omán: una oleada de humanos modernos salió de África hace 100.000 años y se extinguió al secarse Arabia",
+    "resumen": "Un estudio en Science fecha por luminiscencia en 109.000–95.000 años tres sitios del sur de Omán con 578 herramientas de tradición nubia, nacida en el valle del Nilo. Esos pioneros habrían cruzado el mar Rojo con el nivel del mar bajo y desaparecido cuando la región se volvió árida, hace unos 95.000 años: una expansión 'frenada' por el clima.",
+    "fuente": "Archaeology Magazine (EE.UU.)",
+    "url": "https://archaeology.org/news/2026/12/22/study-tracks-early-humans-out-of-africa/",
+    "fecha": "22 dic",
+    "tema": "Prehistoria"
+   },
+   {
+    "titulo": "Arte rupestre: rescatan ADN humano antiguo de las paredes pintadas de cuevas de Portugal y España",
+    "resumen": "El Instituto Max Planck y el proyecto First Art analizaron 54 muestras de 24 paneles en 11 cuevas; cinco dieron ADN mitocondrial humano auténtico, en Escoural (Portugal) y Covarón (España). El ADN nuclear de Covarón vincula a quienes estuvieron allí con los cazadores-recolectores occidentales; abre una vía para saber quién pintaba (Nature Communications).",
+    "fuente": "ScienceDaily (EE.UU.)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+    "fecha": "16 dic",
+    "tema": "Arqueología"
+   },
+   {
+    "titulo": "China: cinco fósiles de la cueva de Bianfu revelan el primer antebrazo denisovano conocido",
+    "resumen": "El equipo de Qiaomei Fu revisó con proteínas (ZooMS) más de 60.000 fragmentos óseos y confirmó cinco restos denisovanos de entre 134.000 y 167.000 años en Yunnan, incluido un radio que mezcla rasgos neandertales y modernos. Es la mayor fuente de fósiles denisovanos fuera de la cueva de Denisova (Nature).",
+    "fuente": "Academia China de Ciencias, vía ScienceDaily (EE.UU.)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+    "fecha": "28 dic",
+    "tema": "Evolución"
+   },
+   {
+    "titulo": "Física: el CERN ve un posible primer indicio de 'instantones', saltos cuánticos del vacío nunca observados",
+    "resumen": "ATLAS usó datos de baja intensidad de 2015 y una red neuronal para buscar las lluvias de partículas que predice la teoría de la fuerza fuerte: halló un exceso con 3,5 sigmas, lejos de las 5 que exige un descubrimiento. Los autores advierten que puede deberse a limitaciones en el modelado del fondo.",
+    "fuente": "Sci.News (Reino Unido)",
+    "url": "https://www.sci.news/physics/instantons-15293.html",
+    "fecha": "28 dic",
+    "tema": "Física"
+   },
+   {
+    "titulo": "Alzheimer: un análisis de sangre corrige tres de cada cuatro diagnósticos errados de los médicos",
+    "resumen": "En JAMA Neurology, el test PrecivityAD2 (amiloide y tau) acertó 94% de sus positivos y 92% de sus negativos en unos 3.000 pacientes de EE.UU. y Suecia. Los médicos solos acertaban 65%; cuando se equivocaban, el test señalaba la causa correcta en 75% de los casos. Está pensado para personas que ya tienen síntomas.",
+    "fuente": "HealthDay, vía Powers Health (EE.UU.)",
+    "url": "https://www.powershealth.org/about-us/newsroom/health-library/2026/12/29/blood-test-accurately-detects-alzheimers-disease-study-finds",
+    "fecha": "29 dic",
+    "tema": "Medicina"
+   },
+   {
+    "titulo": "Espacio: el Hubble ayuda a 'ver' por dentro a Haumea, el planeta enano con forma de huevo",
+    "resumen": "Midiendo las órbitas de sus lunas Hi'iaka y Namaka, un equipo de la Universidad de Florida Central estima que Haumea, que gira cada 3,9 horas, tiene un núcleo rocoso cubierto por un manto de hielo de unos 160 km. Pudo haber tenido un océano líquido durante mucho tiempo (Astrophysical Journal Letters).",
+    "fuente": "IFLScience (Reino Unido)",
+    "url": "https://iflscience.com/egg-shaped-dwarf-planet-haumea-has-a-complex-interior-hubble-observations-of-its-moons-reveal-85522",
+    "fecha": "22 dic",
+    "tema": "Espacio"
+   }
+  ],
+  "pensamiento": [
+   {
+    "titulo": "150 años del desastre de Ashtabula: el puente que se desplomó y empujó la primera regulación federal de una industria en EE.UU.",
+    "resumen": "El 29 de diciembre de 1876 un puente de hierro sobre el río Ashtabula (Ohio) cedió en plena tormenta y el tren Pacific Express cayó al vacío: murieron más de 90 personas. Las investigaciones culparon al ferrocarril; las reformas llegaron primero de las empresas y luego con la Interstate Commerce Act de 1887.",
+    "fuente": "Smithsonian Magazine (EE.UU.)",
+    "url": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
+    "fecha": "29 dic",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "León XIV, para la Jornada de la Paz 2027: 'Desarmar la tecnología' y prohibir las armas autónomas letales",
+    "resumen": "El mensaje para el 1 de enero advierte que la IA militar acelera las decisiones y deja menos lugar al juicio humano, y que las carreras armamentistas dan una 'seguridad aparente que genera inseguridad'. Pide derecho internacional vinculante, prohibir las armas autónomas letales y sumarse al tratado contra las armas nucleares.",
+    "fuente": "EWTN News / ACI Prensa (EE.UU.)",
+    "url": "https://www.ewtnnews.com/es/vaticano/leon-xiv-jornada-paz-2027",
+    "fecha": "15 dic",
+    "tema": "Religión"
+   },
+   {
+    "titulo": "Del 'yo' al 'nosotros': Simone de Beauvoir y el costo existencial de la militancia",
+    "resumen": "La profesora de filosofía Silvia K. Döllerer usa la ética de la libertad de Beauvoir (la 'mala fe', el 'espíritu de seriedad') para advertir que el 'nosotros' de un movimiento puede ahogar al individuo y servir de refugio para no cuestionarse. Escrito desde la izquierda.",
+    "fuente": "El Salto (España)",
+    "url": "https://www.elsaltodiario.com/el-rumor-de-las-multitudes/del-yo-al-nosotros-peaje-existencial-accion-colectiva",
+    "fecha": "29 dic",
+    "tema": "Filosofía"
+   },
+   {
+    "titulo": "La 'Ilustración oscura': Yarvin, Nick Land, Thiel y las ideas neorreaccionarias que llegaron cerca del poder",
+    "resumen": "A partir del libro de Arnaud Miranda (Taurus, 2026), el podcast de El Salto (izquierda) repasa la corriente NRX: rechazo a la democracia, la 'Catedral' (universidades, prensa, burocracia) como enemigo, Estados gestionados como empresas, y su linaje en Schmitt, Evola y Spengler.",
+    "fuente": "El Salto (España)",
+    "url": "https://www.elsaltodiario.com/pol-pop-podcast/podcast-or-ilustracion-oscura-branding-pop-neorreaccion",
+    "fecha": "26 dic",
+    "tema": "Ideas"
+   },
+   {
+    "titulo": "La caída de Mariano Moreno: la pelea con Saavedra, los diputados del interior y su muerte en alta mar",
+    "resumen": "Adrián Pignatelli reconstruye los siete meses de Moreno en la Primera Junta, el choque por el decreto de supresión de honores de diciembre de 1810 y la votación que incorporó a nueve diputados del interior. Enviado a Inglaterra, murió en el mar el 4 de marzo de 1811; la sospecha de envenenamiento sigue siendo una hipótesis.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/historia/2026/12/18/el-final-de-mariano-moreno-en-el-gobierno-su-rivalidad-con-saavedra-la-polemica-por-los-diputados-del-interior-y-su-misteriosa-muerte/",
+    "fecha": "18 dic",
+    "tema": "Historia"
+   },
+   {
+    "titulo": "Lobisones en la historia: de Licaón y Gilgamesh a los juicios por licantropía de los siglos XV a XVII",
+    "resumen": "Con el estreno de 'Werwulf' de Robert Eggers, un repaso del mito: el rey Licaón que dio nombre a la licantropía, la campaña de Eduardo I contra los lobos de Inglaterra en 1281 y los cientos de juicios europeos contra supuestos hombres lobo, muchos mendigos o forasteros torturados, como Peter Stumpp en 1589.",
+    "fuente": "Smithsonian Magazine (EE.UU.)",
+    "url": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
+    "fecha": "23 dic",
+    "tema": "Historia"
+   }
+  ],
+  "x": [
+   {
+    "titulo": "María Corina Machado, en X: \"Respaldamos las acciones del presidente Donald Trump\"",
+    "resumen": "La líder opositora venezolana y Nobel de la Paz apoyó el ataque de EE.UU. contra instalaciones del puerto de La Habana, agradeció a Trump y a Marco Rubio y calificó la libertad de Cuba de \"imperativo moral\"; Edmundo González, en cambio, puso el acento en el derecho internacional.",
+    "fuente": "Infobae (Argentina)",
+    "url": "https://www.infobae.com/venezuela/2026/12/29/maria-corina-machado-respaldo-el-oeprativo-de-eeuu-en-cuba-y-afirmo-que-la-libertad-de-la-isla-es-un-imperativo-moral/",
+    "fecha": "29 dic",
+    "tema": "María Corina Machado"
+   },
+   {
+    "titulo": "Chuck Schumer, en X: Trump y Rubio no tienen \"justificación para su nueva guerra ilegal\"",
+    "resumen": "El líder demócrata del Senado acusó al presidente y al secretario de Estado de lanzar sin aval del Congreso los ataques contra Cuba, mientras el vicepresidente JD Vance seguía sin pronunciarse en redes y tomaba distancia de la operación.",
+    "fuente": "The Spokesman-Review (EE.UU.)",
+    "url": "https://www.spokesman.com/stories/2026/dec/29/jd-vance-distances-himself-from-cuba-attack-as-202/",
+    "fecha": "29 dic",
+    "tema": "Chuck Schumer"
+   },
+   {
+    "titulo": "La Cámpora, en redes: \"Cuba, no estás sola\"",
+    "resumen": "La agrupación que conduce Máximo Kirchner tildó a Milei de \"cipayo entreguista\" por su apoyo a Trump, afirmó que el ataque es \"contra toda América Latina\" y convocó a marchar el martes a las 17 contra la ofensiva estadounidense.",
+    "fuente": "Perfil (Argentina)",
+    "url": "https://perfil.com/politica/luego-de-tildar-a-milei-de-cipayo-entreguista-la-campora-convoca-a-marchar-contra-el-ataque-de-estados-unidos-a-cuba-anr7k7R6opY9",
+    "fecha": "29 dic",
+    "tema": "La Cámpora"
+   },
+   {
+    "titulo": "Emmanuel Macron, en X: la acción militar de EE.UU. contra Cuba \"violó el derecho internacional\"",
+    "resumen": "El presidente francés pidió moderación a Washington y, a la vez, que La Habana atienda las aspiraciones de libertad de los cubanos; Trump le respondió en Truth Social que \"pronto dejará de ser presidente\" y que se ocupe de Francia.",
+    "fuente": "Los Andes (Argentina)",
+    "url": "https://www.losandes.com.ar/mundo/trump-le-respondio-macron-sus-criticas-al-ataque-contra-cuba-pronto-dejara-ser-presidente-n6019479",
+    "fecha": "28 dic",
+    "tema": "Emmanuel Macron"
+   },
+   {
+    "titulo": "Thomas Massie, en X: \"El Congreso no autorizó esto\"",
+    "resumen": "El diputado republicano de Kentucky sostuvo que no había amenaza inminente, que el objetivo real es un cambio de régimen en Cuba y que así \"no funciona una república constitucional\"; la Casa Blanca solo había notificado al grupo de ocho legisladores antes del ataque.",
+    "fuente": "International Business Times (Reino Unido)",
+    "url": "https://www.ibtimes.co.uk/thomas-massie-trump-cuba-strike-regime-change-1841297",
+    "fecha": "28 dic",
+    "tema": "Thomas Massie"
+   },
+   {
+    "titulo": "Nayib Bukele, en X: \"Imprímanlo y cuélguenlo en el Louvre\"",
+    "resumen": "El presidente salvadoreño ironizó contra sus críticos internacionales, que según él descartan encuestas, el 85% de los votos y sus resultados en seguridad, tras nuevas denuncias por muertes de detenidos: Socorro Jurídico Humanitario contabiliza 554 desde 2022.",
+    "fuente": "Diario El Mundo (El Salvador)",
+    "url": "https://diario.elmundo.sv/politica/bukele-defiende-respaldo-popular-y-resultados-de-su-gestion-en-discusion-surgida-por-denuncias-de-muertes-en-carceles",
+    "fecha": "26 dic",
+    "tema": "Nayib Bukele"
+   }
+  ],
+  "libros": [
+   {
+    "titulo": "Turberas, el sumidero de carbono olvidado: Annie Proulx reseña 'Bogland' de Merritt Turetsky",
+    "resumen": "Las turberas cubren apenas 3% de la superficie terrestre pero guardan cerca del 30% del carbono del suelo, el doble que todos los bosques. La ecóloga Turetsky explica que drenarlas o quemarlas las convierte en fuente de emisiones, y muestra en el Flow Country escocés que pueden restaurarse.",
+    "fuente": "The New York Review of Books (EE.UU.)",
+    "url": "https://www.nybooks.com/articles/2027/01/14/for-peats-sake-bogland-turetsky/",
+    "fecha": "24 dic",
+    "tema": "Reseña"
+   },
+   {
+    "titulo": "Murió Michael Holroyd, el biógrafo de Lytton Strachey y Bernard Shaw que renovó el género",
+    "resumen": "Murió a los 91 años. Debutó en 1964 y en 1967–68 publicó la biografía en dos tomos de Strachey; luego escribió obras en varios volúmenes sobre Augustus John y George Bernard Shaw, además de tres memorias. Estaba casado con la novelista Margaret Drabble.",
+    "fuente": "Kirkus Reviews (EE.UU.)",
+    "url": "https://www.kirkusreviews.com/news-and-features/articles/author-michael-holroyd-dies-at-91/",
+    "fecha": "29 dic",
+    "tema": "Biografía"
+   },
+   {
+    "titulo": "Los ensayos políticos de 2026 según elDiario.es: Acemoglu, Milanovic, Westad y un libro sobre la Argentina de Milei",
+    "resumen": "La lista, de mirada progresista, incluye a Susan Stokes sobre los líderes que erosionan la democracia, '¿Qué pasó con la democracia liberal?' de Acemoglu, 'La gran transformación global' de Milanovic, 'La tormenta que viene' de Westad y 'Fascismo cosplay', de Luis Ignacio García, sobre el 'laboratorio argentino'.",
+    "fuente": "elDiario.es (España)",
+    "url": "https://www.eldiario.es/cultura/libros/mejores-ensayos-politicos-2026_1_13750692.html",
+    "fecha": "21 dic",
+    "tema": "Listas"
+   },
+   {
+    "titulo": "Los favoritos de 2026 desde el Golfo: Sebag Montefiore sobre Medio Oriente y Kim Ghattas sobre el asesinato de Malcolm Kerr",
+    "resumen": "El diario de Abu Dabi elige 'The Cauldron', la historia del Medio Oriente moderno de Simon Sebag Montefiore; 'The Best Kind of American', de Kim Ghattas, sobre el asesinato del rector de la Universidad Americana de Beirut en 1984; y 'The New Dark Ages', de James Marriott, sobre la decadencia de la lectura.",
+    "fuente": "The National (Emiratos Árabes Unidos)",
+    "url": "https://thenationalnews.com/arts-culture/books/2026/12/22/our-favourite-books-of-2026-from-yesteryear-to-london-falling",
+    "fecha": "22 dic",
+    "tema": "Listas"
+   },
+   {
+    "titulo": "La no ficción mejor reseñada de 2026: Christopher Clark, Herta Müller, Richard Holmes y la biografía de Roy Cohn",
+    "resumen": "El agregador de críticas Book Marks pone arriba las memorias de Gisèle Pelicot y, empatados, 'A Scandal in Königsberg' de Christopher Clark (un pánico moral en la Prusia del siglo XIX) y las entrevistas de Herta Müller sobre la Rumania de Ceaușescu; siguen 'The Boundless Deep' de Holmes sobre Tennyson y la ciencia, y 'American Scoundrel' de Kai Bird.",
+    "fuente": "Literary Hub (EE.UU.)",
+    "url": "https://lithub.com/the-best-reviewed-nonfiction-of-2026/",
+    "fecha": "15 dic",
+    "tema": "Listas"
+   },
+   {
+    "titulo": "Diez libros del año elegidos por académicos: la física del tiempo de Jim Al-Khalili y la ciencia de cómo el arte cura",
+    "resumen": "Especialistas de The Conversation recomiendan 'On Time' de Al-Khalili (por qué el tiempo tiene dirección), 'Art Cure' de Daisy Fancourt sobre arte y salud, y una historia de la vida gay en Belfast antes de la liberación; entre las novelas, la nueva de Elizabeth Strout.",
+    "fuente": "The Conversation (Reino Unido)",
+    "url": "https://theconversation.com/ten-of-the-best-books-of-2026-according-to-experts-297414",
+    "fecha": "15 dic",
+    "tema": "Listas"
+   }
+  ],
+  "cine": [
+   {
+    "titulo": "Adiós a Clint Eastwood: el legado del último gran hombre del western",
+    "resumen": "Un repaso de AP a la carrera de Eastwood, muerto a los 96 años: del 'Hombre sin nombre' de Leone y 'Harry el Sucio' a unas 40 películas como director, con 'Los imperdonables' (Oscar a mejor película y director) y 'Million Dollar Baby', hasta 'Jurado N.º 2' (2024).",
+    "fuente": "AP, vía The Gleaner (Jamaica)",
+    "url": "https://jamaica-gleaner.com/index%2Ephp/article/entertainment/20261227/clint-eastwood-hollywood-legend-no-other",
+    "fecha": "27 dic",
+    "tema": "Obituario"
+   },
+   {
+    "titulo": "'Dune: Parte Tres' se acerca a US$ 350 millones en el mundo y llega a China el 31 de diciembre",
+    "resumen": "Tras su segundo fin de semana, la película de Villeneuve suma US$ 348,8 millones (156,1 en EE.UU.) y US$ 116,2 millones en IMAX, casi a la par de la 'Parte Dos', que terminó con US$ 715 millones.",
+    "fuente": "The Week (India)",
+    "url": "https://www.theweek.in/news/entertainment/2026/12/28/dune-part-three-box-office-348-million.html",
+    "fecha": "28 dic",
+    "tema": "Taquilla"
+   },
+   {
+    "titulo": "Fincher, Tarantino y Brad Pitt: 'Cliff Booth' debuta primera en Netflix con 20,9 millones de vistas",
+    "resumen": "La secuela de 'Había una vez en Hollywood', escrita por Tarantino y dirigida por Fincher, llegó a Netflix el 23 de diciembre tras un breve paso por salas IMAX y quedó primera en 28 países y en el top 10 de 83.",
+    "fuente": "TheWrap (EE.UU.)",
+    "url": "https://www.thewrap.com/media-platforms/streaming/the-further-mis-adventures-of-cliff-booth-netflix-ratings-emily-in-paris/",
+    "fecha": "29 dic",
+    "tema": "Streaming"
+   },
+   {
+    "titulo": "'Licántropo', el terror medieval de Robert Eggers, llega a los cines el 8 de enero",
+    "resumen": "Ambientada en una aldea inglesa del siglo XIII, con Aaron Taylor-Johnson, Lily-Rose Depp y Willem Dafoe; la crítica de EE.UU. la describe como la película más oscura de un gran estudio en años.",
+    "fuente": "SensaCine (España)",
+    "url": "https://www.sensacine.com/noticias/cine/noticia-1000238994/",
+    "fecha": "28 dic",
+    "tema": "Drama de época"
+   },
+   {
+    "titulo": "'Mr. Irrelevant': la biopic deportiva de David Corenswet obtiene una 'A' del público navideño",
+    "resumen": "El actor de 'Superman' interpreta a John Tuggle, último elegido del draft de la NFL de 1983 por los Giants, que murió de cáncer poco después; estrenó en 2.515 salas con US$ 1,1 millones en preestrenos y una proyección de unos US$ 10 millones de fin de semana.",
+    "fuente": "ComicBasics (EE.UU.)",
+    "url": "https://www.comicbasics.com/david-corenswets-mr-irrelevant-earns-an-incredible-cinemascore-from-christmas-audiences/",
+    "fecha": "26 dic",
+    "tema": "Biopic"
+   },
+   {
+    "titulo": "Los fracasos de 2026: 'Digger' de Iñárritu con Tom Cruise y otras lecciones para Hollywood",
+    "resumen": "AP repasa los grandes tropiezos del año: 'Digger' costó al menos US$ 150 millones y recaudó 51,3; 'Supergirl' juntó 126,5 con un presupuesto de 170, y la saudí 'Desert Warrior' apenas superó los US$ 750.000 en Norteamérica.",
+    "fuente": "AP, vía WECT (EE.UU.)",
+    "url": "https://www.wect.com/2026/12/29/year-flops-digger-madden-what-lessons-hollywood-can-learn-them/",
+    "fecha": "29 dic",
+    "tema": "Industria"
+   }
+  ],
+  "arte": [
+   {
+    "titulo": "Las bienales de 2027: Documenta 16 de Naomi Beckwith, Skulptur Projekte Münster y la 37ª Bienal de São Paulo",
+    "resumen": "The Art Newspaper elige los grandes encuentros del año: Documenta en Kassel (12 de junio–19 de septiembre), Münster con el colectivo croata What, How & for Whom y Site Santa Fe curada por Ekow Eshun. En América Latina destacan São Paulo, la Bienal de Arte y Ciudad de Bogotá y la Bienal Paiz de Guatemala.",
+    "fuente": "The Art Newspaper (Reino Unido)",
+    "url": "https://www.theartnewspaper.com/2026/12/30/documenta-skulptur-projekte-munster-and-site-santa-fe-our-pick-of-the-biennials-triennials-and-festivals-of-2027",
+    "fecha": "30 dic",
+    "tema": "Bienales"
+   },
+   {
+    "titulo": "British Museum: Osborne y Cullinan defienden su política de donantes y confirman un plan maestro de £1.000 millones con Lina Ghotmeh",
+    "resumen": "El presidente y el director del museo respondieron a las polémicas por Peter Thiel e Igor Tulchinsky; la remodelación del ala oeste (15.650 m², un tercio de las salas) empezaría en 2030 con diseño de la libanesa Ghotmeh. Sobre los mármoles del Partenón, Osborne dice operar dentro de la ley de 1963 que impide su devolución total.",
+    "fuente": "The Art Newspaper (Reino Unido)",
+    "url": "https://www.theartnewspaper.com/2026/12/30/british-museum-leaders-address-donor-ethics-amid-funding-controversies",
+    "fecha": "30 dic",
+    "tema": "Museos"
+   },
+   {
+    "titulo": "Los 10 momentos de la arquitectura en 2026 según Wallpaper*: el Pritzker de Smiljan Radić, Zumthor en LACMA y el Centro Obama",
+    "resumen": "Ellie Stathaki repasa el año: el nuevo London Museum en el viejo mercado de Smithfield, las galerías Geffen de Zumthor elevadas nueve metros, la plaza cultural de MAD en Shenzhen, la casa de baños de Kengo Kuma en Copenhague y la primera Bienal Panafricana de arquitectura en Nairobi.",
+    "fuente": "Wallpaper* (Reino Unido)",
+    "url": "https://www.wallpaper.com/architecture/top-10-architecture-moments-of-2026",
+    "fecha": "29 dic",
+    "tema": "Arquitectura"
+   },
+   {
+    "titulo": "Chengdu: ARCHSTUDIO convierte una vieja fábrica de maquinaria agrícola en el Museo del Brocado de Shu",
+    "resumen": "El estudio de Han Wenqiang conservó los muros de ladrillo de dos naves de 37,8 por 60 metros que habían perdido el techo y los tejió con ladrillos de terracota rotados, en un museo de 3.046 m² en la aldea de Banqiao.",
+    "fuente": "designboom (Italia)",
+    "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio/",
+    "fecha": "28 dic",
+    "tema": "Arquitectura"
+   },
+   {
+    "titulo": "Arte argentino en 2026: récords de subastas, un Spilimbergo de US$ 900.000 y una nueva sede para el Bellas Artes",
+    "resumen": "El balance anual registra el Van Gogh vendido por US$ 190,4 millones y el mejor año de Christie's (US$ 8.500 millones), y en el país un Spilimbergo récord, la nueva sede del Bellas Artes en Alem 246 (7.800 m²) y más de 800.000 visitantes en el Centro Cultural Recoleta.",
+    "fuente": "La Nación (Argentina)",
+    "url": "https://www.lanacion.com.ar/cultura/balance-2026-un-ano-de-records-y-celebraciones-en-el-mundo-del-arte-nid26122026/",
+    "fecha": "26 dic",
+    "tema": "Arte"
+   },
+   {
+    "titulo": "Las 15 fotografías que definieron 2026: vóley entre los escombros de Gaza, el eclipse en Palencia y la Tierra desde Artemis II",
+    "resumen": "La selección reúne imágenes de Getty, como el terremoto de Venezuela, el Rin seco en Alemania, el humo de incendios sobre Chicago y niñas mirando un robot humanoide en Pekín, además de la foto de la NASA de la Tierra saliendo sobre la Luna.",
+    "fuente": "Digital Camera World (Reino Unido)",
+    "url": "https://www.digitalcameraworld.com/photography/photojournalism/15-photographs-that-defined-2026-from-children-playing-in-rubble-to-a-solar-eclipse",
+    "fecha": "29 dic",
+    "tema": "Fotografía"
+   }
+  ],
+  "videos": [
+   {
+    "titulo": "John Kiriakou's Briefing Room: los secretos navideños de la CIA, cómo las fiestas marcaron sus misiones más letales",
+    "resumen": "En el episodio 49 de su programa, el exagente y denunciante de la CIA repasa operaciones de la agencia que coincidieron con las fiestas de fin de año.",
+    "fuente": "John Kiriakou's Briefing Room (EE.UU.)",
+    "url": "https://podcast.app/the-cias-christmas-secrets-how-the-holidays-led-to-its-deadliest-missions-episode-49-e482952387",
+    "fecha": "24 dic",
+    "tema": "Inteligencia"
+   },
+   {
+    "titulo": "Tucker Carlson con Alex Jones (Hallow): persecución de cristianos y el auge de la fe en la Generación Z",
+    "resumen": "El cofundador de la app de oración Hallow cuenta por qué cedió su participación de unos US$ 100 millones y habla de fe, oración y del renacer religioso entre los jóvenes.",
+    "fuente": "The Tucker Carlson Show (EE.UU.)",
+    "url": "https://podcasts.apple.com/us/podcast/meeting-demons-and-hearing-gods-voice-the/id1719657632?i=1000808726128",
+    "fecha": "21 dic",
+    "tema": "Religión"
+   },
+   {
+    "titulo": "Jordan Peterson con Bret Weinstein: la prueba de Abraham y el costo de amar a un hijo",
+    "resumen": "Peterson une a Moisés, el becerro de oro y los sacrificios de Caín, Abel y Abraham para preguntarse qué hay que resignar para construir algo duradero; con el biólogo evolutivo Bret Weinstein, en una charla grabada en Rockford (Illinois).",
+    "fuente": "The Jordan B. Peterson Podcast (Canadá)",
+    "url": "https://podcasts.apple.com/us/podcast/abrahams-hardest-test-and-the-cost-of-loving-a-child/id1184022695?i=1000809843700",
+    "fecha": "28 dic",
+    "tema": "Ideas y religión"
+   },
+   {
+    "titulo": "Diary of a CEO con Neil deGrasse Tyson, Michio Kaku y Graham Hancock: espías, civilizaciones perdidas, ovnis y agujeros negros",
+    "resumen": "Compilado de fin de año en el que seis invitados debaten sobre la Gran Pirámide, la Sábana Santa de Turín, la vigilancia de los servicios de inteligencia y la posibilidad de vida extraterrestre.",
+    "fuente": "The Diary of a CEO (Reino Unido)",
+    "url": "https://podcasts.apple.com/us/podcast/spies-lost-civilizations-ufos-and-black-holes-neil/id1291423644?i=1000810241131",
+    "fecha": "31 dic",
+    "tema": "Ciencia"
+   },
+   {
+    "titulo": "Peter McCormack con Matt Goodwin: cómo piensa la clase dirigente británica",
+    "resumen": "El politólogo, que dejó la universidad tras 20 años, habla de las reglas no escritas de las instituciones de élite y del avance del populismo en Europa.",
+    "fuente": "The Peter McCormack Show (Reino Unido)",
+    "url": "https://podcasts.apple.com/us/podcast/how-britains-ruling-class-thinks-matt-goodwin/id1317356120?i=1000808818068",
+    "fecha": "22 dic",
+    "tema": "Política europea"
+   },
+   {
+    "titulo": "Lex Fridman con Boris Cherny y Katelyn Lesse (Anthropic): Claude, Claude Code y el futuro de la programación",
+    "resumen": "El creador de Claude Code y la jefa de ingeniería de la plataforma Claude explican cómo los agentes de IA están cambiando el trabajo de los programadores.",
+    "fuente": "Lex Fridman Podcast (EE.UU.)",
+    "url": "https://podcasts.apple.com/us/podcast/507-anthropic-claude-claude-code-ai-agents-the-future/id1434243584?i=1000808571920",
+    "fecha": "20 dic",
+    "tema": "Inteligencia artificial"
+   }
+  ]
+ }
+}
